@@ -1,0 +1,167 @@
+import 'package:flutter_bloc_app/app/theme/theme.dart';
+import 'package:flutter_bloc_app/features/chat/domain/chat_repository.dart';
+import 'package:flutter_bloc_app/features/chat/presentation/widgets/chat_transport_badge.dart';
+import 'package:flutter_bloc_app/l10n/app_localization_delegates.dart';
+import 'package:flutter_bloc_app/l10n/app_localizations.dart';
+import 'package:flutter_bloc_app/l10n/app_localizations_en.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
+
+void main() {
+  testWidgets('shows Supabase label for ChatRemotePath.edgeProxy', (
+    WidgetTester tester,
+  ) async {
+    final SemanticsHandle handle = tester.ensureSemantics();
+
+    await tester.pumpWidget(
+      MaterialApp(
+        localizationsDelegates: appLocalizationDelegates,
+        supportedLocales: AppLocalizations.supportedLocales,
+        locale: const Locale('en'),
+        builder: (BuildContext context, Widget? child) =>
+            buildAppMixScope(context, child: child ?? const SizedBox.shrink()),
+        home: const Scaffold(
+          body: ChatTransportBadge(transport: ChatRemotePath.edgeProxy),
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+
+    final BuildContext badgeContext = tester.element(
+      find.byType(ChatTransportBadge),
+    );
+    final String expectedSemantics = AppLocalizations.of(badgeContext)
+        .chatTransportSupabaseSemanticsLabel;
+
+    expect(find.text('Supabase'), findsOneWidget);
+    expect(find.bySemanticsLabel(expectedSemantics), findsOneWidget);
+
+    handle.dispose();
+  });
+
+  testWidgets('shows Direct label for ChatRemotePath.directApi', (
+    WidgetTester tester,
+  ) async {
+    final SemanticsHandle handle = tester.ensureSemantics();
+
+    await tester.pumpWidget(
+      MaterialApp(
+        localizationsDelegates: appLocalizationDelegates,
+        supportedLocales: AppLocalizations.supportedLocales,
+        locale: const Locale('en'),
+        builder: (BuildContext context, Widget? child) =>
+            buildAppMixScope(context, child: child ?? const SizedBox.shrink()),
+        home: const Scaffold(
+          body: ChatTransportBadge(transport: ChatRemotePath.directApi),
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+
+    final BuildContext badgeContext = tester.element(
+      find.byType(ChatTransportBadge),
+    );
+    final String expectedSemantics = AppLocalizations.of(badgeContext)
+        .chatTransportDirectSemanticsLabel;
+
+    expect(find.text('Direct'), findsOneWidget);
+    expect(find.bySemanticsLabel(expectedSemantics), findsOneWidget);
+
+    handle.dispose();
+  });
+
+  testWidgets(
+    'shows Orchestration label for ChatRemotePath.renderOrchestration',
+    (WidgetTester tester) async {
+      final SemanticsHandle handle = tester.ensureSemantics();
+
+      await tester.pumpWidget(
+        MaterialApp(
+          localizationsDelegates: appLocalizationDelegates,
+          supportedLocales: AppLocalizations.supportedLocales,
+          locale: const Locale('en'),
+          builder: (BuildContext context, Widget? child) => buildAppMixScope(
+            context,
+            child: child ?? const SizedBox.shrink(),
+          ),
+          home: const Scaffold(
+            body: ChatTransportBadge(
+              transport: ChatRemotePath.renderOrchestration,
+            ),
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+
+      final BuildContext badgeContext = tester.element(
+        find.byType(ChatTransportBadge),
+      );
+      final String expectedSemantics = AppLocalizations.of(badgeContext)
+          .chatTransportRenderOrchestrationSemanticsLabel;
+
+      expect(find.text('Orchestration'), findsOneWidget);
+      expect(find.bySemanticsLabel(expectedSemantics), findsOneWidget);
+
+      handle.dispose();
+    },
+  );
+
+  testWidgets(
+    'shows strict mode copy under orchestration when renderDemoStrict',
+    (WidgetTester tester) async {
+      await tester.pumpWidget(
+        MaterialApp(
+          localizationsDelegates: appLocalizationDelegates,
+          supportedLocales: AppLocalizations.supportedLocales,
+          locale: const Locale('en'),
+          builder: (BuildContext context, Widget? child) => buildAppMixScope(
+            context,
+            child: child ?? const SizedBox.shrink(),
+          ),
+          home: const Scaffold(
+            body: ChatTransportBadge(
+              transport: ChatRemotePath.renderOrchestration,
+              renderDemoStrict: true,
+            ),
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+
+      expect(
+        find.text(AppLocalizationsEn().chatRenderStrictMode),
+        findsOneWidget,
+      );
+      expect(find.text('Orchestration'), findsOneWidget);
+    },
+  );
+
+  testWidgets(
+    'does not show strict copy for non-orchestration even when renderDemoStrict',
+    (WidgetTester tester) async {
+      await tester.pumpWidget(
+        MaterialApp(
+          localizationsDelegates: appLocalizationDelegates,
+          supportedLocales: AppLocalizations.supportedLocales,
+          locale: const Locale('en'),
+          builder: (BuildContext context, Widget? child) => buildAppMixScope(
+            context,
+            child: child ?? const SizedBox.shrink(),
+          ),
+          home: const Scaffold(
+            body: ChatTransportBadge(
+              transport: ChatRemotePath.edgeProxy,
+              renderDemoStrict: true,
+            ),
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+
+      expect(
+        find.text(AppLocalizationsEn().chatRenderStrictMode),
+        findsNothing,
+      );
+    },
+  );
+}

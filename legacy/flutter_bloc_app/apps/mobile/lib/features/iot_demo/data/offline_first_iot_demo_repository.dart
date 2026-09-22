@@ -1,0 +1,147 @@
+import 'dart:async';
+
+import 'package:app_shared_flutter/app_shared_flutter.dart';
+import 'package:core/core.dart';
+import 'package:flutter_bloc_app/features/iot_demo/data/iot_demo_pending_set_value.dart';
+import 'package:flutter_bloc_app/features/iot_demo/data/iot_demo_sync_operation_applier.dart';
+import 'package:flutter_bloc_app/features/iot_demo/data/iot_demo_sync_payloads.dart';
+import 'package:flutter_bloc_app/features/iot_demo/data/persistent_iot_demo_repository.dart';
+import 'package:flutter_bloc_app/features/iot_demo/data/supabase_iot_demo_repository.dart';
+import 'package:flutter_bloc_app/features/iot_demo/domain/iot_demo_device_filter.dart';
+import 'package:flutter_bloc_app/features/iot_demo/domain/iot_demo_repository.dart';
+import 'package:flutter_bloc_app/features/iot_demo/domain/iot_demo_value_range.dart';
+import 'package:flutter_bloc_app/features/iot_demo/domain/iot_device.dart';
+import 'package:flutter_bloc_app/features/iot_demo/domain/iot_device_command.dart';
+import 'package:ilkersevim_disposables/ilkersevim_disposables.dart';
+import 'package:ilkersevim_safe_parse/ilkersevim_safe_parse.dart';
+import 'package:storage/storage.dart';
+
+part 'offline_first_iot_demo_repository_sync_commands.part.dart';
+part 'offline_first_iot_demo_repository_sync_pull.part.dart';
+
+/// Offline-first implementation of [IotDemoRepository].
+///
+/// Serves device list from per-user Hive; connect/disconnect/sendCommand write
+/// locally then enqueue sync ops with supabaseUserId in payload. pullRemote
+/// fetches from Supabase and merges into local; processOperation applies only
+/// ops for the current user (legacy ops without payload supabaseUserId are skipped).
+class OfflineFirstIotDemoRepository
+    implements IotDemoRepository, SyncableRepository {
+  new({
+    required this._getCurrentSupabaseUserId,
+    required this._getPersistentRepository,
+    required this._pendingSyncRepository,
+    required this._registry,
+    required this._timerService,
+    this._remoteRepository,
+  }) {
+    _registry.register(this);
+  }
+
+  /// Delay after last slider/setValue change before enqueueing a sync op.
+  static const Duration setValueSyncDebounce = Duration(milliseconds: 400);
+
+  static const String iotDemoEntity = 'iot_demo';
+
+  final String? Function() _getCurrentSupabaseUserId;
+  final PersistentIotDemoRepository Function(String) _getPersistentRepository;
+  final SupabaseIotDemoRepository? _remoteRepository;
+  final PendingSyncRepository _pendingSyncRepository;
+  final SyncableRepositoryRegistry _registry;
+  final TimerService _timerService;
+  final TimerHandleManager _timerHandles = TimerHandleManager();
+
+  final Map<String, PersistentIotDemoRepository> _localCache =
+      <String, PersistentIotDemoRepository>{};
+  String? _cachedUserId;
+
+  final Map<String, Future<void>> _pullRemoteInFlightByUser =
+      <String, Future<void>>{};
+
+  final Map<String, IotDemoPendingSetValue> _pendingSetValueByDevice =
+      <String, IotDemoPendingSetValue>{};
+
+  Future<void> dispose() async {
+    for (final IotDemoPendingSetValue pending
+        in _pendingSetValueByDevice.values) {
+      _timerHandles.unregister(pending.timer);
+      pending.timer.dispose();
+    }
+    _pendingSetValueByDevice.clear();
+    await _timerHandles.dispose();
+
+    final SyncableRepository? registeredRepository = _registry.resolve(
+      entityType,
+    );
+    if (identical(registeredRepository, this)) {
+      _registry.unregister(entityType);
+    }
+  }
+
+  PersistentIotDemoRepository? _getLocalRepository() {
+    final String? userId = _getCurrentSupabaseUserId();
+    if (userId == null || userId.isEmpty) return null;
+    if (_cachedUserId != null && _cachedUserId != userId) {
+      _localCache.clear();
+    }
+    _cachedUserId = userId;
+    return _localCache.putIfAbsent(
+      userId,
+      () => _getPersistentRepository(userId),
+    );
+  }
+
+  @override
+  String get entityType => iotDemoEntity;
+
+  @override
+  Stream<List<IotDevice>> watchDevices([
+    IotDemoDeviceFilter filter = IotDemoDeviceFilter.all,
+  ]) {
+    final PersistentIotDemoRepository? local = _getLocalRepository();
+    if (local == null) {
+      return Stream<List<IotDevice>>.value(const <IotDevice>[]);
+    }
+    return local.watchDevices(filter);
+  }
+
+  Map<String, dynamic> _basePayload(String deviceId, String action) =>
+      iotDemoBasePayloadForUser(
+        deviceId,
+        action,
+        supabaseUserId: _currentSupabaseUserId(),
+      );
+
+  @override
+  Future<void> addDevice(IotDevice device) => addDeviceImpl(this, device);
+
+  @override
+  Future<void> connect(String deviceId) => connectImpl(this, deviceId);
+
+  @override
+  Future<void> disconnect(String deviceId) => disconnectImpl(this, deviceId);
+
+  @override
+  Future<void> sendCommand(String deviceId, IotDeviceCommand command) =>
+      sendCommandImpl(this, deviceId, command);
+
+  String? _currentSupabaseUserId() {
+    final String? userId = _getCurrentSupabaseUserId();
+    if (userId == null || userId.isEmpty) {
+      return null;
+    }
+    return userId;
+  }
+
+  String _pendingSetValueKey({
+    required String userId,
+    required String deviceId,
+  }) => '$userId::$deviceId';
+
+  @override
+  Future<void> processOperation(SyncOperation operation) =>
+      processOperationImpl(this, operation);
+
+  @override
+  Future<void> pullRemote() => pullRemoteImpl(this);
+}

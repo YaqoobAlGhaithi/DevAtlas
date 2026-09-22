@@ -1,0 +1,87 @@
+{
+  "boxes": [
+    {
+      "name": "search_cache:query_*",
+      "spec": "search_cache:v1{query_*:list<search_result_json>|json_string_list,recent_queries:list<string>}",
+      "inputs": [
+        "lib/features/search/data/hive_search_cache_repository.dart",
+        "lib/features/search/domain/search_result.dart"
+      ]
+    },
+    {
+      "name": "settings:preferred_locale_code",
+      "spec": "settings:v1{preferred_locale_code:string(tag)}",
+      "inputs": [
+        "lib/features/settings/data/hive_locale_repository.dart",
+        "packages/storage/lib/src/hive/hive_settings_repository.dart"
+      ]
+    },
+    {
+      "name": "settings:theme_mode",
+      "spec": "settings:v1{theme_mode:enum(light|dark|system)}",
+      "inputs": [
+        "lib/features/settings/data/hive_theme_repository.dart",
+        "packages/storage/lib/src/hive/hive_settings_repository.dart"
+      ]
+    },
+    {
+      "name": "todo_list:todos",
+      "spec": "todo_list:v2{todos:list<todo_item_map>|json_string_list; tmp:__tmp__todos_migrated}",
+      "inputs": [
+        "lib/features/todo_list/data/hive_todo_repository.dart",
+        "lib/features/todo_list/data/hive_todo_repository_migration.dart",
+        "lib/features/todo_list/data/todo_item_dto.dart",
+        "lib/features/todo_list/domain/todo_item.dart"
+      ]
+    },
+    {
+      "name": "counter:v1",
+      "spec": "counter:v2{count:int>=0,last_changed:ms,last_synced_at:ms,synchronized:bool,user_id:string,change_id:string}",
+      "inputs": [
+        "lib/features/counter/data/hive_counter_repository.dart",
+        "lib/features/counter/data/hive_counter_repository_migration.dart",
+        "lib/features/counter/domain/counter_snapshot.dart"
+      ]
+    },
+    {
+      "name": "pending_sync_operations:v1",
+      "spec": "pending_sync_operations:v2{<op_id>:sync_operation_json; quarantine:dead_letter:<originalKey>(dead_letter:v1)}",
+      "inputs": [
+        "packages/storage/lib/src/sync/pending_sync_repository.dart",
+        "packages/storage/lib/src/sync/pending_sync_repository_codec.dart",
+        "packages/storage/lib/src/sync/pending_sync_repository_migration.dart",
+        "packages/storage/lib/src/sync/sync_operation.dart"
+      ]
+    },
+    {
+      "name": "social_feed_cache:v1",
+      "spec": "social_feed_cache:v1{cache:v1:<viewerId>:{schemaVersion:int,fetchedAt:iso8601,nextCursor:string?,posts:list<post_json>}}",
+      "inputs": [
+        "lib/features/social_feed_demo/data/hive_social_feed_local_data_source.dart",
+        "lib/features/social_feed_demo/data/social_feed_post_mapper.dart",
+        "lib/features/social_feed_demo/data/social_feed_post_dto.dart",
+        "lib/features/social_feed_demo/domain/social_feed_post.dart",
+        "lib/features/social_feed_demo/domain/social_feed_page.dart"
+      ]
+    },
+    {
+      "name": "social_feed_mutations:v1",
+      "spec": "social_feed_mutations:v1{queue:<viewerId>:list<mutation_json>,attention:<viewerId>:list<mutation_json>,seq:<viewerId>:int}",
+      "inputs": [
+        "lib/features/social_feed_demo/data/hive_social_feed_mutation_queue.dart",
+        "lib/features/social_feed_demo/data/hive_social_feed_mutation_queue_ops.part.dart",
+        "lib/features/social_feed_demo/data/hive_social_feed_mutation_queue_json.part.dart",
+        "lib/features/social_feed_demo/data/social_feed_mutation_dto.dart"
+      ]
+    },
+    {
+      "name": "notes_demo:notes",
+      "spec": "notes_demo:v1{notes:list<note_map{id,title,body,createdAtMs,updatedAtMs}>}",
+      "inputs": [
+        "lib/features/notes_demo/data/hive_notes_repository.dart",
+        "lib/features/notes_demo/data/note_dto.dart",
+        "lib/features/notes_demo/domain/note.dart"
+      ]
+    }
+  ]
+}

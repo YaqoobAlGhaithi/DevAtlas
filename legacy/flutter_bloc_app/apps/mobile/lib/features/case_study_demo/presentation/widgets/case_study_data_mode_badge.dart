@@ -1,0 +1,42 @@
+import 'package:auth/auth.dart';
+import 'package:design_system/design_system.dart';
+import 'package:flutter_bloc_app/app/extensions/build_context_l10n.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:mix/mix.dart';
+
+enum CaseStudyDataMode { localOnly, supabase, unknown }
+
+class CaseStudyDataModeBadge extends StatelessWidget {
+  const new({required this.mode, super.key});
+
+  final CaseStudyDataMode mode;
+
+  static CaseStudyDataMode fromRemoteBackendAuth(RemoteBackendAuthPort auth) {
+    if (!auth.isConfigured) return CaseStudyDataMode.localOnly;
+    if (auth.currentUser != null) return CaseStudyDataMode.supabase;
+    return CaseStudyDataMode.unknown;
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    if (mode == CaseStudyDataMode.unknown) return const SizedBox.shrink();
+
+    final l10n = context.l10n;
+    final theme = Theme.of(context);
+    final String label = switch (mode) {
+      CaseStudyDataMode.localOnly => l10n.caseStudyDataModeLocalOnly,
+      CaseStudyDataMode.supabase => l10n.caseStudyDataModeSupabase,
+      CaseStudyDataMode.unknown => '',
+    };
+
+    return Box(
+      style: AppStyles.chip,
+      child: Text(
+        label,
+        style: theme.textTheme.labelMedium,
+        maxLines: 1,
+        overflow: TextOverflow.ellipsis,
+      ),
+    );
+  }
+}

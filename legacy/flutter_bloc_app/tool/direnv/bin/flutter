@@ -1,0 +1,120 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# direnv-friendly flutter wrapper.
+#
+# When this script is placed earlier in PATH (via `.envrc`), plain `flutter run`
+# automatically receives `--dart-define=...` values derived from environment
+# variables (which direnv loads from `.envrc`).
+
+ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/../../.." && pwd)"
+APP_DIR="$ROOT_DIR"
+if [ -f "$ROOT_DIR/apps/mobile/pubspec.yaml" ]; then
+  APP_DIR="$ROOT_DIR/apps/mobile"
+fi
+
+WRAPPER_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+
+strip_path_entry() {
+  # Remove the wrapper directory from PATH so we can find the real flutter.
+  local path_in="${1:-}"
+  local out=""
+  local IFS=":"
+  for entry in $path_in; do
+    if [ "$entry" = "$WRAPPER_DIR" ]; then
+      continue
+    fi
+    if [ -z "$out" ]; then
+      out="$entry"
+    else
+      out="$out:$entry"
+    fi
+  done
+  printf '%s' "$out"
+}
+
+REAL_PATH="$(strip_path_entry "${PATH:-}")"
+REAL_FLUTTER="$(PATH="$REAL_PATH" command -v flutter || true)"
+if [ -z "${REAL_FLUTTER// /}" ]; then
+  echo "Could not locate real flutter binary (PATH stripping failed)." >&2
+  exit 1
+fi
+
+subcommand="${1:-}"
+CURRENT_DIR="$(pwd)"
+DART_DEFINES=()
+
+uses_release_policy() {
+  local command="$1"
+  shift || true
+  local arg
+
+  for arg in "$@"; do
+    case "$arg" in
+      --release | --profile) return 0 ;;
+    esac
+  done
+
+  if [ "$command" = "build" ]; then
+    for arg in "$@"; do
+      if [ "$arg" = "--debug" ]; then
+        return 1
+      fi
+    done
+    return 0
+  fi
+
+  return 1
+}
+
+case "$subcommand" in
+  run | test | drive | attach | build)
+    if uses_release_policy "$subcommand" "${@:2}"; then
+      # shellcheck disable=SC2207
+      DART_DEFINES=( $("$ROOT_DIR/tool/flutter_dart_defines_from_env.sh" --release) )
+    else
+      # shellcheck disable=SC2207
+      DART_DEFINES=( $("$ROOT_DIR/tool/flutter_dart_defines_from_env.sh") )
+    fi
+    ;;
+esac
+
+if [ "$subcommand" = "doctor" ]; then
+  echo "flutter_resolution|path_flutter|$WRAPPER_DIR/flutter"
+  echo "flutter_resolution|path_flutter_kind|repo-wrapper"
+  echo "flutter_resolution|sdk_flutter|$REAL_FLUTTER"
+  echo "flutter_resolution|note|PATH flutter is repo-wrapper; doctor runs through sdk_flutter"
+  echo ""
+fi
+
+# `--dart-define` is not a global flutter flag; it must come after the subcommand
+# (e.g. `flutter run --dart-define=...`). Only inject for subcommands that
+# accept dart-defines.
+#
+# For `flutter build <target> ...`, defines must follow the build target
+# (`ios`/`apk`/…), not sit between `build` and the target — Flutter 3.44+
+# rejects `flutter build --dart-define=... ios`.
+case "$subcommand" in
+  run|test|drive|attach)
+    shift || true
+    if [ "$CURRENT_DIR" = "$ROOT_DIR" ] && [ "$APP_DIR" != "$ROOT_DIR" ]; then
+      cd "$APP_DIR"
+    fi
+    exec env PATH="$REAL_PATH" "$REAL_FLUTTER" "$subcommand" "${DART_DEFINES[@]}" "$@"
+    ;;
+  build)
+    shift || true
+    if [ "$CURRENT_DIR" = "$ROOT_DIR" ] && [ "$APP_DIR" != "$ROOT_DIR" ]; then
+      cd "$APP_DIR"
+    fi
+    build_target="${1:-}"
+    if [ -n "$build_target" ]; then
+      shift || true
+      exec env PATH="$REAL_PATH" "$REAL_FLUTTER" build "$build_target" "${DART_DEFINES[@]}" "$@"
+    fi
+    exec env PATH="$REAL_PATH" "$REAL_FLUTTER" build "$@"
+    ;;
+  *)
+    exec env PATH="$REAL_PATH" "$REAL_FLUTTER" "$@"
+    ;;
+esac

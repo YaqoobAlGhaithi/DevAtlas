@@ -1,0 +1,24 @@
+import 'package:freezed_annotation/freezed_annotation.dart';
+
+part 'scape.freezed.dart';
+
+/// Represents a scape item in the library.
+@freezed
+abstract class Scape with _$Scape {
+  const factory({
+    required String id,
+    required String name,
+    required String imageUrl,
+    required Duration duration,
+    required int assetCount,
+    @Default(false) bool isFavorite,
+  }) = _Scape;
+
+  const new _();
+
+  String get formattedDuration {
+    final minutes = duration.inMinutes;
+    final seconds = duration.inSeconds % 60;
+    return '${minutes.toString().padLeft(2, '0')}:${seconds.toString().padLeft(2, '0')}';
+  }
+}

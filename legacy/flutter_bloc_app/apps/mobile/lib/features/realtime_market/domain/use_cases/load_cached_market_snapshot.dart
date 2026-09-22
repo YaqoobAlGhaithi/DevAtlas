@@ -1,0 +1,11 @@
+import 'package:flutter_bloc_app/features/realtime_market/domain/market_feed_snapshot.dart';
+import 'package:flutter_bloc_app/features/realtime_market/domain/realtime_market_repository.dart';
+
+class LoadCachedMarketSnapshot {
+  new(this._repository);
+
+  final RealtimeMarketRepository _repository;
+
+  Future<MarketFeedSnapshot?> call(String pairId) =>
+      _repository.loadCached(pairId);
+}

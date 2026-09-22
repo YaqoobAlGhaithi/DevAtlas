@@ -1,0 +1,45 @@
+import 'package:flutter_bloc_app/app/extensions/build_context_l10n.dart';
+import 'package:flutter_bloc_app/features/iot/domain/ble_service.dart';
+import 'package:flutter_bloc_app/features/iot/presentation/cubit/iot_ble_cubit.dart';
+import 'package:flutter_bloc_app/features/iot/presentation/cubit/iot_ble_state.dart';
+import 'package:ilkersevim_type_safe_bloc/ilkersevim_type_safe_bloc.dart';
+import 'package:material_ui/material_ui.dart';
+
+class IotBleServicesExplorer extends StatelessWidget {
+  const new({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = context.l10n;
+    final IotBleState state = context.watchState<IotBleCubit, IotBleState>();
+    return Card(
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: <Widget>[
+          Padding(
+            padding: const EdgeInsets.all(16),
+            child: Text(
+              l10n.iotBleServicesTitle,
+              style: Theme.of(context).textTheme.titleMedium,
+            ),
+          ),
+          if (state.services.isEmpty)
+            Padding(
+              padding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
+              child: Text(l10n.iotBleNoServices),
+            )
+          else
+            for (final BleService service in state.services)
+              ListTile(
+                title: Text(service.uuid),
+                subtitle: Text(
+                  l10n.iotBleCharacteristicCount(
+                    service.characteristics.length,
+                  ),
+                ),
+              ),
+        ],
+      ),
+    );
+  }
+}

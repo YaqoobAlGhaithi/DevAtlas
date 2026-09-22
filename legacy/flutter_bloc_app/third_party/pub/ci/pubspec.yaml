@@ -1,0 +1,11 @@
+name: ci
+description: Detect whether you're running in a CI environment and information about the CI vendor.
+version: 0.1.0
+repository: https://github.com/invertase/dart-cli-utilities/tree/main/packages/ci
+
+environment:
+  sdk: "3.11.6"
+
+dev_dependencies:
+  http: ^1.6.0
+  test: ^1.32.0

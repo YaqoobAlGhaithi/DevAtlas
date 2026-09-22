@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="سياسة الخصوصية لموقع DevAtlas.">
+  <meta name="theme-color" content="#0ea5e9">
+  <title>سياسة الخصوصية — DevAtlas</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="stylesheet" href="assets/docs.css">
+</head>
+<body data-page="privacy">
+
+<header class="topbar">
+  <button class="icon-btn menu-toggle" aria-label="القائمة">☰</button>
+  <a class="brand" href="./index.html">
+    <span class="brand-mark">
+      <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+        <rect width="32" height="32" rx="8" fill="url(#g)"/>
+        <g stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+          <path d="M8 24 L16 8 L24 24"/><line x1="11" y1="19" x2="21" y2="19"/>
+        </g>
+        <g fill="#fff"><circle cx="8" cy="24" r="1.8"/><circle cx="16" cy="8" r="1.8"/><circle cx="24" cy="24" r="1.8"/><circle cx="16" cy="19" r="1.3"/></g>
+        <defs><linearGradient id="g" x1="0" x2="32" y1="0" y2="32"><stop stop-color="#0ea5e9"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs>
+      </svg>
+    </span>
+    <span class="brand-text"><strong>DevAtlas</strong><small>خريطة الهندسة الحديثة</small></span>
+  </a>
+  <nav class="topnav">
+    <a href="./foundation/">البداية</a>
+    <a href="./design/">التصميم</a>
+    <a href="./build/">البناء</a>
+    <a href="./test/">الاختبار</a>
+    <a href="./deploy/">الإطلاق</a>
+    <div class="dropdown">
+      <button class="dropdown-btn" aria-haspopup="true" aria-expanded="false">المزيد <span class="chev">▾</span></button>
+      <div class="dropdown-menu">
+        <a href="./observe/">📊 المراقبة</a>
+        <a href="./optimize/">⚡ التحسين</a>
+        <a href="./secure/">🛡️ الحماية</a>
+        <div class="dropdown-sep"></div>
+        <a href="./reference/">🔧 المرجع</a>
+        <a href="./case-studies/">🎓 دراسات حالة</a>
+        <a href="./learning-paths/">🧭 مسارات التعلم</a>
+        <a href="./cookbook/">👨‍🍳 Cookbook</a>
+        <a href="./anti-patterns/">⚠️ Anti-patterns</a>
+      </div>
+    </div>
+  </nav>
+  <div class="topbar-spacer"></div>
+  <button class="search-trigger" data-search-open aria-label="بحث"><span>🔎</span><span class="search-label">ابحث…</span><kbd>Ctrl</kbd><kbd>K</kbd></button>
+  <button class="icon-btn" data-lang-toggle aria-label="تبديل اللغة">🌐</button>
+  <button class="icon-btn" data-theme-toggle aria-label="تبديل الثيم">🌙</button>
+</header>
+
+<main class="page-single">
+  <div class="container-narrow">
+
+    <header class="page-head">
+      <span class="page-eyebrow">قانوني</span>
+      <h1>سياسة الخصوصية</h1>
+      <p class="page-lead">آخر تحديث: <strong>21 سبتمبر 2026</strong></p>
+    </header>
+
+    <div class="markdown-body">
+
+      <div class="callout callout-success">
+        <div class="callout-icon">🛡️</div>
+        <div class="callout-body">
+          <strong>الخلاصة السريعة:</strong>
+          <p>DevAtlas موقع توثيق <strong>ثابت بالكامل</strong>. لا يجمع أي بيانات شخصية،
+          لا يستخدم تتبّعًا، لا كوكيز إعلانية، ولا يتصل بأي خادم خلفي.</p>
+        </div>
+      </div>
+
+      <h2>1. البيانات التي نجمعها</h2>
+      <p>نجمع <strong>صفر بيانات شخصية</strong>. تحديدًا:</p>
+      <ul>
+        <li>❌ لا اسم، لا بريد، لا رقم هاتف.</li>
+        <li>❌ لا عنوان IP يُسجّل.</li>
+        <li>❌ لا كوكيز تتبّع أو تحليلات (Google Analytics، Facebook Pixel، إلخ).</li>
+        <li>❌ لا بصمة متصفح (fingerprinting).</li>
+        <li>❌ لا مشاركة مع أطراف ثالثة.</li>
+      </ul>
+
+      <h2>2. التخزين المحلي (LocalStorage)</h2>
+      <p>نستخدم <code>localStorage</code> في متصفحك <strong>فقط</strong> لحفظ تفضيلاتك:</p>
+      <table>
+        <thead><tr><th>المفتاح</th><th>القيمة</th><th>الغرض</th></tr></thead>
+        <tbody>
+          <tr><td><code>devatlas-theme</code></td><td><code>"light"</code> / <code>"dark"</code> / <code>"system"</code></td><td>تذكّر ثيمك المفضّل</td></tr>
+          <tr><td><code>devatlas-lang</code></td><td><code>"ar"</code> / <code>"en"</code></td><td>تذكّر لغتك المفضّلة</td></tr>
+        </tbody>
+      </table>
+      <p>هذه البيانات <strong>تبقى على جهازك</strong> ولا تُرسل لأي مكان. يمكنك حذفها في أي وقت
+      من إعدادات المتصفح (Clear site data).</p>
+
+      <h2>3. خدمات خارجية</h2>
+      <p>نستخدم خدمات خارجية محدودة جدًا لأغراض التصميم فقط:</p>
+      <table>
+        <thead><tr><th>الخدمة</th><th>الاستخدام</th><th>البيانات المُرسلة</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><strong>Google Fonts</strong></td>
+            <td>تحميل خطوط Cairo / Inter / JetBrains Mono</td>
+            <td>طلبات HTTP عادية لخطوط (قد يسجّل Google IP)</td>
+          </tr>
+          <tr>
+            <td><strong>jsDelivr CDN</strong></td>
+            <td>تحميل مكتبة Fuse.js للبحث</td>
+            <td>طلب HTTP لمكتبة (قد يسجّل CDN IP)</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>
+        <strong>بديل محلي:</strong> يمكنك نسخ ملفات هذه المكتبات إلى مجلد
+        <code>assets/vendor/</code> لتصبح الصفحة <em>مستقلة بالكامل</em> بدون أي اتصال خارجي.
+      </p>
+
+      <h2>4. حقوقك</h2>
+      <p>بما أننا لا نجمع بيانات، فإن حقوقك محفوظة تلقائيًا:</p>
+      <ul>
+        <li>✅ <strong>الحق في الوصول:</strong> لا شيء للوصول إليه.</li>
+        <li>✅ <strong>الحق في الحذف:</strong> امسح LocalStorage وأنت انتهيت.</li>
+        <li>✅ <strong>الحق في عدم التتبّع:</strong> نحن لا نتتبّع أصلًا.</li>
+        <li>✅ <strong>الحق في الشكوى:</strong> إن ظننت أن هناك خرقًا، تواصل معنا.</li>
+      </ul>
+
+      <h2>5. الأطفال</h2>
+      <p>الموقع آمن للأطفال بكل الأعمار. لا يجمع أي بيانات من أحد، بمن فيهم من هم دون 13 عامًا.</p>
+
+      <h2>6. التغييرات على هذه السياسة</h2>
+      <p>
+        إن غيّرنا هذه السياسة، سنحدّث تاريخ "آخر تحديث" أعلى الصفحة، وسنشير للتغيير في
+        <a href="./reference/changelog/">سجل التغييرات</a>.
+      </p>
+
+      <h2>7. الإفصاح عند الاستضافة</h2>
+      <p>
+        عند نشر هذا الموقع على GitHub Pages، قد تُسجّل المنصة بيانات وصفية لأغراض
+        تشغيلية (access logs، error logs) خارج سيطرتنا. راجع
+        <a href="https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement" target="_blank" rel="noopener">سياسة خصوصية GitHub</a>
+        لمعرفة التفاصيل.
+      </p>
+
+      <h2>8. تواصل</h2>
+      <p>لأي استفسار بخصوص الخصوصية:</p>
+      <ul>
+        <li>🐛 افتح issue: <a href="https://github.com/YaqoobAlGhaithi/devatlas/issues" target="_blank" rel="noopener">GitHub Issues</a></li>
+        <li>💬 أو مناقشة عامة: <a href="https://github.com/YaqoobAlGhaithi/devatlas/discussions" target="_blank" rel="noopener">Discussions</a></li>
+      </ul>
+
+    </div>
+
+    <nav class="pager">
+      <a class="prev" href="./about.html"><span class="dir">← السابق</span><span class="ttl">حول DevAtlas</span></a>
+      <a class="next" href="./terms.html"><span class="dir">التالي →</span><span class="ttl">شروط الاستخدام</span></a>
+    </nav>
+
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="footer-bottom" style="border:none;padding-top:var(--sp-6);justify-content:center;">
+    <div class="footer-bottom-right">
+      <span class="badge">© 2026 DevAtlas</span>
+      <span class="badge"><a href="./about.html">حول</a></span>
+      <span class="badge"><a href="./terms.html">الشروط</a></span>
+      <span class="badge"><a href="./license.html">الرخصة</a></span>
+    </div>
+  </div>
+</footer>
+
+<div class="search-modal" id="searchModal" hidden aria-hidden="true">
+  <div class="search-backdrop" data-search-close></div>
+  <div class="search-panel" role="dialog" aria-modal="true">
+    <div class="search-input-wrap"><span>🔎</span><input type="search" id="searchInput" placeholder="ابحث…" autocomplete="off"><kbd>Esc</kbd></div>
+    <ul class="search-results" id="searchResults"></ul>
+  </div>
+</div>
+
+<script>window.__PAGE__ = { root: '.', path: 'privacy.html', page: 'privacy' };</script>
+<script src="https://cdn.jsdelivr.net/npm/fuse.js@7.0.0/dist/fuse.min.js" defer></script>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

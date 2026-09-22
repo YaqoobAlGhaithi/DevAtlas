@@ -1,0 +1,64 @@
+import 'dart:async';
+
+import 'package:flutter_bloc_app/app/extensions/build_context_l10n.dart';
+import 'package:flutter_bloc_app/app/utils/bloc/cubit_helpers.dart';
+import 'package:flutter_bloc_app/features/remote_config/presentation/cubit/remote_config_cubit.dart';
+import 'package:freezed_annotation/freezed_annotation.dart';
+import 'package:ilkersevim_type_safe_bloc/ilkersevim_type_safe_bloc.dart';
+import 'package:material_ui/material_ui.dart';
+
+part 'awesome_feature_widget.freezed.dart';
+
+@freezed
+abstract class _FeatureEnabledData with _$FeatureEnabledData {
+  const factory({required bool isEnabled}) = __FeatureEnabledData;
+}
+
+class AwesomeFeatureWidget extends StatefulWidget {
+  const new({super.key});
+
+  @override
+  State<AwesomeFeatureWidget> createState() => _AwesomeFeatureWidgetState();
+}
+
+class _AwesomeFeatureWidgetState extends State<AwesomeFeatureWidget> {
+  bool _didRequestInitialization = false;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    if (_didRequestInitialization) return;
+    _didRequestInitialization = true;
+    if (CubitHelpers.isCubitAvailable<RemoteConfigCubit, RemoteConfigState>(
+      context,
+    )) {
+      unawaited(context.cubit<RemoteConfigCubit>().ensureInitialized());
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    if (!CubitHelpers.isCubitAvailable<RemoteConfigCubit, RemoteConfigState>(
+      context,
+    )) {
+      // If RemoteConfigCubit is not available (e.g., in tests), return empty widget
+      return const SizedBox.shrink();
+    }
+
+    return TypeSafeBlocSelector<
+      RemoteConfigCubit,
+      RemoteConfigState,
+      _FeatureEnabledData
+    >(
+      selector: (state) => _FeatureEnabledData(
+        isEnabled: state is RemoteConfigLoaded && state.isAwesomeFeatureEnabled,
+      ),
+      builder: (context, data) {
+        if (data.isEnabled) {
+          return Text(context.l10n.remoteConfigAwesomeFeatureEnabled);
+        }
+        return const SizedBox.shrink();
+      },
+    );
+  }
+}

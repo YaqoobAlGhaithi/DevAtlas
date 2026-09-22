@@ -1,0 +1,12 @@
+# Local tooling
+.DS_Store
+*.swp
+*.swo
+.pytest_cache/
+__pycache__/
+
+# Flutter-generated caches are not part of the website source
+**/.dart_tool/
+**/build/
+**/Pods/
+**/node_modules/

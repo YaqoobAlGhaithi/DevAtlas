@@ -1,0 +1,32 @@
+import 'package:design_system/design_system.dart';
+import 'package:flutter_bloc_app/app/extensions/build_context_l10n.dart';
+import 'package:flutter_bloc_app/features/settings/presentation/cubit/theme_cubit.dart';
+import 'package:flutter_bloc_app/features/settings/presentation/widgets/settings_card.dart';
+import 'package:ilkersevim_type_safe_bloc/ilkersevim_type_safe_bloc.dart';
+import 'package:material_ui/material_ui.dart';
+
+class ThemeSection extends StatelessWidget {
+  const new({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = context.l10n;
+    final List<SettingsOption<ThemeMode>> options = <SettingsOption<ThemeMode>>[
+      SettingsOption(label: l10n.themeModeSystem, value: ThemeMode.system),
+      SettingsOption(label: l10n.themeModeLight, value: ThemeMode.light),
+      SettingsOption(label: l10n.themeModeDark, value: ThemeMode.dark),
+    ];
+
+    return SettingsSection(
+      title: l10n.themeSectionTitle,
+      child: TypeSafeBlocSelector<ThemeCubit, ThemeMode, ThemeMode>(
+        selector: (state) => state,
+        builder: (context, currentMode) => SettingsCard<ThemeMode>(
+          options: options,
+          isSelected: (mode) => mode == currentMode,
+          onSelect: (mode) => context.cubit<ThemeCubit>().setMode(mode),
+        ),
+      ),
+    );
+  }
+}

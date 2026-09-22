@@ -1,0 +1,23 @@
+import 'package:app_shared_flutter/app_shared_flutter.dart';
+import 'package:flutter/widgets.dart';
+
+/// Helpers for safely working with [BuildContext] across async boundaries.
+class ContextUtils {
+  const new _();
+
+  /// Returns `true` if the [context] is still mounted. Otherwise logs a debug
+  /// message (when [debugLabel] is provided) and returns `false`.
+  static bool ensureMounted(BuildContext context, {String? debugLabel}) {
+    if (context.mounted) {
+      return true;
+    }
+    if (debugLabel != null) {
+      logNotMounted(debugLabel);
+    }
+    return false;
+  }
+
+  static void logNotMounted(String debugLabel) {
+    AppLogger.debug('Skipping $debugLabel — context is no longer mounted.');
+  }
+}

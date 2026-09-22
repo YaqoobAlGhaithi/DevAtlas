@@ -1,0 +1,23 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "QPG8754DYH.com.example.flutterBlocApp",
+        "paths": [
+          "/",
+          "/counter",
+          "/chat",
+          "/example",
+          "/settings",
+          "/websocket",
+          "/realtime-market",
+          "/google-maps",
+          "/charts",
+          "/graphql-demo",
+          "/profile"
+        ]
+      }
+    ]
+  }
+}

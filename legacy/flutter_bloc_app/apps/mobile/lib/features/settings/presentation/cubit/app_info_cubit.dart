@@ -1,0 +1,71 @@
+import 'package:design_system/design_system.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:flutter_bloc_app/app/utils/cubit_async_operations.dart';
+import 'package:flutter_bloc_app/app/utils/network_error_mapper.dart';
+import 'package:flutter_bloc_app/features/settings/domain/app_info.dart';
+import 'package:flutter_bloc_app/features/settings/domain/app_info_repository.dart';
+import 'package:freezed_annotation/freezed_annotation.dart';
+import 'package:ilkersevim_retry/ilkersevim_retry.dart';
+
+part 'app_info_cubit.freezed.dart';
+
+/// Cubit that loads and holds app info (version, build, etc.) from [AppInfoRepository].
+class AppInfoCubit extends Cubit<AppInfoState> {
+  new({required this._repository}) : super(const AppInfoState());
+
+  final AppInfoRepository _repository;
+  CancelToken? _loadToken;
+
+  Future<void> load() async {
+    if (state.status.isLoading) return;
+    if (isClosed) return;
+
+    _loadToken?.cancel();
+    _loadToken = CancelToken();
+
+    emit(state.copyWith(status: ViewStatus.loading, errorMessage: null));
+
+    await CubitExceptionHandler.executeAsync(
+      operation: () => RetryPolicy.transientErrors.executeWithRetry(
+        action: _repository.load,
+        cancelToken: _loadToken,
+        shouldRetry: (e) =>
+            NetworkErrorMapper.isNetworkError(e) ||
+            NetworkErrorMapper.isTimeoutError(e),
+      ),
+      isAlive: () => !isClosed,
+      onSuccess: (info) {
+        if (isClosed) return;
+        emit(
+          state.copyWith(
+            status: ViewStatus.success,
+            info: info,
+            errorMessage: null,
+          ),
+        );
+      },
+      onError: (errorMessage) {
+        if (isClosed) return;
+        emit(
+          state.copyWith(status: ViewStatus.error, errorMessage: errorMessage),
+        );
+      },
+      logContext: 'AppInfoCubit.load',
+    );
+  }
+
+  @override
+  Future<void> close() {
+    _loadToken?.cancel();
+    return super.close();
+  }
+}
+
+@freezed
+abstract class AppInfoState with _$AppInfoState {
+  const factory({
+    @Default(ViewStatus.initial) ViewStatus status,
+    AppInfo? info,
+    String? errorMessage,
+  }) = _AppInfoState;
+}

@@ -1,0 +1,102 @@
+# `.envrc` example (direnv)
+
+Copy the following into **repo root** as `.envrc`, fill in values, then run:
+
+```bash
+direnv allow
+```
+
+**Alternative:** copy [`.env.example`](../.env.example) to `.env` (gitignored) if you
+prefer dotenv without direnv. See [Security and secrets](security_and_secrets.md)
+(Option C).
+
+Then you can run `flutter run` from the repo root without typing
+`--dart-define` flags manually; the wrapper routes app commands to
+`apps/mobile`.
+
+```sh
+# Local direnv config (copy to repo root as `.envrc`)
+# `.envrc` is gitignored; never commit real secrets.
+
+# Used by the FastAPI demo server (if you run or deploy it) to call Hugging Face
+# Inference. This is a server credential: keep it out of git. The Flutter env
+# helper intentionally excludes it; never pass it manually as a Dart define.
+# export HUGGINGFACE_API_KEY="hf_..."
+
+# Optional: AI Decision Workbench backend base URL.
+# Default without this variable on all platforms:
+# https://ai-decision-api.fastapicloud.dev
+#
+# Pick ONE only when you need to override the default:
+#
+# Local:
+# export AI_DECISION_API_BASE_URL="http://127.0.0.1:8008"
+#
+# FastAPI Cloud:
+# export AI_DECISION_API_BASE_URL="https://ai-decision-api.fastapicloud.dev"
+
+# Optional: if you want Supabase to initialize from local injection.
+# Note: when validating the Firebase Remote Config Supabase flow, keep these
+# unset so you can prove the app is sourcing config from Remote Config.
+# export SUPABASE_URL="https://YOUR_PROJECT.supabase.co"
+# export SUPABASE_ANON_KEY="YOUR_SUPABASE_ANON_KEY"
+
+# Optional: Firebase local development config.
+# Committed `lib/firebase_options.dart` stays a placeholder; put real values here.
+# After `flutterfire configure`: copy keys from generated Dart/platform files, then
+# `git checkout HEAD -- lib/firebase_options.dart` (see docs/firebase_setup.md step 3b).
+# `tool/flutter_dart_defines_from_env.sh` forwards these into Dart via --dart-define.
+# export FIREBASE_PROJECT_ID="your-project-id"
+# export FIREBASE_MESSAGING_SENDER_ID="000000000000"
+# export FIREBASE_DATABASE_URL="https://your-project-id-default-rtdb.region.firebasedatabase.app"
+# export FIREBASE_STORAGE_BUCKET="your-project-id.appspot.com"
+# export FIREBASE_ANDROID_API_KEY="YOUR_ANDROID_API_KEY"
+# export FIREBASE_ANDROID_APP_ID="1:000000000000:android:placeholder"
+# export FIREBASE_IOS_API_KEY="YOUR_IOS_API_KEY"
+# export FIREBASE_IOS_APP_ID="1:000000000000:ios:placeholder"
+# export FIREBASE_IOS_CLIENT_ID="000000000000-example.apps.googleusercontent.com"
+# export FIREBASE_IOS_BUNDLE_ID="com.example.flutterBlocApp"
+# export FIREBASE_MACOS_API_KEY="YOUR_MACOS_API_KEY"
+# export FIREBASE_MACOS_APP_ID="1:000000000000:ios:placeholder"
+# export FIREBASE_MACOS_CLIENT_ID="000000000000-example.apps.googleusercontent.com"
+# export FIREBASE_MACOS_BUNDLE_ID="com.example.flutterBlocApp"
+
+# Optional local-debug provider keys. Keep them unset for release/profile builds.
+# export GEMINI_API_KEY="..."
+# export GOOGLE_MAPS_API_KEY="..."
+# export GOOGLE_MAPS_ANDROID_API_KEY="..."
+
+# Optional: FastAPI Cloud chat demo (preferred) (see docs/integrations/render_fastapi_chat_demo.md).
+# `tool/flutter_dart_defines_from_env.sh` maps these to --dart-define for the direnv flutter wrapper.
+# export CHAT_FASTAPICLOUD_DEMO_ENABLED="true"
+# export CHAT_FASTAPICLOUD_DEMO_BASE_URL="https://render-chat-api.fastapicloud.dev"
+# export CHAT_FASTAPICLOUD_DEMO_STRICT="false"
+# `CHAT_FASTAPICLOUD_DEMO_SECRET` is server-only and intentionally excluded.
+#
+# Legacy Render naming (still supported):
+# export CHAT_RENDER_DEMO_ENABLED="true"
+# export CHAT_RENDER_DEMO_BASE_URL="https://your-service.onrender.com"
+# export CHAT_RENDER_DEMO_STRICT="false"
+# `CHAT_RENDER_DEMO_SECRET` is server-only and intentionally excluded.
+
+# The former `issueRenderChatDemoHfReadToken` Callable is retired and fails
+# closed. Do not configure client token delivery through Remote Config or
+# Callable environment variables.
+
+# Optional: Render workspace API key (local shell + Cursor MCP `Authorization: Bearer ${RENDER_API_KEY}`).
+# Do NOT put this in Firebase Remote Config — the Flutter app fetches RC to the device; Render keys are admin-scoped.
+# export RENDER_API_KEY="rnd_..."
+# With RENDER_API_KEY set, you can trigger a service rebuild from repo root:
+#   ./tool/trigger_render_chat_api_deploy.sh
+# (see docs/integrations/render_fastapi_chat_demo.md — MCP cannot start deploys).
+
+# Optional: Android/Gradle JDK (recommended: Android Studio embedded JDK 21).
+# System Java 25 breaks older Gradle (e.g. vendor Fastlane screengrab = Gradle 6.8).
+# Flutter CLI also honors: flutter config --jdk-dir=".../Android Studio.app/Contents/jbr/Contents/Home"
+# export JAVA_HOME="/Applications/Android Studio.app/Contents/jbr/Contents/Home"
+# export PATH="$JAVA_HOME/bin:$PATH"
+
+# Optional: make `flutter run` auto-append --dart-define from env (zsh/bash).
+# The wrapper injects defines after the subcommand (e.g. `flutter run --dart-define=...`).
+export PATH="$(pwd)/tool/direnv/bin:${PATH}"
+```

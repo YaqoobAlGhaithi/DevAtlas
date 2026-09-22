@@ -1,0 +1,73 @@
+import 'package:design_system/design_system.dart';
+import 'package:flutter_bloc_app/app/extensions/build_context_l10n.dart';
+import 'package:flutter_bloc_app/features/chat/presentation/cubit/chat_cubit.dart';
+import 'package:flutter_bloc_app/features/chat/presentation/cubit/chat_state.dart';
+import 'package:freezed_annotation/freezed_annotation.dart';
+import 'package:ilkersevim_type_safe_bloc/ilkersevim_type_safe_bloc.dart';
+import 'package:material_ui/material_ui.dart';
+
+part 'chat_input_bar.freezed.dart';
+
+@freezed
+abstract class _SendButtonData with _$SendButtonData {
+  const factory({required bool canSend, required bool isLoading}) =
+      __SendButtonData;
+}
+
+class ChatInputBar extends StatelessWidget {
+  const new({required this.controller, required this.onSend, super.key});
+
+  final TextEditingController controller;
+  final VoidCallback onSend;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = context.l10n;
+    final ThemeData theme = Theme.of(context);
+
+    return Row(
+      children: <Widget>[
+        Expanded(
+          child: PlatformAdaptive.textField(
+            context: context,
+            controller: controller,
+            hintText: l10n.chatInputHint,
+            keyboardType: TextInputType.multiline,
+            maxLines: 5,
+            onSubmitted: (_) => onSend(),
+            decoration: buildCommonInputDecoration(
+              context: context,
+              theme: theme,
+              hintText: l10n.chatInputHint,
+            ),
+          ),
+        ),
+        SizedBox(width: context.responsiveHorizontalGapS),
+        TypeSafeBlocSelector<ChatCubit, ChatState, _SendButtonData>(
+          selector: (state) => _SendButtonData(
+            canSend: state.canSend,
+            isLoading: state.isLoading,
+          ),
+          builder: (context, data) => Semantics(
+            button: true,
+            label: l10n.chatSendButton,
+            enabled: data.canSend,
+            child: IconButton(
+              tooltip: l10n.chatSendButton,
+              onPressed: data.canSend ? onSend : null,
+              icon: data.isLoading
+                  ? SizedBox.square(
+                      dimension: context.responsiveIconSize,
+                      child: CircularProgressIndicator(
+                        strokeWidth: 2,
+                        color: theme.colorScheme.primary,
+                      ),
+                    )
+                  : const Icon(Icons.send),
+            ),
+          ),
+        ),
+      ],
+    );
+  }
+}

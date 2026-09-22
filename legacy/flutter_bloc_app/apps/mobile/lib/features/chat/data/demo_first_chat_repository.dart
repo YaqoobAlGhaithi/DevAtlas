@@ -1,0 +1,115 @@
+import 'package:app_shared_flutter/app_shared_flutter.dart';
+import 'package:flutter/foundation.dart';
+import 'package:flutter_bloc_app/app/config/secret_config.dart';
+import 'package:flutter_bloc_app/features/chat/data/chat_remote_failure_mapper.dart';
+import 'package:flutter_bloc_app/features/chat/domain/chat_model_ids.dart';
+import 'package:flutter_bloc_app/features/chat/domain/chat_repository.dart';
+
+/// Tries the orchestration repository first, then falls back to the composite
+/// repository when orchestration can't be used or fails (unless strict).
+///
+/// Resolves `auto` for composite to 20B.
+class DemoFirstChatRepository implements ChatRepository {
+  new({
+    required ChatRepository renderRepository,
+    required ChatRepository compositeRepository,
+    required this._isRenderAttemptedFirst,
+    required this._isRenderStrict,
+    this._logOrchestrationDiagnostics,
+  }) : _render = renderRepository,
+       _composite = compositeRepository;
+
+  final ChatRepository _render;
+  final ChatRepository _composite;
+  final bool Function() _isRenderAttemptedFirst;
+  final bool Function() _isRenderStrict;
+  final void Function(String tag)? _logOrchestrationDiagnostics;
+
+  @override
+  ChatRemotePath? get chatRemoteTransportHint {
+    if (_isRenderAttemptedFirst()) {
+      return _render.chatRemoteTransportHint ??
+          _composite.chatRemoteTransportHint;
+    }
+    return _composite.chatRemoteTransportHint;
+  }
+
+  String? _compositeModel(String? model) {
+    final String? trimmed = model?.trim();
+    if (trimmed == null || trimmed.isEmpty) {
+      return null;
+    }
+    if (trimmed == kChatOrchestrationAutoModelId) {
+      return 'openai/gpt-oss-20b';
+    }
+    return trimmed;
+  }
+
+  @override
+  Future<ChatResult> sendMessage({
+    required List<String> pastUserInputs,
+    required List<String> generatedResponses,
+    required String prompt,
+    String? model,
+    String? conversationId,
+    String? clientMessageId,
+  }) async {
+    final bool renderFirst = _isRenderAttemptedFirst();
+    if (kDebugMode) {
+      AppLogger.info(
+        'Chat: DemoFirst.sendMessage surface=${SecretConfig.isChatRenderDemoSurface} '
+        'attemptsRenderFirst=$renderFirst -> '
+        '${renderFirst ? "render_then_maybe_composite" : "composite_only"}',
+      );
+      if (!renderFirst) {
+        _logOrchestrationDiagnostics?.call('demo_first_skipped_render');
+      }
+    }
+    if (!renderFirst) {
+      return await _composite.sendMessage(
+        pastUserInputs: pastUserInputs,
+        generatedResponses: generatedResponses,
+        prompt: prompt,
+        model: _compositeModel(model),
+        conversationId: conversationId,
+        clientMessageId: clientMessageId,
+      );
+    }
+
+    try {
+      return await _render.sendMessage(
+        pastUserInputs: pastUserInputs,
+        generatedResponses: generatedResponses,
+        prompt: prompt,
+        model: model,
+        conversationId: conversationId,
+        clientMessageId: clientMessageId,
+      );
+    } on ChatRemoteFailureException {
+      if (_isRenderStrict()) {
+        rethrow;
+      }
+      return await _composite.sendMessage(
+        pastUserInputs: pastUserInputs,
+        generatedResponses: generatedResponses,
+        prompt: prompt,
+        model: _compositeModel(model),
+        conversationId: conversationId,
+        clientMessageId: clientMessageId,
+      );
+    } on ChatException catch (e) {
+      if (_isRenderStrict()) {
+        rethrow;
+      }
+      mapDirectChatException(e);
+      return await _composite.sendMessage(
+        pastUserInputs: pastUserInputs,
+        generatedResponses: generatedResponses,
+        prompt: prompt,
+        model: _compositeModel(model),
+        conversationId: conversationId,
+        clientMessageId: clientMessageId,
+      );
+    }
+  }
+}

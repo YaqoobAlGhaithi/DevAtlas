@@ -1,0 +1,146 @@
+import 'package:design_system/responsive.dart';
+import 'package:flutter_bloc_app/features/igaming_demo/presentation/widgets/slot_symbol_text_style.dart';
+import 'package:material_ui/material_ui.dart';
+
+part 'slot_machine_spinner_reel.part.dart';
+
+/// Symbols shown on each reel (slot-machine style). Exposed for legend.
+const List<String> kSlotReelSymbols = <String>['7', '★', '◆', '●', '▲', '♦'];
+
+/// Height of one symbol cell in the reel window.
+const double _symbolHeight = 48;
+
+/// Width of one reel column.
+const double _reelWidth = 56;
+
+/// Number of full cycles to scroll during the spin (then ease out).
+const int _spinCycles = 8;
+
+/// Slot-machine style spinner: reels that spin for [duration] then stop.
+///
+/// When [staticProgress] is non-null, reels are shown at that progress (0.0–1.0)
+/// with no animation—e.g. use 1.0 to show the final spin result.
+///
+/// When [targetSymbolIndices] is non-null (length 3), each reel lands on that
+/// symbol index so the result matches the game outcome (three matching = win).
+class SlotMachineSpinner extends StatefulWidget {
+  const new({
+    required this.duration,
+    this.staticProgress,
+    this.targetSymbolIndices,
+    super.key,
+  });
+
+  final Duration duration;
+
+  /// If set, reels are drawn at this progress and no animation runs.
+  final double? staticProgress;
+
+  /// If set (length 3), each reel animates to show this symbol index at progress 1.0.
+  final List<int>? targetSymbolIndices;
+
+  @override
+  State<SlotMachineSpinner> createState() => _SlotMachineSpinnerState();
+}
+
+class _SlotMachineSpinnerState extends State<SlotMachineSpinner>
+    with TickerProviderStateMixin {
+  AnimationController? _controller;
+  Animation<double>? _animation;
+
+  @override
+  void initState() {
+    super.initState();
+    if (widget.staticProgress == null) {
+      _startAnimation();
+    }
+  }
+
+  void _startAnimation() {
+    if (_controller != null) return;
+    final controller = AnimationController(
+      vsync: this,
+      duration: widget.duration,
+    );
+    _controller = controller;
+    _animation = CurvedAnimation(parent: controller, curve: Curves.easeOut);
+    controller.forward();
+  }
+
+  @override
+  void didUpdateWidget(SlotMachineSpinner oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.staticProgress == null && widget.staticProgress != null) {
+      _controller?.dispose();
+      _controller = null;
+      _animation = null;
+    } else if (widget.staticProgress == null && _controller == null) {
+      _startAnimation();
+    }
+  }
+
+  @override
+  void dispose() {
+    _controller?.dispose();
+    super.dispose();
+  }
+
+  Widget _buildReelsAt(double progress) {
+    final theme = Theme.of(context);
+    final colorScheme = theme.colorScheme;
+    final textTheme = theme.textTheme;
+    final double cycleHeight = kSlotReelSymbols.length * _symbolHeight;
+    final List<int>? target = widget.targetSymbolIndices;
+    final bool useTargets = target != null && target.length == 3;
+
+    return Row(
+      mainAxisAlignment: MainAxisAlignment.center,
+      children: List<Widget>.generate(3, (reelIndex) {
+        final double reelOffset;
+        if (useTargets) {
+          final int idx = target[reelIndex].clamp(
+            0,
+            kSlotReelSymbols.length - 1,
+          );
+          final double targetOffset =
+              idx * _symbolHeight + _spinCycles * cycleHeight;
+          reelOffset = (progress * targetOffset) % cycleHeight;
+        } else {
+          final double maxOffset = _spinCycles * cycleHeight;
+          final double baseOffset = (progress * maxOffset) % cycleHeight;
+          final double phase = reelIndex * (cycleHeight / 3);
+          reelOffset = (baseOffset + phase) % cycleHeight;
+        }
+        return _ReelColumn(
+          symbols: kSlotReelSymbols,
+          scrollOffset: reelOffset,
+          symbolHeight: _symbolHeight,
+          reelWidth: _reelWidth,
+          textStyle: withSlotSymbolFallback(
+            textTheme.headlineSmall?.copyWith(
+              color: colorScheme.primary,
+              fontWeight: FontWeight.bold,
+            ),
+          ),
+          borderColor: colorScheme.outline,
+        );
+      }),
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final double? staticProgress = widget.staticProgress;
+    if (staticProgress != null) {
+      return _buildReelsAt(staticProgress);
+    }
+    final animation = _animation;
+    if (animation == null) {
+      return _buildReelsAt(0);
+    }
+    return AnimatedBuilder(
+      animation: animation,
+      builder: (context, _) => _buildReelsAt(animation.value),
+    );
+  }
+}

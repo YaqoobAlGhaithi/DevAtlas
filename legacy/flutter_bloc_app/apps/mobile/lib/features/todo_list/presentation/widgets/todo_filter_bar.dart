@@ -1,0 +1,101 @@
+import 'package:design_system/design_system.dart';
+import 'package:flutter_bloc_app/app/extensions/build_context_l10n.dart';
+import 'package:flutter_bloc_app/features/todo_list/presentation/cubit/todo_list_state.dart';
+import 'package:material_ui/material_ui.dart';
+
+double _todoFilterChipFontSize(BuildContext context) =>
+    context.responsiveCaptionSize.clamp(12.0, 18.0);
+
+class TodoFilterBar extends StatelessWidget {
+  const new({
+    required this.filter,
+    required this.hasCompleted,
+    required this.onFilterChanged,
+    required this.onClearCompleted,
+    super.key,
+  });
+
+  final TodoFilter filter;
+  final bool hasCompleted;
+  final ValueChanged<TodoFilter> onFilterChanged;
+  final VoidCallback? onClearCompleted;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = context.l10n;
+
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Wrap(
+          spacing: context.responsiveHorizontalGapS,
+          runSpacing: context.responsiveGapS,
+          children: [
+            _FilterChip(
+              label: l10n.todoListFilterAll,
+              isSelected: filter == TodoFilter.all,
+              onPressed: () => onFilterChanged(TodoFilter.all),
+            ),
+            _FilterChip(
+              label: l10n.todoListFilterActive,
+              isSelected: filter == TodoFilter.active,
+              onPressed: () => onFilterChanged(TodoFilter.active),
+            ),
+            _FilterChip(
+              label: l10n.todoListFilterCompleted,
+              isSelected: filter == TodoFilter.completed,
+              onPressed: () => onFilterChanged(TodoFilter.completed),
+            ),
+          ],
+        ),
+      ],
+    );
+  }
+}
+
+class _FilterChip extends StatelessWidget {
+  const new({
+    required this.label,
+    required this.isSelected,
+    required this.onPressed,
+  });
+
+  final String label;
+  final bool isSelected;
+  final VoidCallback onPressed;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final colors = theme.colorScheme;
+    final Color backgroundColor = isSelected ? colors.primary : colors.surface;
+    final Color foregroundColor = isSelected
+        ? colors.onPrimary
+        : colors.primary;
+    final BorderSide side = BorderSide(
+      color: isSelected ? colors.primary : colors.outlineVariant,
+      width: context.isDesktop
+          ? 1.5
+          : context.isTabletOrLarger
+          ? 1.3
+          : 1.2,
+    );
+
+    return PlatformAdaptive.outlinedButton(
+      context: context,
+      onPressed: onPressed,
+      backgroundColor: backgroundColor,
+      foregroundColor: foregroundColor,
+      borderRadius: BorderRadius.circular(context.responsiveBorderRadius),
+      side: side,
+      child: Text(
+        label,
+        style: theme.textTheme.labelLarge?.copyWith(
+          fontSize: _todoFilterChipFontSize(context),
+          fontWeight: FontWeight.w600,
+          color: foregroundColor,
+        ),
+      ),
+    );
+  }
+}

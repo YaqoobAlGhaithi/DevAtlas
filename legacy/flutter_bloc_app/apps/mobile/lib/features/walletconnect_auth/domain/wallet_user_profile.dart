@@ -1,0 +1,19 @@
+import 'package:flutter_bloc_app/features/walletconnect_auth/domain/nft_metadata.dart';
+import 'package:freezed_annotation/freezed_annotation.dart';
+
+part 'wallet_user_profile.freezed.dart';
+
+/// Immutable user profile stored at Firestore `users/{walletAddress}`.
+///
+/// Holds balance (off-chain + on-chain), rewards, lastClaim, and NFTs metadata.
+/// Domain model; serialization to/from Firestore is done in the data layer.
+@freezed
+abstract class WalletUserProfile with _$WalletUserProfile {
+  const factory({
+    @Default(0.0) double balanceOffChain,
+    @Default(0.0) double balanceOnChain,
+    @Default(0.0) double rewards,
+    DateTime? lastClaim,
+    @Default(<NftMetadata>[]) List<NftMetadata> nfts,
+  }) = _WalletUserProfile;
+}

@@ -1,0 +1,13 @@
+include: ../../analysis/workspace_lint_policy.yaml
+
+analyzer:
+  exclude:
+    - .dart_tool/**
+    - '**/.dart_tool/**'
+    - build/**
+    - android/**
+    - ios/**
+    - web/**
+    - windows/**
+    - macos/**
+    - linux/**

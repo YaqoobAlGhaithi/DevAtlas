@@ -1,0 +1,96 @@
+import 'dart:async';
+
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:design_system/design_system.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:flutter_bloc_app/app/extensions/build_context_l10n.dart';
+import 'package:flutter_bloc_app/app/utils/navigation.dart';
+import 'package:flutter_bloc_app/app/widgets/common_page_layout.dart';
+import 'package:flutter_bloc_app/features/auth/presentation/cubit/register/register_cubit.dart';
+import 'package:flutter_bloc_app/features/auth/presentation/cubit/register/register_state.dart';
+import 'package:flutter_bloc_app/features/auth/presentation/widgets/register_body.dart';
+import 'package:ilkersevim_type_safe_bloc/ilkersevim_type_safe_bloc.dart';
+import 'package:material_ui/material_ui.dart';
+
+class RegisterPage extends StatelessWidget {
+  const new({super.key});
+
+  @override
+  Widget build(BuildContext context) => BlocProvider(
+    create: (_) => RegisterCubit(),
+    child: TypeSafeBlocListener<RegisterCubit, RegisterState>(
+      listenWhen: (previous, current) =>
+          previous.submissionStatus != current.submissionStatus,
+      listener: (context, state) {
+        if (state.submissionStatus == RegisterSubmissionStatus.success) {
+          _handleSuccess(context, state);
+        }
+      },
+      child: const _RegisterView(),
+    ),
+  );
+}
+
+class _RegisterView extends StatelessWidget {
+  const new();
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final colorScheme = theme.colorScheme;
+    final l10n = context.l10n;
+
+    return CommonPageLayout(
+      title: l10n.registerTitle,
+      appBarBackgroundColor: colorScheme.surface,
+      appBarForegroundColor: colorScheme.onSurface,
+      cupertinoTitleStyle: theme.textTheme.titleMedium?.copyWith(
+        color: colorScheme.onSurface,
+      ),
+      useResponsiveBody: false,
+      body: const SafeArea(child: ResponsiveRegisterBody()),
+    );
+  }
+}
+
+void _handleSuccess(BuildContext context, RegisterState state) {
+  final cubit = context.cubit<RegisterCubit>();
+  final l10n = context.l10n;
+  final displayName = state.fullName.value.trim();
+
+  unawaited(
+    showAdaptiveDialog<void>(
+      context: context,
+      builder: (dialogContext) {
+        final bool isCupertino = PlatformAdaptive.isCupertino(context);
+        if (isCupertino) {
+          return CupertinoAlertDialog(
+            title: Text(l10n.registerDialogTitle),
+            content: Text(l10n.registerDialogMessage(displayName)),
+            actions: [
+              CupertinoDialogAction(
+                onPressed: () => NavigationUtils.maybePop(dialogContext),
+                child: Text(l10n.registerDialogOk),
+              ),
+            ],
+          );
+        }
+        return AlertDialog(
+          title: Text(l10n.registerDialogTitle),
+          content: Text(l10n.registerDialogMessage(displayName)),
+          actions: [
+            PlatformAdaptive.dialogAction(
+              context: dialogContext,
+              label: l10n.registerDialogOk,
+              onPressed: () => NavigationUtils.maybePop(dialogContext),
+            ),
+          ],
+        );
+      },
+    ).then((_) {
+      if (!cubit.isClosed) {
+        cubit.resetSubmissionStatus();
+      }
+    }),
+  );
+}

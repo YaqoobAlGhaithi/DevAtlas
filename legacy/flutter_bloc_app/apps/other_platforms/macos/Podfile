@@ -1,0 +1,91 @@
+source 'https://github.com/CocoaPods/Specs.git'
+
+platform :osx, '12.0'
+
+# CocoaPods analytics sends network stats synchronously affecting flutter build latency.
+ENV['COCOAPODS_DISABLE_STATS'] = 'true'
+
+project 'Runner', {
+  'Debug' => :debug,
+  'Profile' => :release,
+  'Release' => :release,
+}
+
+def flutter_root
+  generated_xcode_build_settings_path = File.expand_path(File.join('..', 'Flutter', 'ephemeral', 'Flutter-Generated.xcconfig'), __FILE__)
+  unless File.exist?(generated_xcode_build_settings_path)
+    raise "#{generated_xcode_build_settings_path} must exist. If you're running pod install manually, make sure \"flutter pub get\" is executed first"
+  end
+
+  File.foreach(generated_xcode_build_settings_path) do |line|
+    matches = line.match(/FLUTTER_ROOT\=(.*)/)
+    return matches[1].strip if matches
+  end
+  raise "FLUTTER_ROOT not found in #{generated_xcode_build_settings_path}. Try deleting Flutter-Generated.xcconfig, then run \"flutter pub get\""
+end
+
+require File.expand_path(File.join('packages', 'flutter_tools', 'bin', 'podhelper'), flutter_root)
+
+flutter_macos_podfile_setup
+
+# `apps/mobile/macos` is a symlink to this directory. Flutter's pod helper
+# normally reads `.flutter-plugins-dependencies` from the platform directory's
+# parent, which is `apps/other_platforms` after resolving this Podfile. Keep
+# generated plugin symlinks beside the macOS runner, but read the app's real
+# plugin graph so CocoaPods receives plugins without SwiftPM manifests.
+def flutter_install_macos_plugin_pods_from_mobile_app(macos_path, mobile_app_path)
+  symlink_dir = File.expand_path(File.join('Flutter', 'ephemeral', '.symlinks'), macos_path)
+  system('rm', '-rf', symlink_dir)
+
+  symlink_plugins_dir = File.expand_path('plugins', symlink_dir)
+  system('mkdir', '-p', symlink_plugins_dir)
+
+  dependencies_hash = flutter_parse_plugins_file(
+    File.join(mobile_app_path, '.flutter-plugins-dependencies'),
+  )
+  plugin_pods = flutter_get_plugins_list(dependencies_hash, 'macos')
+  swift_package_manager_enabled = flutter_get_swift_package_manager_enabled(
+    dependencies_hash,
+    'macos',
+  )
+
+  plugin_pods.each do |plugin_hash|
+    plugin_name = plugin_hash['name']
+    plugin_path = plugin_hash['path']
+    has_native_build = plugin_hash.fetch('native_build', true)
+    next unless plugin_name && plugin_path && has_native_build
+
+    platform_directory = plugin_hash.fetch('shared_darwin_source', false) ? 'darwin' : 'macos'
+    symlink = File.join(symlink_plugins_dir, plugin_name)
+    File.symlink(plugin_path, symlink)
+
+    relative = flutter_relative_path_from_podfile(symlink)
+    swift_package_exists = File.exist?(File.join(relative, platform_directory, plugin_name, 'Package.swift'))
+    next if swift_package_manager_enabled && swift_package_exists
+    next if swift_package_exists && !File.exist?(File.join(relative, platform_directory, "#{plugin_name}.podspec"))
+
+    pod plugin_name, path: File.join(relative, platform_directory)
+  end
+end
+
+target 'Runner' do
+  use_frameworks!
+
+  macos_path = File.dirname(File.realpath(__FILE__))
+  mobile_app_path = File.expand_path('../mobile', File.dirname(macos_path))
+  flutter_install_macos_engine_pod macos_path
+  flutter_install_macos_plugin_pods_from_mobile_app macos_path, mobile_app_path
+  target 'RunnerTests' do
+    inherit! :search_paths
+  end
+end
+
+post_install do |installer|
+  installer.pods_project.targets.each do |target|
+    flutter_additional_macos_build_settings(target)
+    target.build_configurations.each do |config|
+      # Xcode 27+ rejects targets below 12.0 (matches platform :osx above).
+      config.build_settings['MACOSX_DEPLOYMENT_TARGET'] = '12.0'
+    end
+  end
+end

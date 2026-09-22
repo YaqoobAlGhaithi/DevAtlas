@@ -1,0 +1,37 @@
+import 'package:freezed_annotation/freezed_annotation.dart';
+
+part 'iap_product.freezed.dart';
+
+enum IapProductType { consumable, nonConsumable, subscription }
+
+@freezed
+abstract class IapProduct with _$IapProduct {
+  const factory({
+    required String id,
+    required String title,
+    required String description,
+    required String priceLabel,
+    required IapProductType type,
+  }) = _IapProduct;
+}
+
+/// Demo product IDs used by the IAP demo.
+///
+/// These must match products you create in App Store Connect / Play Console
+/// to exercise the real store repository.
+class IapDemoProductIds {
+  new _();
+
+  static const consumableCredits100 = 'demo_consumable_credits_100';
+  static const nonConsumablePremium = 'demo_nonconsumable_premium';
+  static const subscriptionMonthly = 'demo_subscription_monthly';
+
+  /// Placeholder when the store stream errors without a product context.
+  static const unknownPurchaseStream = 'unknown_purchase_stream';
+
+  static const all = <String>[
+    consumableCredits100,
+    nonConsumablePremium,
+    subscriptionMonthly,
+  ];
+}

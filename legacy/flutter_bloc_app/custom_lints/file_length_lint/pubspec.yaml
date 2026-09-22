@@ -1,0 +1,20 @@
+name: file_length_lint
+publish_to: 'none'
+description: Native analyzer plugin that enforces a maximum Dart file length.
+version: 0.2.0
+
+environment:
+  sdk: ">=3.13.0 <4.0.0"
+resolution: workspace
+
+dependencies:
+  analysis_server_plugin: 0.3.23
+  analyzer: 10.0.2
+  analyzer_plugin: 0.14.17
+  yaml: ^3.1.4
+
+dev_dependencies:
+  analyzer_testing: 0.4.2
+  flutter_lints: ^6.0.0
+  test: ^1.31.1
+  test_reflective_loader: ^0.4.0

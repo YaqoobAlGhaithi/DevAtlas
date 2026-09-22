@@ -1,0 +1,14 @@
+import 'package:flutter_bloc_app/app/firebase/run_with_auth_user.dart';
+
+class _GoodRemoteTodoRepository {
+  Future<List<String>> fetchAll() async => _executeForUser<List<String>>(
+    operation: 'fetchAll',
+    action: (user) async => <String>[],
+  );
+
+  Future<void> save() async => _executeForUser<void>(
+    operation: 'save',
+    action: (user) async {},
+    onFailureFallback: () async {},
+  );
+}

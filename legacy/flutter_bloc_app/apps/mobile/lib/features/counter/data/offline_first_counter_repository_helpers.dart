@@ -1,0 +1,66 @@
+import 'package:flutter_bloc_app/features/counter/data/offline_first_counter_repository.dart'
+    show OfflineFirstCounterRepository;
+import 'package:flutter_bloc_app/features/counter/domain/counter_snapshot.dart';
+import 'package:utilities/utilities.dart';
+
+/// Snapshot merge and normalization helpers for [OfflineFirstCounterRepository].
+class OfflineFirstCounterRepositoryHelpers {
+  new _();
+
+  static CounterSnapshot normalizeSnapshot(
+    CounterSnapshot snapshot, {
+    required bool hasRemoteRepository,
+  }) {
+    final DateTime now = DateTime.now().toUtc();
+    final String changeId = snapshot.changeId ?? generateChangeId();
+    return snapshot.copyWith(
+      lastChanged: snapshot.lastChanged ?? now,
+      changeId: changeId,
+      synchronized: !hasRemoteRepository,
+      lastSyncedAt: hasRemoteRepository ? snapshot.lastSyncedAt : now,
+    );
+  }
+
+  /// Whether a queued pending snapshot should be pushed to remote.
+  ///
+  /// Symmetric to [shouldApplyRemote]: never push an older pending write over a
+  /// newer remote (multi-device stale queue replay).
+  static bool shouldPushPendingToRemote(
+    CounterSnapshot pendingSnapshot,
+    CounterSnapshot remoteSnapshot,
+  ) {
+    final DateTime? pending = pendingSnapshot.lastChanged;
+    final DateTime? remote = remoteSnapshot.lastChanged;
+
+    if (pending != null && remote != null && remote.isAfter(pending)) {
+      return false;
+    }
+    return true;
+  }
+
+  static bool shouldApplyRemote(
+    CounterSnapshot localSnapshot,
+    CounterSnapshot remoteSnapshot,
+  ) {
+    final DateTime? remote = remoteSnapshot.lastChanged;
+    final DateTime? local = localSnapshot.lastChanged;
+
+    // Never apply an older remote over a newer local (see TodoMergePolicy).
+    if (local != null && remote != null && local.isAfter(remote)) {
+      return false;
+    }
+
+    if (!localSnapshot.synchronized) {
+      if (local == null) return true;
+      if (remote == null) return false;
+      return remote.isAfter(local);
+    }
+
+    if (remoteSnapshot.count != localSnapshot.count) return true;
+    if (remote == null) return true;
+    if (local == null) return true;
+    return remote.isAfter(local);
+  }
+
+  static String generateChangeId() => generateOfflineChangeId();
+}

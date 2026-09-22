@@ -1,0 +1,59 @@
+import 'package:flutter_bloc_app/features/chat/domain/chat_message.dart';
+import 'package:flutter_bloc_app/features/chat/domain/chat_remote_path.dart';
+
+export 'chat_remote_path.dart';
+
+mixin ChatRepository {
+  Future<ChatResult> sendMessage({
+    required List<String> pastUserInputs,
+    required List<String> generatedResponses,
+    required String prompt,
+    String? model,
+    String? conversationId,
+    String? clientMessageId,
+  });
+
+  /// Hint for UI chrome when not mid-flight.
+  ChatRemotePath? get chatRemoteTransportHint;
+}
+
+class ChatException implements Exception {
+  const new(this.message);
+  final String message;
+
+  @override
+  String toString() => 'ChatException: $message';
+}
+
+/// Typed remote failure for Edge/direct paths (queue table + `supabase/README.md` codes).
+class ChatRemoteFailureException extends ChatException {
+  const new(
+    super.message, {
+    required this.code,
+    required this.retryable,
+    required this.isEdge,
+  });
+
+  /// Stable machine-readable code (e.g. `auth_required`, `upstream_unavailable`).
+  final String code;
+
+  /// When false, callers must not enqueue as offline retry (auth, rate limit, etc.).
+  final bool retryable;
+
+  /// True when the failure came from the Supabase Edge proxy response.
+  final bool isEdge;
+}
+
+/// Exception thrown when a chat message is queued for offline sync.
+class ChatOfflineEnqueuedException extends ChatException {
+  const new([super.message = 'Message queued; will sync when back online.']);
+}
+
+class const ChatResult({
+  required final ChatMessage reply,
+  required final List<String> pastUserInputs,
+  required final List<String> generatedResponses,
+
+  /// Which path produced this completion (for request-scoped transport chip).
+  final ChatRemotePath? transportUsed,
+});

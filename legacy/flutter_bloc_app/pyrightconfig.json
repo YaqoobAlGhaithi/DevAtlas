@@ -1,0 +1,15 @@
+{
+  "venvPath": "demos/render_chat_api",
+  "venv": ".venv",
+  "executionEnvironments": [
+    {
+      "root": "demos/render_chat_api",
+      "pythonVersion": "3.10"
+    },
+    {
+      "root": ".",
+      "pythonVersion": "3.10"
+    }
+  ],
+  "exclude": ["**/node_modules", "**/__pycache__", "**/.venv"]
+}

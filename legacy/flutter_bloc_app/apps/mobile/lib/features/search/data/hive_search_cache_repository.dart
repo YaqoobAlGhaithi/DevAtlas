@@ -1,0 +1,184 @@
+import 'package:flutter_bloc_app/features/search/data/search_result_dto.dart';
+import 'package:flutter_bloc_app/features/search/domain/search_cache_repository.dart';
+import 'package:flutter_bloc_app/features/search/domain/search_result.dart';
+import 'package:hive/hive.dart';
+import 'package:ilkersevim_json_isolate/ilkersevim_json_isolate.dart';
+import 'package:storage/storage.dart';
+
+/// Hive-backed implementation of [SearchCacheRepository].
+///
+/// Persists recent search queries and their results locally so the search UI
+/// can hydrate instantly and work offline.
+class HiveSearchCacheRepository extends HiveRepositoryBase
+    implements SearchCacheRepository {
+  new({required super.hiveService});
+
+  static const String _boxName = 'search_cache';
+  static const String _keyPrefix = 'query_';
+  static const String _keyRecentQueries = 'recent_queries';
+  static const int _maxRecentQueries = 50;
+
+  @override
+  String get boxName => _boxName;
+
+  static const String _schemaNamespace = 'search_cache:query_*';
+
+  @override
+  HiveBoxSchema? get schema => HiveBoxSchema(
+    boxName: boxName,
+    namespace: _schemaNamespace,
+    fingerprint: hiveSchemaFingerprints[_schemaNamespace] ?? 'dev-untracked',
+    cleanup: _cleanupLegacyAndMalformed,
+  );
+
+  @override
+  Future<List<SearchResult>?> loadCachedResults(String query) =>
+      StorageGuard.run<List<SearchResult>?>(
+        logContext: 'HiveSearchCacheRepository.loadCachedResults',
+        action: () async {
+          if (query.isEmpty) {
+            return null;
+          }
+          final Box<dynamic> box = await getBox();
+          final String key = '$_keyPrefix${_normalizeQuery(query)}';
+          final dynamic raw = box.get(key);
+          return await _parseStored(raw);
+        },
+        fallback: () => null,
+      );
+
+  @override
+  Future<void> saveCachedResults(String query, List<SearchResult> results) =>
+      StorageGuard.run<void>(
+        logContext: 'HiveSearchCacheRepository.saveCachedResults',
+        action: () async {
+          if (query.isEmpty) {
+            return;
+          }
+          await runWithBox((box) async {
+            final String normalizedQuery = _normalizeQuery(query);
+            final String key = '$_keyPrefix$normalizedQuery';
+
+            final List<Map<String, dynamic>> serialized = results
+                .map((r) => SearchResultDto.fromDomain(r).toJson())
+                .toList(growable: false);
+            await box.put(key, serialized);
+
+            await _addToRecentQueries(box, normalizedQuery);
+          });
+        },
+      );
+
+  @override
+  Future<List<String>> loadRecentQueries() => StorageGuard.run<List<String>>(
+    logContext: 'HiveSearchCacheRepository.loadRecentQueries',
+    action: () async {
+      final Box<dynamic> box = await getBox();
+      final dynamic raw = box.get(_keyRecentQueries);
+      if (raw is List<dynamic>) {
+        return raw
+            .whereType<String>()
+            .take(_maxRecentQueries)
+            .toList(growable: false);
+      }
+      return const <String>[];
+    },
+    fallback: () => const <String>[],
+  );
+
+  @override
+  Future<void> clearCache() => StorageGuard.run<void>(
+    logContext: 'HiveSearchCacheRepository.clearCache',
+    action: () => runWithBox((box) async {
+      final List<String> keys = box.keys
+          .whereType<String>()
+          .where((k) => k.startsWith(_keyPrefix))
+          .toList(growable: false);
+      for (final String key in keys) {
+        await safeDeleteKey(box, key);
+      }
+      await safeDeleteKey(box, _keyRecentQueries);
+    }),
+  );
+
+  Future<void> _addToRecentQueries(Box<dynamic> box, String query) async {
+    final dynamic raw = box.get(_keyRecentQueries);
+    final List<String> recent =
+        raw is List<dynamic>
+              ? raw.whereType<String>().toList(growable: true)
+              : <String>[]
+          ..remove(query)
+          ..insert(0, query);
+    final List<String> trimmed = recent
+        .take(_maxRecentQueries)
+        .toList(growable: false);
+    await box.put(_keyRecentQueries, trimmed);
+  }
+
+  Future<List<SearchResult>?> _parseStored(dynamic raw) async {
+    if (raw == null) {
+      return null;
+    }
+    if (raw is String && raw.isNotEmpty) {
+      try {
+        final List<dynamic> decoded = await decodeJsonList(raw);
+        return _parseIterable(decoded);
+      } on Exception {
+        return null;
+      }
+    }
+    if (raw is Iterable<dynamic>) {
+      return _parseIterable(raw);
+    }
+    return null;
+  }
+
+  List<SearchResult> _parseIterable(Iterable<dynamic> raw) => raw
+      .whereType<Map<dynamic, dynamic>>()
+      .map(_mapToResult)
+      .toList(growable: false);
+
+  SearchResult _mapToResult(Map<dynamic, dynamic> raw) {
+    final Map<String, dynamic> normalized = raw.map(
+      (dynamic key, dynamic value) => MapEntry(key.toString(), value),
+    );
+    return SearchResultDto.fromJson(normalized).toDomain();
+  }
+
+  String _normalizeQuery(String query) => query.trim().toLowerCase();
+
+  Future<void> _cleanupLegacyAndMalformed(
+    Box<dynamic> box, {
+    required String? fromFingerprint,
+  }) async {
+    // Cleanup only. Never clear the whole box.
+    final List<String> queryKeys = box.keys
+        .whereType<String>()
+        .where((k) => k.startsWith(_keyPrefix))
+        .toList(growable: false);
+
+    for (final String key in queryKeys) {
+      final dynamic raw = box.get(key);
+      if (raw == null) {
+        continue;
+      }
+      final bool readable = await _canParseStored(raw);
+      if (!readable) {
+        await safeDeleteKey(box, key);
+      }
+    }
+
+    final dynamic recentRaw = box.get(_keyRecentQueries);
+    if (recentRaw != null && recentRaw is! List<dynamic>) {
+      await safeDeleteKey(box, _keyRecentQueries);
+    }
+  }
+
+  Future<bool> _canParseStored(dynamic raw) async {
+    try {
+      return await _parseStored(raw) != null;
+    } on Exception {
+      return false;
+    }
+  }
+}

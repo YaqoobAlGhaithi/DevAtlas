@@ -1,0 +1,54 @@
+import 'package:hive/hive.dart';
+import 'package:storage/storage.dart';
+
+abstract interface class IapDemoCreditsStore {
+  Future<int> loadCredits();
+  Future<void> saveCredits(int credits);
+}
+
+class InMemoryIapDemoCreditsStore implements IapDemoCreditsStore {
+  new([this._credits = 0]);
+
+  int _credits;
+
+  @override
+  Future<int> loadCredits() async => _credits;
+
+  @override
+  Future<void> saveCredits(int credits) async {
+    _credits = credits;
+  }
+}
+
+class HiveIapDemoCreditsStore implements IapDemoCreditsStore {
+  new({required this._hiveService});
+
+  static const String _boxName = 'iap_demo';
+  static const String _keyCredits = 'credits';
+
+  final HiveService _hiveService;
+  Future<Box<dynamic>>? _box;
+
+  Future<Box<dynamic>> _getBox() => _box ??= _hiveService.openBox(_boxName);
+
+  @override
+  Future<int> loadCredits() => StorageGuard.run<int>(
+    logContext: 'HiveIapDemoCreditsStore.loadCredits',
+    action: () async {
+      final Box<dynamic> box = await _getBox();
+      final dynamic value = box.get(_keyCredits, defaultValue: 0);
+      return value is int ? value : 0;
+    },
+    fallback: () => 0,
+  );
+
+  @override
+  Future<void> saveCredits(int credits) => StorageGuard.run<void>(
+    logContext: 'HiveIapDemoCreditsStore.saveCredits',
+    action: () async {
+      final Box<dynamic> box = await _getBox();
+      await box.put(_keyCredits, credits);
+    },
+    fallback: () {},
+  );
+}

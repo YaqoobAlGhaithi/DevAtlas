@@ -1,0 +1,59 @@
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:flutter_bloc_app/app/utils/cubit_async_operations.dart';
+import 'package:flutter_bloc_app/features/staff_app_demo/domain/staff_demo_site.dart';
+import 'package:flutter_bloc_app/features/staff_app_demo/domain/staff_demo_site_repository.dart';
+
+enum StaffDemoSitesStatus { initial, loading, ready, error }
+
+class StaffDemoSitesState {
+  const new({
+    this.status = StaffDemoSitesStatus.initial,
+    this.sites = const <StaffDemoSite>[],
+    this.errorMessage,
+  });
+
+  final StaffDemoSitesStatus status;
+  final List<StaffDemoSite> sites;
+  final String? errorMessage;
+
+  StaffDemoSitesState copyWith({
+    StaffDemoSitesStatus? status,
+    List<StaffDemoSite>? sites,
+    String? errorMessage,
+  }) {
+    return StaffDemoSitesState(
+      status: status ?? this.status,
+      sites: sites ?? this.sites,
+      errorMessage: errorMessage,
+    );
+  }
+}
+
+class StaffDemoSitesCubit extends Cubit<StaffDemoSitesState> {
+  new({required this._repository}) : super(const StaffDemoSitesState());
+
+  final StaffDemoSiteRepository _repository;
+
+  Future<void> load() async {
+    emit(state.copyWith(status: StaffDemoSitesStatus.loading));
+
+    await CubitExceptionHandler.executeAsync<List<StaffDemoSite>>(
+      operation: _repository.listSites,
+      isAlive: () => !isClosed,
+      onSuccess: (sites) {
+        if (isClosed) return;
+        emit(state.copyWith(status: StaffDemoSitesStatus.ready, sites: sites));
+      },
+      onError: (message) {
+        if (isClosed) return;
+        emit(
+          state.copyWith(
+            status: StaffDemoSitesStatus.error,
+            errorMessage: message,
+          ),
+        );
+      },
+      logContext: 'StaffDemoSitesCubit.load',
+    );
+  }
+}

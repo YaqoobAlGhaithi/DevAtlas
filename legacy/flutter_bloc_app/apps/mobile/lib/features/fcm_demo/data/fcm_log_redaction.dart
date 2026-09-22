@@ -1,0 +1,50 @@
+import 'package:app_shared_flutter/app_shared_flutter.dart';
+import 'package:firebase_messaging/firebase_messaging.dart';
+import 'package:utilities/utilities.dart';
+
+/// Redacted FCM logging helpers — never log title, body, data values, or tokens.
+abstract final class FcmLogRedaction {
+  static Map<String, Object?> summaryFromPushMessage(PushMessage message) =>
+      <String, Object?>{
+        'source': message.source.name,
+        'hasMessageId': message.messageId.isNotEmpty,
+        'hasTitle': message.title?.isNotEmpty ?? false,
+        'hasBody': message.body?.isNotEmpty ?? false,
+        'dataKeyCount': message.data.length,
+      };
+
+  static Map<String, Object?> summaryFromRemoteMessage(
+    RemoteMessage message, {
+    required String source,
+  }) {
+    final String? title = message.notification?.title;
+    final String? body = message.notification?.body;
+    return <String, Object?>{
+      'source': source,
+      'hasMessageId': (message.messageId?.isNotEmpty ?? false),
+      'hasTitle': title?.isNotEmpty ?? false,
+      'hasBody': body?.isNotEmpty ?? false,
+      'dataKeyCount': message.data.length,
+    };
+  }
+
+  static void logPushMessage(String event, {required PushMessage message}) {
+    AppLogger.event(
+      AppLogLevel.debug,
+      event,
+      fields: summaryFromPushMessage(message),
+    );
+  }
+
+  static void logRemoteMessage(
+    String event, {
+    required RemoteMessage message,
+    required String source,
+  }) {
+    AppLogger.event(
+      AppLogLevel.debug,
+      event,
+      fields: summaryFromRemoteMessage(message, source: source),
+    );
+  }
+}

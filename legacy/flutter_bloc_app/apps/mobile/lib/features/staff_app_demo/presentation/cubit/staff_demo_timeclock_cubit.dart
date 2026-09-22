@@ -1,0 +1,129 @@
+import 'package:auth/auth.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:flutter_bloc_app/app/utils/cubit_async_operations.dart';
+import 'package:flutter_bloc_app/features/staff_app_demo/domain/staff_demo_open_entry_snapshot.dart';
+import 'package:flutter_bloc_app/features/staff_app_demo/domain/staff_demo_timeclock_local_store.dart';
+import 'package:flutter_bloc_app/features/staff_app_demo/domain/staff_demo_timeclock_repository.dart';
+import 'package:flutter_bloc_app/features/staff_app_demo/presentation/cubit/staff_demo_timeclock_state.dart';
+
+class StaffDemoTimeclockCubit extends Cubit<StaffDemoTimeclockState> {
+  new({
+    required this._authRepository,
+    required this._repository,
+    required this._localRepository,
+  }) : super(const StaffDemoTimeclockState());
+
+  final AuthRepository _authRepository;
+  final StaffDemoTimeclockRepository _repository;
+  final StaffDemoTimeclockLocalStore _localRepository;
+
+  String? _userId() => _authRepository.currentUser?.id;
+
+  Future<void> load() async {
+    final userId = _userId();
+    if (userId == null || userId.isEmpty) {
+      emit(
+        state.copyWith(
+          status: StaffDemoTimeclockStatus.error,
+          errorMessage: 'Not signed in.',
+        ),
+      );
+      return;
+    }
+    emit(state.copyWith(status: StaffDemoTimeclockStatus.busy));
+    await CubitExceptionHandler.executeAsync<StaffDemoOpenEntrySnapshot?>(
+      operation: () => _localRepository.loadOpenEntry(userId: userId),
+      isAlive: () => !isClosed,
+      onSuccess: (open) {
+        if (isClosed) return;
+        if (open == null) {
+          emit(
+            state.copyWith(
+              status: StaffDemoTimeclockStatus.ready,
+              openEntryId: null,
+              errorMessage: null,
+            ),
+          );
+          return;
+        }
+        emit(
+          state.copyWith(
+            status: StaffDemoTimeclockStatus.clockedIn,
+            openEntryId: open.entryId,
+            errorMessage: null,
+          ),
+        );
+      },
+      onError: (message) {
+        if (isClosed) return;
+        emit(
+          state.copyWith(
+            status: StaffDemoTimeclockStatus.error,
+            errorMessage: message,
+          ),
+        );
+      },
+      logContext: 'StaffDemoTimeclockCubit.load',
+    );
+  }
+
+  Future<void> clockIn() async {
+    if (state.status == StaffDemoTimeclockStatus.busy) return;
+    emit(state.copyWith(status: StaffDemoTimeclockStatus.busy));
+    await CubitExceptionHandler.executeAsync<StaffDemoClockResult>(
+      operation: () => _repository.clockIn(),
+      isAlive: () => !isClosed,
+      onSuccess: (result) {
+        if (isClosed) return;
+        emit(
+          state.copyWith(
+            status: StaffDemoTimeclockStatus.clockedIn,
+            openEntryId: result.entryId,
+            lastResult: result,
+            errorMessage: null,
+          ),
+        );
+      },
+      onError: (message) {
+        if (isClosed) return;
+        emit(
+          state.copyWith(
+            status: StaffDemoTimeclockStatus.error,
+            errorMessage: message,
+          ),
+        );
+      },
+      logContext: 'StaffDemoTimeclockCubit.clockIn',
+    );
+  }
+
+  Future<void> clockOut() async {
+    if (state.status == StaffDemoTimeclockStatus.busy) return;
+    emit(state.copyWith(status: StaffDemoTimeclockStatus.busy));
+    await CubitExceptionHandler.executeAsync<StaffDemoClockResult>(
+      operation: () => _repository.clockOut(),
+      isAlive: () => !isClosed,
+      onSuccess: (result) {
+        if (isClosed) return;
+        emit(
+          state.copyWith(
+            status: StaffDemoTimeclockStatus.ready,
+            openEntryId: null,
+            lastResult: result,
+            errorMessage: null,
+          ),
+        );
+      },
+      onError: (message) {
+        if (isClosed) return;
+        emit(
+          state.copyWith(
+            status: StaffDemoTimeclockStatus.error,
+            errorMessage: message,
+          ),
+        );
+      },
+      logContext: 'StaffDemoTimeclockCubit.clockOut',
+    );
+  }
+}

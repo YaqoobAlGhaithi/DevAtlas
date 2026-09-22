@@ -1,0 +1,65 @@
+part of 'calculator_keypad.dart';
+
+_ButtonConfig _digit(String label) =>
+    _ButtonConfig.number(label: label, command: DigitCommand(label));
+
+enum _ButtonType { number, operation, function }
+
+class _ButtonConfig {
+  const new _({
+    required this.label,
+    required this.type,
+    required this.command,
+    this.icon,
+    this.semanticsLabel,
+    this.tooltip,
+  });
+
+  const new number({
+    required String label,
+    required CalculatorCommand command,
+    String? semanticsLabel,
+    String? tooltip,
+  }) : this._(
+         label: label,
+         type: _ButtonType.number,
+         command: command,
+         semanticsLabel: semanticsLabel,
+         tooltip: tooltip,
+       );
+
+  const new operation({
+    required String label,
+    required CalculatorCommand command,
+    String? semanticsLabel,
+    String? tooltip,
+  }) : this._(
+         label: label,
+         type: _ButtonType.operation,
+         command: command,
+         semanticsLabel: semanticsLabel,
+         tooltip: tooltip,
+       );
+
+  const new function({
+    required String label,
+    required CalculatorCommand command,
+    IconData? icon,
+    String? semanticsLabel,
+    String? tooltip,
+  }) : this._(
+         label: label,
+         type: _ButtonType.function,
+         command: command,
+         icon: icon,
+         semanticsLabel: semanticsLabel,
+         tooltip: tooltip,
+       );
+
+  final String label;
+  final _ButtonType type;
+  final CalculatorCommand command;
+  final IconData? icon;
+  final String? semanticsLabel;
+  final String? tooltip;
+}

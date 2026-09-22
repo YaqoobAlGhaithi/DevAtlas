@@ -1,0 +1,135 @@
+import 'package:flutter_bloc_app/features/online_therapy_demo/data/fake/online_therapy_fake_api.dart';
+import 'package:flutter_bloc_app/features/online_therapy_demo/domain/domain.dart';
+import 'package:flutter_bloc_app/features/online_therapy_demo/domain/repositories.dart';
+
+class FakeTherapyAuthRepository implements TherapyAuthRepository {
+  new({required this._api});
+
+  final OnlineTherapyFakeApi _api;
+
+  @override
+  TherapyUser? get currentUser => _api.currentUser;
+
+  @override
+  Future<TherapyUser> login({
+    required String email,
+    required TherapyRole role,
+  }) => _api.login(email: email, role: role);
+
+  @override
+  Future<void> logout() => _api.logout();
+}
+
+class FakeTherapistRepository implements TherapistRepository {
+  new({required this._api});
+
+  final OnlineTherapyFakeApi _api;
+
+  @override
+  Future<TherapistProfile> getTherapist({required String therapistId}) =>
+      _api.getTherapist(therapistId: therapistId);
+
+  @override
+  Future<List<TherapistProfile>> listTherapists({
+    String? query,
+    String? specialty,
+    String? language,
+  }) => _api.listTherapists(
+    query: query,
+    specialty: specialty,
+    language: language,
+  );
+
+  @override
+  Future<List<AvailabilitySlot>> listAvailability({
+    required String therapistId,
+    required DateTime date,
+  }) => _api.listAvailability(therapistId: therapistId, date: date);
+}
+
+class FakeAppointmentRepository implements AppointmentRepository {
+  new({required this._api});
+
+  final OnlineTherapyFakeApi _api;
+
+  @override
+  Future<Appointment> cancelAppointment({
+    required String appointmentId,
+    required String reason,
+  }) => _api.cancelAppointment(appointmentId: appointmentId, reason: reason);
+
+  @override
+  Future<Appointment> createAppointment({
+    required String therapistId,
+    required DateTime startAt,
+    required DateTime endAt,
+  }) => _api.createAppointment(
+    therapistId: therapistId,
+    startAt: startAt,
+    endAt: endAt,
+  );
+
+  @override
+  Future<List<Appointment>> listAppointmentsForCurrentRole() =>
+      _api.listAppointmentsForCurrentRole();
+}
+
+class FakeTherapyMessagingRepository implements TherapyMessagingRepository {
+  new({required this._api});
+
+  final OnlineTherapyFakeApi _api;
+
+  @override
+  Future<List<Conversation>> listConversations() => _api.listConversations();
+
+  @override
+  Future<List<Message>> listMessages({required String conversationId}) =>
+      _api.listMessages(conversationId: conversationId);
+
+  @override
+  Future<Message> retryMessage({required String messageId}) =>
+      _api.retryMessage(messageId: messageId);
+
+  @override
+  Future<Message> sendMessage({
+    required String conversationId,
+    required String body,
+  }) => _api.sendMessage(conversationId: conversationId, body: body);
+}
+
+class FakeTherapyCallRepository implements TherapyCallRepository {
+  new({required this._api});
+
+  final OnlineTherapyFakeApi _api;
+
+  @override
+  Future<CallSession> createSession({required String appointmentId}) =>
+      _api.createCallSession(appointmentId: appointmentId);
+
+  @override
+  Future<CallSession> join({required String callSessionId}) =>
+      _api.joinCall(callSessionId: callSessionId);
+}
+
+class FakeTherapyAdminRepository implements TherapyAdminRepository {
+  new({required this._api});
+
+  final OnlineTherapyFakeApi _api;
+
+  @override
+  Future<TherapistProfile> approveTherapist({required String therapistId}) =>
+      _api.approveTherapist(therapistId: therapistId);
+
+  @override
+  Future<List<TherapistProfile>> listPendingTherapists() =>
+      _api.listPendingTherapists();
+}
+
+class FakeAuditRepository implements AuditRepository {
+  new({required this._api});
+
+  final OnlineTherapyFakeApi _api;
+
+  @override
+  Future<List<AuditEvent>> listEvents() => _api.listAuditEvents();
+}

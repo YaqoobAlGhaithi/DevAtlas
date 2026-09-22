@@ -1,0 +1,185 @@
+# Miscellaneous
+*.bak
+*.class
+*.log
+firepit-log.txt
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+figma-sync/
+GEMINI.md
+.cursor/*
+.cursorignore
+.playwright-mcp/
+
+# Node lockfile at repo root (functions/ has its own)
+/package-lock.json
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related — regenerable caches (see ./bin/clean-build-caches)
+**/doc/api/
+**/ios/Flutter/.last_build_id
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+# Directory itself + contents (**/build/** alone misses some empty/dir checks)
+**/build/
+**/build/**
+
+# Rust crate build outputs (secure_core_bridge and future native crates)
+**/rust/**/target/
+**/Cargo.toml.orig
+
+# Coverage outputs — regenerate: bash tool/test_coverage.sh
+# + dart run tool/update_coverage_summary.dart
+**/coverage/lcov.info
+**/coverage/lcov.base.info
+coverage/coverage_summary.md
+
+# Integration / perf / golden ephemeral outputs
+/artifacts/
+test/failures/
+
+# approval_tests: commit *.approved.*; ignore generated mismatches
+*.received.*
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Gradle cache (e.g. third_party plugin builds)
+**/.gradle/
+
+# Python bytecode caches (demos)
+**/__pycache__/
+
+# Node deps (keep local, never commit)
+**/node_modules/
+
+# Local secrets — never commit; copy from the tracked *.sample.json templates.
+/assets/config/secrets.json
+/apps/mobile/assets/config/secrets.json
+apps/mobile/android/app/google-services.json
+apps/mobile/ios/Runner/GoogleService-Info.plist
+apps/other_platforms/macos/Runner/GoogleService-Info.plist
+# Legacy root paths (ignore accidental copies outside apps/mobile/)
+/android/
+/ios/
+/linux/
+/macos/
+/windows/
+/functions/
+firebase.json
+# Tracked templates:
+# - assets/config/secrets.sample.json
+# - android/app/google-services.json.sample
+# - ios/Runner/GoogleService-Info.plist.sample
+# - macos/Runner/GoogleService-Info.plist.sample
+# - firebase.json.example
+# - docs/envrc.example
+# Placeholder `lib/firebase_options.dart` is committed so the app runs
+# without Firebase. `flutterfire configure` overwrites it; do not commit
+# real project config.
+third_party/pub/firebase_remote_config/example/lib/firebase_options.dart
+INTERVIEW_QA.md
+
+.config/
+# Local agent overlays (skills, symlinks, host-only policy); not part of the app build
+.agents/
+
+# Agent scorecard one-off exports (keep the rolling log tracked)
+analysis/agent_scorecard/scorecard-events-*.jsonl
+tmp_test_write.md
+.pr-body-tmp.md
+.env.android.release
+.env.ios.release
+fastlane/Matchfile
+fastlane/play-store-key.json
+fastlane/keys/*.json
+fastlane/report.xml
+
+# Ruby / Bundler (keep installs local, never commit)
+.bundle/
+vendor/bundle/
+vendor/cache/
+
+# Local direnv config (do not commit)
+.envrc
+
+# Local dotenv secrets for development (template: .env.example)
+.env
+.env.local
+
+# Local agent scorecard log (do not commit)
+analysis/agent_scorecard/scorecard-events.jsonl
+tmp/*
+tasks/*
+!tasks/lessons.md
+# Local per-host task trackers (not versioned)
+tasks/codex/
+tasks/cursor/
+CLAUDE.md
+docs/gstack_integration.md
+docs/app_for_small_business.txt
+*.original.md
+# `docs/audits/` (directory) blocks re-includes; use `*` + negation instead.
+docs/audits/*
+!docs/audits/README.md
+!docs/audits/code_quality_baseline_*.md
+!docs/audits/dedup_matrix_*.md
+!docs/audits/*_review_*.md
+
+# Python demo local virtualenv (e.g. demos/render_chat_api)
+demos/**/.venv/
+.codex/hooks.json
+skills-lock.json
+# Added by code-review-graph
+.code-review-graph/
+
+# CocoaPods caches (regenerate via pod install)
+ios/.cocoapods_cache/
+ios/Pods/
+macos/Pods/
+docs/code_graph.pdf
+docs/Harness Engineering.pdf
+docs/Harness_Engineering_Leveraging_Codex_OpenAI.pdf
+analysis/agent_scorecard/archive/scorecard-events-2026-03-24.jsonl.gz
+analysis/agent_scorecard/archive/scorecard-events-2026-03-25.jsonl.gz
+analysis/agent_scorecard/archive/*
+docs/Spot_Bad_AI_Generated_Code.pdf
+tool/firebase_secret_history_replacements.txt
+.gstack/
+.worktrees/
+
+# AI hardening generated outputs
+.repomix/
+ai/reports/.modular_metrics_latest.txt
+# Local plans only (not versioned); keep a tracked README as the routing stub
+docs/plans/*
+!docs/plans/README.md

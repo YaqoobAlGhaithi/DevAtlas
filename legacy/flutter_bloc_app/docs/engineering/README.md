@@ -1,0 +1,27 @@
+# Engineering documentation
+
+Operational quality, delivery controls, and technical maintenance. Start with
+[engineering decisions](../engineering-decisions.md) for cross-cutting context.
+
+| Need | Read |
+| --- | --- |
+| BuildContext scope and lifetime | [build_context_deep_dive.md](build_context_deep_dive.md) |
+| Critical human engineering skills | [critical_human_skills.md](critical_human_skills.md) — judgment, restraint, least surface when agents make typing cheap |
+| Widget/state fundamentals + production stories | [flutter_fundamentals_and_production_practices.md](flutter_fundamentals_and_production_practices.md) — Stateless/Stateful, widget tree, setState vs Cubit/BLoC, hot reload/restart; offline, perf, team structure, unreproducible crashes with repo evidence |
+| Validation lane | [validation_routing_fast_vs_full.md](validation_routing_fast_vs_full.md) |
+| Engineering proof | [engineering_quality_scorecard.md](engineering_quality_scorecard.md) |
+| Lint posture | [linter_rules_review.md](linter_rules_review.md) |
+| Custom lint authoring | [custom_lint_rules_guide.md](custom_lint_rules_guide.md) |
+| Code generation | [code_generation_guide.md](code_generation_guide.md) |
+| Platform workarounds | [workarounds.md](workarounds.md) |
+| Logging / localization | [logging.md](logging.md), [localization.md](localization.md) |
+| CI automation | [ci_automation.md](ci_automation.md) |
+| Dependency updates | [DEPENDENCY_UPDATES.md](DEPENDENCY_UPDATES.md) |
+| Shared utilities | [SHARED_UTILITIES.md](SHARED_UTILITIES.md) |
+| Anti-patterns | [flutter-anti-patterns.md](flutter-anti-patterns.md) |
+| Integration testing | [integration_test_policy.md](integration_test_policy.md) |
+| Play Store release SOP | [android_play_store_release_sop.md](android_play_store_release_sop.md) |
+| Delayed or background work | [delayed_work_guide.md](delayed_work_guide.md) |
+
+Put focused operations, quality controls, and maintenance guidance here. Keep
+repository-wide entry hubs at `docs/` root.

@@ -1,0 +1,81 @@
+#!/bin/bash
+# Shortcut command for local fast checklist sanity checks.
+# Usage: checklist-fast
+# Local only. Clean trees and narrow docs/tooling change sets only.
+
+show_help() {
+  cat <<'EOF'
+Usage: ./bin/checklist-fast [options]
+
+Local-only checklist sanity path.
+
+Options (forwarded to underlying runner):
+  --mode full|fast  Override CHECKLIST_MODE.
+  --explain        Print mode inputs, changed files, and auto-route decisions.
+  --print-changed  Print detected changed files (git) and exit 0.
+  --no-reuse       Force rerun (sets CHECKLIST_ALLOW_REUSE=0).
+  --help           Show this help.
+
+What it is for:
+- clean-tree local sanity runs
+- narrow local docs/tooling change sets
+
+What it refuses:
+- CI
+- broader app/runtime diffs
+
+What it runs:
+- syntax checks when relevant
+- doc link normalization
+- validation-doc sync check
+- agent asset drift check when relevant
+
+What it skips:
+- flutter pub get
+- flutter analyze
+- app validator suite
+- mix_lint
+- focused regression lanes
+- coverage
+
+Use ./bin/checklist for the full delivery gate.
+EOF
+}
+
+case "${1:-}" in
+  -h|--help|help)
+    show_help
+    exit 0
+    ;;
+esac
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+PROJECT_ROOT="$(cd "$SCRIPT_DIR/.." && pwd)"
+
+skill_inventory_path="$PROJECT_ROOT/docs/audits/skill_inventory_latest.json"
+
+if [ ! -f "$skill_inventory_path" ]; then
+  # Fallback: most recent dated inventory file (if present).
+  skill_inventory_path=""
+  for candidate in "$PROJECT_ROOT"/docs/audits/skill_inventory_*.json; do
+    if [ ! -f "$candidate" ]; then
+      continue
+    fi
+    if [ -z "$skill_inventory_path" ] || [ "$candidate" -nt "$skill_inventory_path" ]; then
+      skill_inventory_path="$candidate"
+    fi
+  done
+fi
+
+if [ -n "${skill_inventory_path:-}" ] && [ -f "$skill_inventory_path" ]; then
+  echo "info|skill budgets|report-only|$skill_inventory_path"
+  bash "$PROJECT_ROOT/tool/check_skill_budgets.sh" "$skill_inventory_path" report || true
+fi
+
+if [ -n "${CURSOR_AGENT_TRANSCRIPTS_ROOT:-}" ]; then
+  transcript_inventory_path="$PROJECT_ROOT/docs/audits/transcript_inventory_$(date +%F).json"
+  echo "info|transcripts|report-only|$transcript_inventory_path"
+  bash "$PROJECT_ROOT/tool/check_transcript_budgets.sh" "$transcript_inventory_path" || true
+fi
+
+exec env CHECKLIST_MODE=fast "$PROJECT_ROOT/tool/delivery_checklist.sh" "$@"

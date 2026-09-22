@@ -1,0 +1,171 @@
+import 'package:design_system/design_system.dart';
+import 'package:flutter_bloc_app/features/todo_list/domain/todo_item.dart';
+import 'package:freezed_annotation/freezed_annotation.dart';
+import 'package:utilities/utilities.dart';
+
+part 'todo_list_state.freezed.dart';
+
+enum TodoFilter { all, active, completed }
+
+enum TodoSortOrder {
+  dateDesc,
+  dateAsc,
+  titleAsc,
+  titleDesc,
+  priorityDesc,
+  priorityAsc,
+  dueDateAsc,
+  dueDateDesc,
+  manual,
+}
+
+@freezed
+abstract class TodoListState with _$TodoListState {
+  const factory({
+    @Default(ViewStatus.initial) ViewStatus status,
+    @Default(<TodoItem>[]) List<TodoItem> items,
+    @Default(TodoFilter.all) TodoFilter filter,
+    @Default('') String searchQuery,
+    @Default(TodoSortOrder.dateDesc) TodoSortOrder sortOrder,
+    @Default(<String, int>{}) Map<String, int> manualOrder,
+    @Default(<String>{}) Set<String> selectedItemIds,
+    @Default(0) int pendingSyncCount,
+    AppError? lastError,
+  }) = _TodoListState;
+
+  const new _();
+
+  bool get isLoading => status.isLoading;
+  bool get hasError => status.isError && lastError != null;
+  bool get hasItems => items.isNotEmpty;
+
+  List<TodoItem> get filteredItems {
+    // Early return if no items
+    if (items.isEmpty) {
+      return const <TodoItem>[];
+    }
+
+    // Apply filter
+    List<TodoItem> result = switch (filter) {
+      TodoFilter.all => items,
+      TodoFilter.active =>
+        items.where((item) => !item.isCompleted).toList(growable: false),
+      TodoFilter.completed =>
+        items.where((item) => item.isCompleted).toList(growable: false),
+    };
+
+    // Early return if filter resulted in empty list
+    if (result.isEmpty) {
+      return const <TodoItem>[];
+    }
+
+    // Apply search query if present
+    if (searchQuery.isNotEmpty) {
+      final String query = searchQuery.toLowerCase();
+      result = result
+          .where(
+            (item) =>
+                item.title.toLowerCase().contains(query) ||
+                (item.description?.toLowerCase().contains(query) ?? false),
+          )
+          .toList(growable: false);
+
+      // Early return if search resulted in empty list
+      if (result.isEmpty) {
+        return const <TodoItem>[];
+      }
+    }
+
+    // Apply sorting
+    return _applySorting(result);
+  }
+
+  static int _compareByUpdatedAtDesc(TodoItem a, TodoItem b) =>
+      b.updatedAt.compareTo(a.updatedAt);
+
+  static int _compareByDueDate(TodoItem a, TodoItem b, bool ascending) {
+    final DateTime? aDue = a.dueDate;
+    final DateTime? bDue = b.dueDate;
+    if (aDue == null && bDue == null) {
+      return _compareByUpdatedAtDesc(a, b);
+    }
+    if (aDue == null) return 1;
+    if (bDue == null) return -1;
+    final int dateCompare = ascending
+        ? aDue.compareTo(bDue)
+        : bDue.compareTo(aDue);
+    if (dateCompare != 0) return dateCompare;
+    return _compareByUpdatedAtDesc(a, b);
+  }
+
+  List<TodoItem> _applySorting(List<TodoItem> items) {
+    final List<TodoItem> sorted = List<TodoItem>.from(items);
+
+    switch (sortOrder) {
+      case TodoSortOrder.dateDesc:
+        sorted.sort((a, b) => _compareByUpdatedAtDesc(a, b));
+        break;
+      case TodoSortOrder.dateAsc:
+        sorted.sort((a, b) => a.updatedAt.compareTo(b.updatedAt));
+        break;
+      case TodoSortOrder.titleAsc:
+        sorted.sort(
+          (a, b) => a.title.toLowerCase().compareTo(b.title.toLowerCase()),
+        );
+        break;
+      case TodoSortOrder.titleDesc:
+        sorted.sort(
+          (a, b) => b.title.toLowerCase().compareTo(a.title.toLowerCase()),
+        );
+        break;
+      case TodoSortOrder.priorityDesc:
+        sorted.sort((a, b) {
+          final int priorityCompare = b.priorityValue.compareTo(
+            a.priorityValue,
+          );
+          if (priorityCompare != 0) return priorityCompare;
+          return _compareByUpdatedAtDesc(a, b);
+        });
+        break;
+      case TodoSortOrder.priorityAsc:
+        sorted.sort((a, b) {
+          final int priorityCompare = a.priorityValue.compareTo(
+            b.priorityValue,
+          );
+          if (priorityCompare != 0) return priorityCompare;
+          return _compareByUpdatedAtDesc(a, b);
+        });
+        break;
+      case TodoSortOrder.dueDateAsc:
+        sorted.sort((a, b) => _compareByDueDate(a, b, true));
+        break;
+      case TodoSortOrder.dueDateDesc:
+        sorted.sort((a, b) => _compareByDueDate(a, b, false));
+        break;
+      case TodoSortOrder.manual:
+        sorted.sort((a, b) {
+          final int orderA = manualOrder[a.id] ?? 0;
+          final int orderB = manualOrder[b.id] ?? 0;
+          if (orderA != orderB) {
+            return orderA.compareTo(orderB);
+          }
+          return _compareByUpdatedAtDesc(a, b);
+        });
+        break;
+    }
+
+    return List<TodoItem>.unmodifiable(sorted);
+  }
+
+  bool get hasCompleted => items.any((item) => item.isCompleted);
+
+  int get completedCount => items.where((item) => item.isCompleted).length;
+
+  int get activeCount => items.length - completedCount;
+
+  bool get hasSelectedItems => selectedItemIds.isNotEmpty;
+
+  bool isItemSelected(String itemId) => selectedItemIds.contains(itemId);
+
+  int get selectedCount => selectedItemIds.length;
+}

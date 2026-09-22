@@ -1,0 +1,112 @@
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:design_system/design_system.dart';
+import 'package:flutter_bloc_app/app/extensions/build_context_l10n.dart';
+import 'package:flutter_bloc_app/features/search/presentation/cubit/search_cubit.dart';
+import 'package:flutter_bloc_app/features/search/presentation/cubit/search_state.dart';
+import 'package:ilkersevim_type_safe_bloc/ilkersevim_type_safe_bloc.dart';
+import 'package:material_ui/material_ui.dart';
+
+class SearchTextField extends StatefulWidget {
+  const new({super.key});
+
+  @override
+  State<SearchTextField> createState() => _SearchTextFieldState();
+}
+
+class _SearchTextFieldState extends State<SearchTextField> {
+  late final TextEditingController _controller;
+
+  @override
+  void initState() {
+    super.initState();
+    _controller = TextEditingController();
+  }
+
+  @override
+  void dispose() {
+    _controller.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) =>
+      TypeSafeBlocListener<SearchCubit, SearchState>(
+        listenWhen: (prev, curr) => prev.query != curr.query,
+        listener: (context, state) {
+          if (state.query.isEmpty && _controller.text.isNotEmpty) {
+            _controller.clear();
+          }
+        },
+        child: Builder(
+          builder: (context) {
+            final l10n = context.l10n;
+            final theme = Theme.of(context);
+            final colors = theme.colorScheme;
+            final textStyle = theme.textTheme.bodyMedium?.copyWith(
+              color: colors.onSurface,
+              fontSize: context.responsiveBodySize,
+            );
+            final hintStyle = theme.textTheme.bodyMedium?.copyWith(
+              color: colors.onSurfaceVariant,
+              fontSize: context.responsiveBodySize,
+            );
+
+            final isCupertino = PlatformAdaptive.isCupertino(context);
+            final Widget textField = isCupertino
+                ? CupertinoTextField(
+                    controller: _controller,
+                    placeholder: l10n.searchHint,
+                    onChanged: (value) =>
+                        context.cubit<SearchCubit>().search(value),
+                    style: textStyle,
+                    padding: EdgeInsets.symmetric(
+                      horizontal: context.responsiveHorizontalGapL,
+                      vertical: context.responsiveGapM,
+                    ),
+                    decoration: const BoxDecoration(),
+                  )
+                : PlatformAdaptive.textField(
+                    context: context,
+                    controller: _controller,
+                    hintText: l10n.searchHint,
+                    onChanged: (value) =>
+                        context.cubit<SearchCubit>().search(value),
+                    style: textStyle,
+                    decoration: InputDecoration(
+                      border: InputBorder.none,
+                      contentPadding: EdgeInsets.symmetric(
+                        horizontal: context.responsiveHorizontalGapL,
+                        vertical: context.responsiveGapM,
+                      ),
+                      hintText: l10n.searchHint,
+                      hintStyle: hintStyle,
+                    ),
+                  );
+
+            final borderRadius = BorderRadius.circular(
+              context.responsiveBorderRadius,
+            );
+
+            return ConstrainedBox(
+              constraints: BoxConstraints(
+                minHeight: context.responsiveButtonHeight,
+              ),
+              child: DecoratedBox(
+                decoration: BoxDecoration(
+                  color: colors.surface,
+                  border: Border.all(color: colors.onSurface, width: 2),
+                  borderRadius: borderRadius,
+                ),
+                child: Padding(
+                  padding: const EdgeInsets.all(2),
+                  child: ClipRRect(
+                    borderRadius: borderRadius,
+                    child: textField,
+                  ),
+                ),
+              ),
+            );
+          },
+        ),
+      );
+}

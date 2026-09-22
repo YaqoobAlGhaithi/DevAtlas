@@ -1,0 +1,77 @@
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+        maven { url "https://jitpack.io" }
+    }
+}
+
+rootProject.buildDir = "../build"
+subprojects {
+    project.buildDir = "${rootProject.buildDir}/${project.name}"
+}
+
+subprojects { subproject ->
+    configurations.configureEach {
+        // The legacy SQLCipher artifact ships 4 KB-aligned 64-bit .so files,
+        // which fails Play's 16 KB page-size compatibility checks.
+        exclude group: "net.zetetic", module: "android-database-sqlcipher"
+    }
+}
+
+tasks.register("clean", Delete) {
+    delete rootProject.buildDir
+}
+
+// Fix "Namespace not specified" and manifest package attribute for plugin modules (e.g. wallet_connect_v2) when using AGP 8+.
+// See docs/firebase_app_distribution.md § Namespace not specified (Android).
+subprojects { subproject ->
+    subproject.afterEvaluate {
+        if (subproject.plugins.hasPlugin("com.android.library")) {
+            subproject.android {
+                if (namespace == null || namespace.isEmpty()) {
+                    namespace = (subproject.group ?: "unknown").toString() + ".android"
+                }
+                // Vendored/plugin modules often pin an older compileSdk; align with the app
+                // so androidx AAR metadata checks (e.g. reactive_ble_mobile) pass on AGP 8+.
+                // App compileSdk is 37 for permission_handler_android 14.
+                compileSdk 37
+                compileSdkVersion 37
+                // wallet_connect_v2: AGP 8+ rejects package in AndroidManifest; set namespace in build.gradle to match.
+                if (subproject.name == "wallet_connect_v2") {
+                    namespace = "com.avacus.wallet_connect_v2"
+                }
+            }
+        }
+    }
+}
+
+// Strip package attribute from wallet_connect_v2 manifest (AGP 8+ rejects it when namespace is in build.gradle).
+subprojects { subproject ->
+    if (subproject.name == "wallet_connect_v2") {
+        subproject.tasks.configureEach { task ->
+            if (task.name.contains("processReleaseManifest") || task.name.contains("processDebugManifest")) {
+                task.doFirst {
+                    def manifest = subproject.file("src/main/AndroidManifest.xml")
+                    if (manifest.exists()) {
+                        def text = manifest.text.replaceFirst(/\s+package="[^"]*"/, " ")
+                        manifest.text = text
+                    }
+                }
+            }
+        }
+    }
+}
+
+// firebase_auth 6.6+ Kotlin references Checker Framework init qualifiers; without
+// checker-qual on the compile classpath, KGP 2.4 + AGP built-in Kotlin fails
+// compileDebugKotlin locally (CI build lane does not assemble Android APK).
+subprojects { subproject ->
+    subproject.afterEvaluate {
+        if (subproject.name == "firebase_auth") {
+            subproject.dependencies {
+                compileOnly "org.checkerframework:checker-qual:3.49.3"
+            }
+        }
+    }
+}

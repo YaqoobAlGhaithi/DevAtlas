@@ -1,0 +1,2829 @@
+{
+  "@@locale": "tr",
+  "autoLabel": "Otomatik",
+  "pausedLabel": "Duraklatıldı",
+  "nextAutoDecrementIn": "Sonraki otomatik azaltım: {s}s",
+  "@nextAutoDecrementIn": {
+    "placeholders": {
+      "s": {
+        "type": "int"
+      }
+    }
+  },
+  "autoDecrementPaused": "Otomatik azaltım duraklatıldı",
+  "lastChangedLabel": "Son değişiklik:",
+  "@lastChangedLabel": {},
+  "appTitle": "Flutter Demo",
+  "homeTitle": "Ana Sayfa",
+  "pushCountLabel": "Butona bu kadar kez bastınız:",
+  "incrementTooltip": "+",
+  "decrementTooltip": "-",
+  "loadErrorMessage": "Kaydedilmiş sayaç yüklenemedi",
+  "saveErrorMessage": "Sayaç kaydedilemedi",
+  "startAutoHint": "Sayı 0 iken otomatik azalma için +'ya dokunun",
+  "cannotGoBelowZero": "Sayı 0'ın altına inemez",
+  "openExampleTooltip": "Örnek sayfayı aç",
+  "openCaseStudyDemoTooltip": "Diş hekimi vaka çalışması demoyu aç",
+  "openCalculatorTooltip": "Ödeme hesaplayıcısını aç",
+  "examplePageTitle": "Örnek Sayfa",
+  "examplePageDescription": "Bu sayfa GoRouter ile yönlendirmeyi gösterir.",
+  "exampleBackButtonLabel": "Sayaca dön",
+  "exampleNativeInfoButton": "Yerel bilgileri getir",
+  "exampleNativeInfoTitle": "Platform bilgisi",
+  "exampleNativeInfoError": "Yerel platform bilgisi alınamadı.",
+  "exampleNativeInfoDialogTitle": "Platform ayrıntıları",
+  "@exampleNativeInfoDialogTitle": {
+    "description": "Yerel platform bilgilerini gösteren uyarlanabilir ileti başlığı"
+  },
+  "exampleNativeInfoDialogPlatformLabel": "Platform",
+  "@exampleNativeInfoDialogPlatformLabel": {
+    "description": "Platform adını gösteren etiket"
+  },
+  "exampleNativeInfoDialogVersionLabel": "Sürüm",
+  "@exampleNativeInfoDialogVersionLabel": {
+    "description": "Platform sürümünü gösteren etiket"
+  },
+  "exampleNativeInfoDialogManufacturerLabel": "Üretici",
+  "@exampleNativeInfoDialogManufacturerLabel": {
+    "description": "Platform üreticisini gösteren etiket"
+  },
+  "exampleNativeInfoDialogModelLabel": "Model",
+  "@exampleNativeInfoDialogModelLabel": {
+    "description": "Platform modelini gösteren etiket"
+  },
+  "exampleNativeInfoDialogBatteryLabel": "Pil seviyesi",
+  "@exampleNativeInfoDialogBatteryLabel": {
+    "description": "Pil seviyesini gösteren etiket"
+  },
+  "exampleDialogCloseButton": "Kapat",
+  "@exampleDialogCloseButton": {
+    "description": "Platform bilgisi iletişim kutusunu kapatan düğmenin etiketi"
+  },
+  "settingsBiometricPrompt": "Ayarları açmak için kimliğinizi doğrulayın",
+  "settingsBiometricFailed": "Kimliğiniz doğrulanamadı.",
+  "settingsBiometricUnavailable": "Biyometrik kimlik doğrulama web’de kullanılamıyor. Ayarlar açılıyor.",
+  "exampleRunIsolatesButton": "İzole örneklerini çalıştır",
+  "exampleIsolateParallelPending": "Paralel görevler çalıştırılıyor...",
+  "exampleIsolateFibonacciLabel": "Fibonacci({input}) = {value}",
+  "@exampleIsolateFibonacciLabel": {
+    "placeholders": {
+      "input": {
+        "type": "int"
+      },
+      "value": {
+        "type": "int"
+      }
+    }
+  },
+  "exampleIsolateParallelComplete": "Paralel iki kat değerler: {values} ({milliseconds} ms içinde tamamlandı)",
+  "@exampleIsolateParallelComplete": {
+    "placeholders": {
+      "values": {
+        "type": "String"
+      },
+      "milliseconds": {
+        "type": "int"
+      }
+    }
+  },
+  "calculatorTitle": "Ödeme hesaplayıcısı",
+  "calculatorSummaryHeader": "Ödeme özeti",
+  "calculatorResultLabel": "Sonuç",
+  "calculatorSubtotalLabel": "Ara toplam",
+  "calculatorTaxLabel": "Vergi ({rate})",
+  "calculatorTipLabel": "Bahşiş ({rate})",
+  "calculatorTotalLabel": "Tahsil edilecek tutar",
+  "calculatorTaxPresetsLabel": "Vergi seçenekleri",
+  "calculatorCustomTaxLabel": "Özel vergi",
+  "calculatorCustomTaxDialogTitle": "Özel vergi",
+  "calculatorCustomTaxFieldLabel": "Vergi yüzdesi",
+  "calculatorResetTax": "Vergiyi sıfırla",
+  "calculatorTipRateLabel": "Bahşiş seçenekleri",
+  "calculatorCustomTipLabel": "Özel bahşiş",
+  "calculatorResetTip": "Bahşişi temizle",
+  "calculatorCustomTipDialogTitle": "Özel bahşiş",
+  "calculatorCustomTipFieldLabel": "Bahşiş yüzdesi",
+  "calculatorCancel": "İptal",
+  "calculatorApply": "Uygula",
+  "calculatorKeypadHeader": "Tuş takımı",
+  "calculatorClearLabel": "Temizle",
+  "calculatorBackspace": "Geri sil",
+  "calculatorPercentCommand": "Yüzde",
+  "calculatorToggleSign": "İşareti değiştir",
+  "calculatorDecimalPointLabel": "Ondalık ayırıcı",
+  "calculatorErrorTitle": "Hata",
+  "calculatorErrorDivisionByZero": "Sıfıra bölme yapılamaz",
+  "calculatorErrorInvalidResult": "Sonuç geçerli bir sayı değil",
+  "calculatorErrorNonPositiveTotal": "Toplam sıfırdan büyük olmalıdır",
+  "calculatorEquals": "Toplamı hesapla",
+  "calculatorPaymentTitle": "Ödeme özeti",
+  "calculatorNewCalculation": "Yeni hesaplama",
+  "openChartsTooltip": "Grafikleri aç",
+  "openGraphqlTooltip": "GraphQL örneğini aç",
+  "openSettingsTooltip": "Ayarları aç",
+  "settingsPageTitle": "Ayarlar",
+  "settingsThrowTestException": "Test istisnası fırlat",
+  "accountSectionTitle": "Hesap",
+  "@accountSectionTitle": {
+    "description": "Hesap ve kimlik doğrulama bölümünün başlığı"
+  },
+  "accountSignedInAs": "{name} olarak oturum açıldı",
+  "@accountSignedInAs": {
+    "description": "O anda oturum açmış kullanıcıyı gösteren etiket",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "accountSignedOutLabel": "Oturum açılmadı.",
+  "@accountSignedOutLabel": {
+    "description": "Herhangi bir kullanıcı oturum açmadığında gösterilen etiket"
+  },
+  "accountSignInButton": "Oturum aç",
+  "@accountSignInButton": {
+    "description": "Kullanıcıyı giriş akışına yönlendiren buton etiketi"
+  },
+  "accountManageButton": "Hesabı yönet",
+  "@accountManageButton": {
+    "description": "Profil yönetimi sayfasını açan buton etiketi"
+  },
+  "accountGuestLabel": "Misafir hesabı kullanılıyor",
+  "@accountGuestLabel": {
+    "description": "Geçerli kullanıcı anonim olduğunda gösterilen etiket"
+  },
+  "accountGuestDescription": "Anonim olarak oturum açtınız. Verilerinizi cihazlar arasında senkronlamak için bir hesap oluşturun.",
+  "@accountGuestDescription": {
+    "description": "Misafir kullanıcıları hesap oluşturmaya teşvik eden açıklama"
+  },
+  "accountUpgradeButton": "Hesap oluştur veya bağla",
+  "@accountUpgradeButton": {
+    "description": "Anonim kullanıcıları yükseltmeye davet eden buton"
+  },
+  "themeSectionTitle": "Görünüm",
+  "themeModeSystem": "Sistem varsayılanı",
+  "themeModeLight": "Açık",
+  "themeModeDark": "Koyu",
+  "languageSectionTitle": "Dil",
+  "languageSystemDefault": "Cihaz dilini kullan",
+  "languageEnglish": "İngilizce",
+  "languageTurkish": "Türkçe",
+  "languageGerman": "Almanca",
+  "languageFrench": "Fransızca",
+  "languageSpanish": "İspanyolca",
+  "languageArabic": "Arapça",
+  "appInfoSectionTitle": "Uygulama bilgileri",
+  "@appInfoSectionTitle": {
+    "description": "Uygulama meta verilerinin gösterildiği bölümün başlığı"
+  },
+  "settingsRemoteConfigSectionTitle": "Uzak yapılandırma",
+  "@settingsRemoteConfigSectionTitle": {
+    "description": "Uzak yapılandırma durumunu gösteren geliştirici bölümünün başlığı"
+  },
+  "settingsRemoteConfigStatusIdle": "İlk veri bekleniyor",
+  "@settingsRemoteConfigStatusIdle": {
+    "description": "Herhangi bir uzak yapılandırma çağrısı tamamlanmadan önce gösterilen durum etiketi"
+  },
+  "settingsRemoteConfigStatusLoading": "Güncel değerler yükleniyor...",
+  "@settingsRemoteConfigStatusLoading": {
+    "description": "Uzak yapılandırma değerleri alınırken gösterilen durum etiketi"
+  },
+  "settingsRemoteConfigStatusLoaded": "Güncel değerler yüklendi",
+  "@settingsRemoteConfigStatusLoaded": {
+    "description": "Değerler başarıyla yüklendiğinde gösterilen durum etiketi"
+  },
+  "settingsRemoteConfigStatusError": "Uzak yapılandırma alınamadı",
+  "@settingsRemoteConfigStatusError": {
+    "description": "Uzak yapılandırma çağrısı başarısız olduğunda gösterilen durum etiketi"
+  },
+  "settingsRemoteConfigErrorLabel": "Son hata",
+  "@settingsRemoteConfigErrorLabel": {
+    "description": "En son uzak yapılandırma hata mesajını başlatan etiket"
+  },
+  "remoteConfigAwesomeFeatureEnabled": "Awesome özelliği etkin",
+  "@remoteConfigAwesomeFeatureEnabled": {
+    "description": "Awesome özelliği bayrağı etkin olduğunda gösterilen mesaj"
+  },
+  "settingsRemoteConfigFlagLabel": "Awesome özelliği bayrağı",
+  "@settingsRemoteConfigFlagLabel": {
+    "description": "Şu anki awesome feature bayrağını gösteren etiket"
+  },
+  "settingsRemoteConfigFlagEnabled": "Etkin",
+  "@settingsRemoteConfigFlagEnabled": {
+    "description": "Bir boolean bayrak etkin olduğunda gösterilen metin"
+  },
+  "settingsRemoteConfigFlagDisabled": "Devre dışı",
+  "@settingsRemoteConfigFlagDisabled": {
+    "description": "Bir boolean bayrak devre dışı olduğunda gösterilen metin"
+  },
+  "settingsRemoteConfigTestValueLabel": "Test değeri",
+  "@settingsRemoteConfigTestValueLabel": {
+    "description": "Geçerli uzak yapılandırma test değerini gösteren etiket"
+  },
+  "settingsRemoteConfigTestValueEmpty": "Ayarlanmamış",
+  "@settingsRemoteConfigTestValueEmpty": {
+    "description": "Test değeri boş olduğunda gösterilen yer tutucu"
+  },
+  "settingsRemoteConfigRetryButton": "Yeniden getir",
+  "@settingsRemoteConfigRetryButton": {
+    "description": "Uzak yapılandırmayı yeniden getiren düğme etiketi"
+  },
+  "settingsRemoteConfigClearCacheButton": "Yapılandırma önbelleğini temizle",
+  "@settingsRemoteConfigClearCacheButton": {
+    "description": "Uzak Yapılandırma'nın yerel önbelleğini temizleyen düğme etiketi"
+  },
+  "settingsSyncDiagnosticsTitle": "Senkronizasyon tanılama",
+  "@settingsSyncDiagnosticsTitle": {
+    "description": "Geliştiriciye özel senkronizasyon tanılama bölümünün başlığı"
+  },
+  "settingsSyncDiagnosticsEmpty": "Henüz senkronizasyon çalıştırması yok.",
+  "@settingsSyncDiagnosticsEmpty": {
+    "description": "Henüz özet yokken gösterilen yer tutucu metin"
+  },
+  "settingsSyncLastRunLabel": "Son çalıştırma: {timestamp}",
+  "@settingsSyncLastRunLabel": {
+    "description": "Son senkronizasyon zaman damgasını gösteren etiket",
+    "placeholders": {
+      "timestamp": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsSyncOperationsLabel": "İşlem: {processed} tamamlandı, {failed} başarısız",
+  "@settingsSyncOperationsLabel": {
+    "description": "Son senkronizasyonda işlenen/başarısız olan işlemleri gösteren etiket",
+    "placeholders": {
+      "processed": {
+        "type": "int"
+      },
+      "failed": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsSyncPendingLabel": "Başlangıçtaki bekleyen: {count}",
+  "@settingsSyncPendingLabel": {
+    "description": "Son senkronizasyon başlangıcındaki bekleyen işlem sayısını gösterir",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsSyncPrunedLabel": "Temizlenen: {count}",
+  "@settingsSyncPrunedLabel": {
+    "description": "Senkronizasyon sonrası temizlenen kuyruk elemanlarını gösterir",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsSyncDurationLabel": "Süre: {ms}ms",
+  "@settingsSyncDurationLabel": {
+    "description": "Son senkronizasyon süresini milisaniye cinsinden gösterir",
+    "placeholders": {
+      "ms": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsSyncHistoryTitle": "Son senkronizasyonlar",
+  "@settingsSyncHistoryTitle": {
+    "description": "Tanılama bölümündeki senkronizasyon geçmişi başlığı"
+  },
+  "settingsGraphqlCacheSectionTitle": "GraphQL önbelleği",
+  "@settingsGraphqlCacheSectionTitle": {
+    "description": "GraphQL demo önbelleğini temizleyen geliştirici bölümünün başlığı"
+  },
+  "settingsGraphqlCacheDescription": "GraphQL demo'sunda kullanılan ülke/kıta önbelleğini temizle. Veriler bir sonraki yüklemede yenilenir.",
+  "@settingsGraphqlCacheDescription": {
+    "description": "GraphQL demo önbelleğinin ne yaptığını açıklayan metin"
+  },
+  "settingsGraphqlCacheClearButton": "GraphQL önbelleğini temizle",
+  "@settingsGraphqlCacheClearButton": {
+    "description": "GraphQL demo verilerini temizleyen düğme etiketi"
+  },
+  "settingsGraphqlCacheClearedMessage": "GraphQL önbelleği temizlendi",
+  "@settingsGraphqlCacheClearedMessage": {
+    "description": "GraphQL önbelleği temizlendikten sonra gösterilen onay mesajı"
+  },
+  "settingsGraphqlCacheErrorMessage": "GraphQL önbelleği temizlenemedi",
+  "@settingsGraphqlCacheErrorMessage": {
+    "description": "GraphQL önbelleği temizlenemezse gösterilen hata mesajı"
+  },
+  "settingsProfileCacheSectionTitle": "Profil önbelleği",
+  "@settingsProfileCacheSectionTitle": {
+    "description": "Profil önbelleğini yöneten geliştirici bölümünün başlığı"
+  },
+  "settingsProfileCacheDescription": "Profil ekranını çevrimdışı göstermek için kullanılan yerel profil anlık görüntüsünü temizleyin.",
+  "@settingsProfileCacheDescription": {
+    "description": "Profil önbelleğinin ne yaptığını açıklayan yardımcı metin"
+  },
+  "settingsProfileCacheClearButton": "Profil önbelleğini temizle",
+  "@settingsProfileCacheClearButton": {
+    "description": "Önbelleğe alınan profil anlık görüntüsünü temizleyen düğme etiketi"
+  },
+  "settingsProfileCacheClearedMessage": "Profil önbelleği temizlendi",
+  "@settingsProfileCacheClearedMessage": {
+    "description": "Profil önbelleği temizlendikten sonra gösterilen onay mesajı"
+  },
+  "settingsProfileCacheErrorMessage": "Profil önbelleği temizlenemedi",
+  "@settingsProfileCacheErrorMessage": {
+    "description": "Profil önbelleği temizleme işlemi başarısız olursa gösterilen hata mesajı"
+  },
+  "settingsDiagnosticsLastSyncedAt": "Son eşitleme: {formattedDate} {formattedTime}",
+  "@settingsDiagnosticsLastSyncedAt": {
+    "description": "Diagnostics line showing when data was last synced; date and time are preformatted for the locale",
+    "placeholders": {
+      "formattedDate": {
+        "type": "String"
+      },
+      "formattedTime": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsDiagnosticsCacheSizeKb": "Önbellek boyutu: {kilobytes} KB",
+  "@settingsDiagnosticsCacheSizeKb": {
+    "description": "Diagnostics line for approximate local cache size in kilobytes",
+    "placeholders": {
+      "kilobytes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsDiagnosticsDataSource": "Kaynak: {name}",
+  "@settingsDiagnosticsDataSource": {
+    "description": "Diagnostics line naming the configuration data source",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "networkRetryingSnackBarMessage": "Yeniden deneniyor…",
+  "@networkRetryingSnackBarMessage": {
+    "description": "Ağ isteği otomatik olarak yeniden denenirken gösterilen kısa snackbar mesajı"
+  },
+  "appInfoVersionLabel": "Sürüm",
+  "@appInfoVersionLabel": {
+    "description": "Uygulama sürüm numarasının önündeki etiket"
+  },
+  "appInfoBuildNumberLabel": "Derleme numarası",
+  "@appInfoBuildNumberLabel": {
+    "description": "Derleme numarasının önündeki etiket"
+  },
+  "appInfoLoadingLabel": "Uygulama bilgileri yükleniyor...",
+  "@appInfoLoadingLabel": {
+    "description": "Uygulama bilgileri yüklenirken gösterilen durum metni"
+  },
+  "appInfoLoadErrorLabel": "Uygulama bilgileri yüklenemedi.",
+  "@appInfoLoadErrorLabel": {
+    "description": "Uygulama bilgileri alınamadığında gösterilen hata mesajı"
+  },
+  "appInfoRetryButtonLabel": "Tekrar dene",
+  "@appInfoRetryButtonLabel": {
+    "description": "Uygulama bilgilerini yeniden yükleme düğmesi etiketi"
+  },
+  "openChatTooltip": "Yapay zekâ ile sohbet et",
+  "openGoogleMapsTooltip": "Google Haritalar demosunu aç",
+  "chatPageTitle": "Yapay Zekâ Sohbeti",
+  "chatTransportSupabase": "Supabase",
+  "chatTransportDirect": "Doğrudan",
+  "chatTransportSupabaseSemanticsLabel": "Supabase. Yanıtlar Supabase Edge proxy üzerinden gider; Hugging Face sunucuda çalışır.",
+  "chatTransportDirectSemanticsLabel": "Doğrudan. Uygulama Hugging Face'i doğrudan çağırır.",
+  "chatTransportRenderOrchestration": "Orkestrasyon",
+  "chatTransportRenderOrchestrationSemanticsLabel": "Orkestrasyon. Yanıtlar Hugging Face'e yönlendiren FastAPI Cloud hizmetinizi kullanır.",
+  "chatFastApiCloudBadgeLabel": "FastAPI Cloud",
+  "chatFastApiCloudBadgeSemanticsLabel": "FastAPI Cloud. Orkestrasyon FastAPI Cloud üzerinde çalışıyor.",
+  "chatModelAuto": "Otomatik",
+  "chatRenderStrictMode": "FastAPI Cloud demosu katı modda; yedek yol yok.",
+  "chatAuthRefreshRequired": "FastAPI Cloud sohbet demosuna devam etmek için yeniden oturum aç.",
+  "chatSessionEnded": "Oturumun sona erdi. Oturum açtıktan sonra yeni bir sohbet başlat.",
+  "chatSwitchAccount": "FastAPI Cloud demo kimlik bilgilerini yenilemek için hesap değiştir.",
+  "chatTokenMissing": "Hugging Face jetonu eksik. Bağlantıyı kontrol edip tekrar dene.",
+  "chatOrchestrationTooltip": "Otomatik seçildiğinde sunucu tarafında model yönlendirmesi.",
+  "chatOfflineBadgeLabel": "Çevrimdışı",
+  "chatOfflineBadgeSemanticsLabel": "Çevrimdışı. Tekrar çevrimiçi olduğunuzda mesajlar senkronize edilir.",
+  "chatInputHint": "Asistana bir şey sor...",
+  "searchHint": "Ara...",
+  "retryButtonLabel": "TEKRAR DENE",
+  "featureLoadError": "Bu özellik yüklenemedi. Lütfen tekrar deneyin.",
+  "@featureLoadError": {
+    "description": "Ertelenmiş bir özellik yüklenemediğinde gösterilir"
+  },
+  "chatSendButton": "Mesaj gönder",
+  "chatEmptyState": "Sohbete bir mesaj göndererek başla.",
+  "chatModelLabel": "Model",
+  "chatModelGptOss20b": "GPT-OSS-20B",
+  "chatModelGptOss120b": "GPT-OSS-120B",
+  "chatHistoryShowTooltip": "Geçmişi göster",
+  "chatHistoryHideTooltip": "Geçmişi gizle",
+  "chatHistoryPanelTitle": "Sohbet geçmişi",
+  "chatHistoryStartNew": "Yeni sohbet başlat",
+  "@chatHistoryStartNew": {
+    "description": "Yeni bir sohbet konuşması başlatan buton etiketi"
+  },
+  "chatHistoryClearAll": "Geçmişi sil",
+  "@chatHistoryClearAll": {
+    "description": "Tüm kayıtlı sohbet geçmişini temizleyen buton etiketi"
+  },
+  "chatHistoryDeleteConversation": "Sohbeti sil",
+  "@chatHistoryDeleteConversation": {
+    "description": "Tek bir sohbet konuşmasını geçmişten kaldırmak için araç ipucu"
+  },
+  "chatHistoryClearAllWarning": "Bu işlem tüm kayıtlı sohbetleri kalıcı olarak silecek.",
+  "@chatHistoryClearAllWarning": {
+    "description": "Tüm sohbet geçmişi silinmeden önce gösterilen uyarı"
+  },
+  "chatMessageStatusPending": "Senkron bekleniyor",
+  "@chatMessageStatusPending": {
+    "description": "Henüz senkronize edilmemiş kullanıcı mesajı için durum etiketi"
+  },
+  "chatMessageStatusSyncing": "Senkronize ediliyor…",
+  "@chatMessageStatusSyncing": {
+    "description": "Bekleyen mesaj senkronize edilirken gösterilen durum"
+  },
+  "chatMessageStatusOffline": "Çevrimdışı – bağlantı sağlandığında gönderilecek",
+  "@chatMessageStatusOffline": {
+    "description": "Çevrimdışıyken mesajın daha sonra gönderileceğini belirten durum"
+  },
+  "registerTitle": "Kayıt Ol",
+  "registerFullNameLabel": "Ad Soyad",
+  "registerFullNameHint": "Ayşe Yılmaz",
+  "registerEmailLabel": "E-posta adresi",
+  "registerEmailHint": "ayse.yilmaz@example.com",
+  "registerPhoneLabel": "Telefon numarası",
+  "registerPhoneHint": "5551234567",
+  "registerCountryPickerTitle": "Ülke kodunuzu seçin",
+  "registerPasswordLabel": "Parola",
+  "registerPasswordHint": "Parola oluştur",
+  "registerConfirmPasswordLabel": "Parolayı doğrula",
+  "registerConfirmPasswordHint": "Parolayı tekrar yaz",
+  "registerSubmitButton": "İleri",
+  "registerDialogTitle": "Kayıt tamamlandı",
+  "registerDialogMessage": "Aramıza hoş geldin, {name}!",
+  "registerDialogOk": "Tamam",
+  "registerFullNameEmptyError": "Lütfen adınızı girin",
+  "registerFullNameTooShortError": "Ad en az 2 karakter olmalı",
+  "registerEmailEmptyError": "Lütfen e-postanızı girin",
+  "registerEmailInvalidError": "Lütfen geçerli bir e-posta girin",
+  "registerPasswordEmptyError": "Lütfen parolanızı girin",
+  "registerPasswordTooShortError": "Parola en az 8 karakter olmalı",
+  "registerPasswordLettersAndNumbersError": "Harf ve rakam kullanın",
+  "registerPasswordWhitespaceError": "Parola boşluk içeremez",
+  "registerTermsCheckboxPrefix": "Şartlar ve Koşulları okudum ve ",
+  "registerTermsCheckboxSuffix": " kabul ediyorum.",
+  "registerTermsLinkLabel": "Şartlar ve Koşullar",
+  "registerTermsError": "Devam etmek için şartları kabul etmelisiniz",
+  "registerTermsDialogTitle": "Şartlar ve Koşullar",
+  "registerTermsDialogBody": "Hesap oluşturarak uygulamayı sorumlu bir şekilde kullanmayı, diğer kullanıcılara saygı göstermeyi ve geçerli tüm yasalara uymayı kabul edersiniz. Gizlilik politikamızı kabul ettiğinizi, hizmet erişiminin değişebileceğini ve kuralları ihlal etmeniz durumunda hesabınızın askıya alınabileceğini kabul edersiniz.",
+  "registerTermsAcceptButton": "Kabul Et",
+  "registerTermsRejectButton": "İptal",
+  "registerTermsPrompt": "Devam etmeden önce şartları okuyup kabul edin.",
+  "registerTermsButtonLabel": "Şartları ve koşulları oku",
+  "registerTermsSheetTitle": "Şartlar ve Koşullar",
+  "registerTermsSheetBody": "Bu demo uygulamasını kullanırken hesap bilgilerinizi korumayı, ilgili tüm yasalara uymayı ve içeriğin yalnızca örnek amaçlı olduğunu kabul edersiniz. Şartları kabul etmiyorsanız kayıt işlemini sonlandırın.",
+  "registerTermsDialogAcknowledge": "Şartları okudum",
+  "registerTermsCheckboxLabel": "Şartları ve koşulları kabul ediyorum",
+  "registerTermsCheckboxDisabledHint": "Lütfen önce şartları okuyun.",
+  "registerTermsNotAcceptedError": "Devam etmek için şartları kabul etmelisiniz.",
+  "registerConfirmPasswordEmptyError": "Lütfen parolanızı doğrulayın",
+  "registerConfirmPasswordMismatchError": "Parolalar eşleşmiyor",
+  "registerPhoneEmptyError": "Lütfen telefon numaranızı girin",
+  "registerPhoneInvalidError": "6-15 rakam girin",
+  "profilePageTitle": "Profil",
+  "@profilePageTitle": {
+    "description": "Hesap profil yönetimi sayfasının başlığı"
+  },
+  "anonymousSignInButton": "Misafir olarak devam et",
+  "@anonymousSignInButton": {
+    "description": "Anonim oturum açma butonu"
+  },
+  "anonymousSignInDescription": "Hesap oluşturmadan uygulamayı keşfedebilirsiniz. Daha sonra Ayarlar'dan yükseltebilirsiniz.",
+  "@anonymousSignInDescription": {
+    "description": "Anonim oturumu açıklayan metin"
+  },
+  "anonymousSignInFailed": "Misafir oturumu başlatılamadı. Lütfen tekrar deneyin.",
+  "@anonymousSignInFailed": {
+    "description": "Anonim oturum açma başarısız olduğunda gösterilen uyarı"
+  },
+  "anonymousUpgradeHint": "Şu anda misafir oturumundasınız. Verilerinizi korumak için giriş yapın.",
+  "@anonymousUpgradeHint": {
+    "description": "Anonim kullanıcıların yükseltme sırasında gördüğü bilgilendirme"
+  },
+  "authErrorInvalidEmail": "E-posta adresi geçerli görünmüyor.",
+  "@authErrorInvalidEmail": {
+    "description": "Geçersiz e-posta hatası"
+  },
+  "authErrorUserDisabled": "Bu hesap devre dışı bırakılmış. Lütfen destek ile iletişime geçin.",
+  "@authErrorUserDisabled": {
+    "description": "Hesap devre dışı hatası"
+  },
+  "authErrorUserNotFound": "Bu bilgilerle eşleşen bir hesap bulunamadı.",
+  "@authErrorUserNotFound": {
+    "description": "Kullanıcı bulunamadı hatası"
+  },
+  "authErrorWrongPassword": "Parola yanlış. Lütfen kontrol edip tekrar deneyin.",
+  "@authErrorWrongPassword": {
+    "description": "Yanlış parola hatası"
+  },
+  "authErrorEmailInUse": "Bu e-posta zaten başka bir hesapla ilişkili.",
+  "@authErrorEmailInUse": {
+    "description": "E-posta kullanımda hatası"
+  },
+  "authErrorOperationNotAllowed": "Bu giriş yöntemi şu anda devre dışı. Lütfen farklı bir seçenek deneyin.",
+  "@authErrorOperationNotAllowed": {
+    "description": "İşleme izin verilmiyor hatası"
+  },
+  "authErrorWeakPassword": "Devam etmeden önce daha güçlü bir parola seçin.",
+  "@authErrorWeakPassword": {
+    "description": "Zayıf parola hatası"
+  },
+  "authErrorRequiresRecentLogin": "Bu işlemi tamamlamak için lütfen yeniden oturum açın.",
+  "@authErrorRequiresRecentLogin": {
+    "description": "Yakın zamanda giriş gerekli hatası"
+  },
+  "authErrorCredentialInUse": "Bu kimlik bilgileri zaten başka bir hesapla ilişkili.",
+  "@authErrorCredentialInUse": {
+    "description": "Kimlik bilgisi kullanımda hatası"
+  },
+  "authErrorInvalidCredential": "Sağlanan kimlik bilgileri geçersiz veya süresi dolmuş.",
+  "@authErrorInvalidCredential": {
+    "description": "Geçersiz kimlik bilgisi hatası"
+  },
+  "authErrorGeneric": "İstek tamamlanamadı. Lütfen tekrar deneyin.",
+  "@authErrorGeneric": {
+    "description": "Genel kimlik doğrulama hatası"
+  },
+  "authErrorNetworkRequestFailed": "Bağlantınızı kontrol edip tekrar deneyin.",
+  "authErrorTooManyRequests": "Çok fazla deneme. Tekrar denemeden önce bekleyin.",
+  "chatHistoryDeleteConversationWarning": "\"{title}\" konuşmasını silmek istiyor musun?",
+  "@chatHistoryDeleteConversationWarning": {
+    "description": "Belirli bir konuşmayı silmeden önce gösterilen uyarı",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "cancelButtonLabel": "Vazgeç",
+  "@cancelButtonLabel": {
+    "description": "Genel iptal düğmesi etiketi"
+  },
+  "okButtonLabel": "Tamam",
+  "@okButtonLabel": {
+    "description": "Generic confirmation button label"
+  },
+  "doneButtonLabel": "Bitti",
+  "@doneButtonLabel": {
+    "description": "Generic done button label"
+  },
+  "logoutButtonLabel": "Çıkış",
+  "@logoutButtonLabel": {
+    "description": "Generic logout button label"
+  },
+  "sendButtonLabel": "Gönder",
+  "@sendButtonLabel": {
+    "description": "Generic send button label"
+  },
+  "retryButtonShortLabel": "Yeniden dene",
+  "@retryButtonShortLabel": {
+    "description": "Short retry button label (not uppercase)"
+  },
+  "conversationHintLabel": "Conversation",
+  "@conversationHintLabel": {
+    "description": "Hint label for selecting a conversation"
+  },
+  "selectAppointmentHintLabel": "Randevu seç",
+  "@selectAppointmentHintLabel": {
+    "description": "Hint label for selecting an appointment"
+  },
+  "cameraLabel": "Kamera",
+  "@cameraLabel": {
+    "description": "Generic label for camera"
+  },
+  "microphoneLabel": "Mikrofon",
+  "@microphoneLabel": {
+    "description": "Generic label for microphone"
+  },
+  "cameraPermissionGrantedLabel": "Kamera izni verildi",
+  "@cameraPermissionGrantedLabel": {
+    "description": "Checkbox label indicating camera permission granted"
+  },
+  "microphonePermissionGrantedLabel": "Mikrofon izni verildi",
+  "@microphonePermissionGrantedLabel": {
+    "description": "Checkbox label indicating microphone permission granted"
+  },
+  "createSessionButtonLabel": "Oturum oluştur",
+  "@createSessionButtonLabel": {
+    "description": "Button label for creating a session"
+  },
+  "joinButtonLabel": "Katıl",
+  "@joinButtonLabel": {
+    "description": "Button label for joining a session"
+  },
+  "approveButtonLabel": "Onayla",
+  "@approveButtonLabel": {
+    "description": "Generic approve button label"
+  },
+  "bookButtonLabel": "Randevu al",
+  "@bookButtonLabel": {
+    "description": "Generic book button label"
+  },
+  "bookedLabel": "Alındı",
+  "@bookedLabel": {
+    "description": "Status label indicating something is already booked"
+  },
+  "cancelledLabel": "İptal edildi",
+  "@cancelledLabel": {
+    "description": "Status label indicating something is cancelled"
+  },
+  "typeMessageHint": "Mesaj yaz…",
+  "@typeMessageHint": {
+    "description": "Hint text for message composer"
+  },
+  "onlineTherapyDemoControlsTitle": "Demo controls",
+  "@onlineTherapyDemoControlsTitle": {
+    "description": "Title for the online therapy demo controls page"
+  },
+  "onlineTherapyDemoControlsIntro": "Failure injection (demo-friendly). Changes affect the fake API behavior.",
+  "@onlineTherapyDemoControlsIntro": {
+    "description": "Intro text on the online therapy demo controls page"
+  },
+  "onlineTherapyDemoControlsModeLabel": "Mode: {mode}",
+  "@onlineTherapyDemoControlsModeLabel": {
+    "description": "Dropdown item label prefix for network mode",
+    "placeholders": {
+      "mode": {
+        "type": "String"
+      }
+    }
+  },
+  "onlineTherapyDemoControlsExplainNormal": "Baseline success.",
+  "@onlineTherapyDemoControlsExplainNormal": {
+    "description": "Explanation for normal network mode in the online therapy demo"
+  },
+  "onlineTherapyDemoControlsExplainSlow": "Adds delay so loading states are visible.",
+  "@onlineTherapyDemoControlsExplainSlow": {
+    "description": "Explanation for slow network mode in the online therapy demo"
+  },
+  "onlineTherapyDemoControlsExplainOffline": "Throws Offline errors for failure UX.",
+  "@onlineTherapyDemoControlsExplainOffline": {
+    "description": "Explanation for offline network mode in the online therapy demo"
+  },
+  "onlineTherapyDemoControlsExplainMessageFailure": "First message send fails (failed), retry succeeds (sent).",
+  "@onlineTherapyDemoControlsExplainMessageFailure": {
+    "description": "Explanation for message failure mode in the online therapy demo"
+  },
+  "onlineTherapyDemoControlsExplainCallFailure": "Video join fails and shows fallback state.",
+  "@onlineTherapyDemoControlsExplainCallFailure": {
+    "description": "Explanation for call failure mode in the online therapy demo"
+  },
+  "onlineTherapyDemoLoggedOutTitle": "You are logged out.",
+  "@onlineTherapyDemoLoggedOutTitle": {
+    "description": "Title shown in online therapy demo when user is logged out"
+  },
+  "onlineTherapyDemoLoggedOutMessage": "Go back to the landing screen to sign in.",
+  "@onlineTherapyDemoLoggedOutMessage": {
+    "description": "Prompt shown in online therapy demo when user is logged out"
+  },
+  "onlineTherapyDemoGoToLandingButton": "Go to landing",
+  "@onlineTherapyDemoGoToLandingButton": {
+    "description": "Button label to navigate back to the online therapy demo landing page"
+  },
+  "onlineTherapyDemoClientHubTitle": "Client — Therapy demo",
+  "@onlineTherapyDemoClientHubTitle": {
+    "description": "Page title for the online therapy demo client hub"
+  },
+  "onlineTherapyDemoTherapistHubTitle": "Therapist — Therapy demo",
+  "@onlineTherapyDemoTherapistHubTitle": {
+    "description": "Page title for the online therapy demo therapist hub"
+  },
+  "onlineTherapyDemoAdminHubTitle": "Admin — Therapy demo",
+  "@onlineTherapyDemoAdminHubTitle": {
+    "description": "Page title for the online therapy demo admin hub"
+  },
+  "onlineTherapyDemoNavTherapists": "Therapists",
+  "@onlineTherapyDemoNavTherapists": {
+    "description": "Navigation label for therapists list in online therapy demo"
+  },
+  "onlineTherapyDemoNavMyAppointments": "My appointments",
+  "@onlineTherapyDemoNavMyAppointments": {
+    "description": "Navigation label for appointments list in online therapy demo client flow"
+  },
+  "onlineTherapyDemoNavAppointments": "Appointments",
+  "@onlineTherapyDemoNavAppointments": {
+    "description": "Navigation label for appointments in online therapy demo therapist flow"
+  },
+  "onlineTherapyDemoNavMessaging": "Messaging",
+  "@onlineTherapyDemoNavMessaging": {
+    "description": "Navigation label for messaging in online therapy demo"
+  },
+  "onlineTherapyDemoNavCall": "Call",
+  "@onlineTherapyDemoNavCall": {
+    "description": "Navigation label for call in online therapy demo"
+  },
+  "onlineTherapyDemoNavControls": "Controls",
+  "@onlineTherapyDemoNavControls": {
+    "description": "Navigation label for controls in online therapy demo"
+  },
+  "onlineTherapyDemoControlsNavTitle": "Controls (network/failure injection)",
+  "@onlineTherapyDemoControlsNavTitle": {
+    "description": "Navigation label for the controls entry on the online therapy demo landing page"
+  },
+  "onlineTherapyDemoNavTherapistVerification": "Therapist verification",
+  "@onlineTherapyDemoNavTherapistVerification": {
+    "description": "Navigation label for therapist verification in online therapy demo admin flow"
+  },
+  "onlineTherapyDemoNavAuditFeed": "Audit feed",
+  "@onlineTherapyDemoNavAuditFeed": {
+    "description": "Navigation label for audit feed in online therapy demo admin flow"
+  },
+  "deleteButtonLabel": "Sil",
+  "@deleteButtonLabel": {
+    "description": "Genel sil düğmesi etiketi"
+  },
+  "chatHistoryEmpty": "Henüz kayıtlı sohbet yok.",
+  "@chatHistoryEmpty": {
+    "description": "Kaydedilmiş sohbet geçmişi olmadığında gösterilen mesaj"
+  },
+  "chatHistoryConversationTitle": "Sohbet {index}",
+  "@chatHistoryConversationTitle": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "chatHistoryUpdatedAt": "{timestamp} tarihinde güncellendi",
+  "@chatHistoryUpdatedAt": {
+    "placeholders": {
+      "timestamp": {
+        "type": "String"
+      }
+    }
+  },
+  "chartPageTitle": "Bitcoin Fiyatı (USD)",
+  "chartPageDescription": "Son 7 günün kapanış fiyatı (CoinGecko verisi)",
+  "chartPageError": "Grafik verileri yüklenemedi.",
+  "chartPageEmpty": "Henüz grafik verisi yok.",
+  "chartZoomToggleLabel": "Yakınlaştırmayı etkinleştir",
+  "chartDataSourceCache": "Önbellek",
+  "chartDataSourceSupabaseEdge": "Supabase (Edge)",
+  "chartDataSourceSupabaseTables": "Supabase (Tablolar)",
+  "chartDataSourceFirebaseCloud": "Firebase (Bulut)",
+  "chartDataSourceFirebaseFirestore": "Firebase (Firestore)",
+  "chartDataSourceRemote": "Uzak",
+  "graphqlSampleTitle": "GraphQL Ülkeleri",
+  "graphqlSampleFilterLabel": "Kıtaya göre filtrele",
+  "graphqlSampleAllContinents": "Tüm kıtalar",
+  "graphqlSampleErrorTitle": "Bir sorun oluştu",
+  "graphqlSampleGenericError": "Şu anda ülkeler yüklenemedi.",
+  "graphqlSampleRetryButton": "Tekrar dene",
+  "graphqlSampleEmpty": "Seçilen filtrelerle ülke bulunamadı.",
+  "graphqlSampleCapitalLabel": "Başkent",
+  "graphqlSampleCurrencyLabel": "Para birimi",
+  "graphqlSampleNetworkError": "Ağ hatası. Bağlantınızı kontrol edip yeniden deneyin.",
+  "graphqlSampleInvalidRequestError": "İstek reddedildi. Farklı bir filtre deneyin.",
+  "graphqlSampleServerError": "Hizmet şu anda kullanılamıyor. Lütfen daha sonra tekrar deneyin.",
+  "graphqlSampleDataError": "Beklenmedik bir yanıt alındı. Lütfen yeniden deneyin.",
+  "graphqlSampleDataSourceCache": "Önbellek",
+  "graphqlSampleDataSourceSupabaseEdge": "Supabase (Edge)",
+  "graphqlSampleDataSourceSupabaseTables": "Supabase (Tablolar)",
+  "graphqlSampleDataSourceRemote": "Uzak",
+  "exampleWebsocketButton": "WebSocket demosunu aç",
+  "@exampleWebsocketButton": {
+    "description": "Button label that navigates to the WebSocket demo page"
+  },
+  "exampleEventBusDemoButton": "Event Bus demosunu aç",
+  "@exampleEventBusDemoButton": {
+    "description": "Button label that navigates to the Event Bus pattern demo page"
+  },
+  "exampleNativePlatformShowcaseButton": "Yerel Platform vitrinini aç",
+  "nativePlatformShowcaseTitle": "Yerel platform vitrini",
+  "nativePlatformShowcaseIntro": "Flutter birçok platformda çalışır. Bu sayfa Dart'tan Swift, Kotlin ve C/C++ çağırarak Dart dışı kodun depolar ve kanallar arkasında nasıl çalıştığını gösterir.",
+  "nativePlatformShowcaseInteropTitle": "Canlı yerel birlikte çalışma",
+  "nativePlatformShowcaseInteropSubtitle": "Her satır, bu cihazda Dart'tan ana veya yerel koda gerçek bir çağrıdır.",
+  "nativePlatformShowcaseInteropSwiftLabel": "Dart → Swift (MethodChannel)",
+  "nativePlatformShowcaseInteropKotlinLabel": "Dart → Kotlin (MethodChannel)",
+  "nativePlatformShowcaseInteropCppLabel": "Dart → C/C++ (FFI)",
+  "nativePlatformShowcaseInteropStatusSuccess": "Başarılı",
+  "nativePlatformShowcaseInteropStatusUnavailable": "Bu platformda kullanılamıyor",
+  "nativePlatformShowcaseInteropStatusFailed": "Çağrı başarısız",
+  "nativePlatformShowcaseRuntimePlatformLabel": "Çalışma zamanı platformu",
+  "nativePlatformShowcaseUiFamilyLabel": "UI ailesi",
+  "nativePlatformShowcaseUiCupertino": "Cupertino",
+  "nativePlatformShowcaseUiMaterial": "Material",
+  "nativePlatformShowcasePlatformAndroid": "Android",
+  "@nativePlatformShowcasePlatformAndroid": {},
+  "nativePlatformShowcasePlatformIos": "iOS",
+  "@nativePlatformShowcasePlatformIos": {},
+  "nativePlatformShowcasePlatformMacos": "macOS",
+  "nativePlatformShowcasePlatformWindows": "Windows",
+  "nativePlatformShowcasePlatformLinux": "Linux",
+  "nativePlatformShowcasePlatformWeb": "Web",
+  "nativePlatformShowcaseCapabilityNativeViewEmbeddingTitle": "Yerel görünüm gömme",
+  "nativePlatformShowcaseCapabilityNativeViewEmbeddingSummary": "Widget'lar yetmediğinde yerel UI yüzeylerini Flutter düzenlerine gömün.",
+  "nativePlatformShowcaseCapabilityPlatformPackageManagerTitle": "Platform paketleme",
+  "nativePlatformShowcaseCapabilityPlatformPackageManagerSummary": "Platform paketlerini Flutter paketiyle birlikte dağıtın ve güncelleyin.",
+  "nativePlatformShowcaseCapabilityNativeCodeInteropTitle": "Yerel kod birlikte çalışabilirliği",
+  "nativePlatformShowcaseCapabilityNativeCodeInteropSummary": "Depolar ve platform kanalları arkasında platform dillerini çağırın.",
+  "nativePlatformShowcaseCapabilityLowLevelGraphicsTitle": "Düşük seviye grafik",
+  "nativePlatformShowcaseCapabilityLowLevelGraphicsSummary": "Flutter tuvali yetersiz kaldığında GPU destekli API'lere erişin.",
+  "nativePlatformShowcaseCapabilityAdaptiveGesturesTitle": "Uyarlanabilir jestler",
+  "nativePlatformShowcaseCapabilityAdaptiveGesturesSummary": "Hareket, dokunsal geri bildirim ve gezinmeyi platform beklentilerine göre ayarlayın.",
+  "nativePlatformShowcaseLesson1Title": "Değiştirmeyin, birleştirin",
+  "nativePlatformShowcaseLesson1Body": "Flutter, yerel platform görünümlerini değiştirmek yerine onlarla entegre olabilir.",
+  "nativePlatformShowcaseLesson2Title": "Tasarım sistemlerini ayırın",
+  "nativePlatformShowcaseLesson2Body": "Tasarım sistemleri çekirdek uygulama mantığından ayrılmalıdır.",
+  "nativePlatformShowcaseLesson3Title": "Platform davranışını izole edin",
+  "nativePlatformShowcaseLesson3Body": "Platforma özgü davranış widget'lara dağılmamalı, izole edilmelidir.",
+  "nativePlatformShowcaseLesson4Title": "Yerel birlikte çalışmayı soyutlayın",
+  "nativePlatformShowcaseLesson4Body": "Yerel birlikte çalışma soyutlamaların arkasında kalmalı; uygulama test edilebilir olmalı.",
+  "nativePlatformShowcaseLoadError": "Platform vitrin verisi yüklenemedi.",
+  "nativePlatformShowcaseRetry": "Tekrar dene",
+  "nativePlatformShowcaseTelemetryTitle": "Yerel telemetri akışı",
+  "nativePlatformShowcaseTelemetrySubtitle": "Yüksek frekanslı yerel örnekler ana iş parçacığı dışında toplanır ve sınırlı EventChannel olayları olarak iletilir.",
+  "nativePlatformShowcaseTelemetryWaiting": "Yerel telemetri bekleniyor…",
+  "nativePlatformShowcaseTelemetryUnavailable": "Yerel telemetri akışı bu platformda kullanılamıyor.",
+  "nativePlatformShowcaseTelemetryFailed": "Yerel telemetri akışı başarısız oldu.",
+  "nativePlatformShowcaseTelemetrySourceRateLabel": "Kaynak hızı",
+  "nativePlatformShowcaseTelemetryDeliveredRateLabel": "İletim hızı",
+  "nativePlatformShowcaseTelemetrySampleCountLabel": "Olay başına örnek",
+  "nativePlatformShowcaseTelemetryDroppedCountLabel": "Atılan örnekler",
+  "nativePlatformShowcaseTelemetryAverageValueLabel": "Son ortalama",
+  "nativePlatformShowcaseTelemetryRateValue": "{rate} Hz",
+  "nativePlatformShowcasePlatformViewTitle": "Yerel platform görünümü",
+  "nativePlatformShowcasePlatformViewBody": "Bu banner, özel Swift/Kotlin fabrikaları tarafından barındırılan gerçek bir UiKitView veya AndroidView.",
+  "nativePlatformShowcasePlatformViewUnavailable": "Yerel platform görünümü gömme iOS ve Android cihazlarda kullanılabilir.",
+  "nativePlatformShowcaseActionsTitle": "Yerel eylemler",
+  "nativePlatformShowcaseActionsSubtitle": "Haptik ve sistem paylaşım sayfası için host MethodChannel komutlarını çağırın.",
+  "nativePlatformShowcaseHapticButton": "Haptik tetikle",
+  "nativePlatformShowcaseShareButton": "Demo metnini paylaş",
+  "nativePlatformShowcaseShareDemoText": "Flutter yerel platform vitrininden merhaba",
+  "nativePlatformShowcaseActionSuccess": "Başarılı",
+  "nativePlatformShowcaseActionFailed": "Başarısız",
+  "nativePlatformShowcaseActionUnavailable": "Kullanılamıyor",
+  "nativePlatformShowcaseLastActionLabel": "Son eylem",
+  "nativeSecurityShowcaseSectionTitle": "Yerel güvenlik",
+  "nativeSecurityShowcaseSectionSubtitle": "Android Keystore/biyometri ve iOS CryptoKit/Keychain/Secure Enclave'e canlı kripto, güvenli depolama ve doğrulama çağrıları. Dart'a yalnızca durum, neden kodu ve sayaçlar ulaşır.",
+  "nativeSecurityCardCryptoTitle": "Yerel kripto",
+  "nativeSecurityCardCryptoDescription": "P-256 anahtarları mümkün olduğunda Secure Enclave veya Android Keystore kullanır; AES-GCM anahtarının konumu cihaz bazında gösterilir.",
+  "nativeSecurityRunP256Label": "P-256 imzala/doğrula çalıştır",
+  "nativeSecurityRunAesLabel": "AES-GCM gidiş-dönüşü çalıştır",
+  "nativeSecurityCardCertificateTitle": "Sertifika pinleme politikası",
+  "nativeSecurityCardCertificateDescription": "Uygulamanın yapılandırılmış TLS/SPKI pin politikasının özeti. Pinler asla gösterilmez.",
+  "nativeSecurityCertificateModeLabel": "Mod",
+  "nativeSecurityCertificatePinHashLabel": "Pin hash türü",
+  "nativeSecurityCertificateHostCountLabel": "Yapılandırılmış sunucular",
+  "nativeSecurityCertificatePrimaryPinCountLabel": "Yapılandırılmış pinler",
+  "nativeSecurityCertificateBackupPinCountLabel": "Yedek pinler",
+  "nativeSecurityOpenCertificateDemoLabel": "Değiştirilebilir pin demosunu aç",
+  "nativeSecurityCertificateMutableDemoUnavailable": "Değiştirilebilir demo bu derlemede kullanılamıyor.",
+  "nativeSecurityCardStorageTitle": "Güvenli depolama yaşam döngüsü",
+  "nativeSecurityCardStorageDescription": "Keystore/Keychain destekli depolamaya bir sınama değeri yazar, geri okur ve siler. Değerin kendisi asla günlüğe kaydedilmez veya gösterilmez.",
+  "nativeSecurityRunStorageLabel": "Depolama yaşam döngüsünü çalıştır",
+  "nativeSecurityCardAppCheckTitle": "App Check doğrulaması",
+  "nativeSecurityCardAppCheckDescription": "Önbelleğe alınmış bir Firebase App Check jetonunun alınabilir olup olmadığını kontrol eder. Sağlayıcılar Firebase Console'da kaydedilene kadar bu kontrol 'kurulum gerekli' döner — bu beklenen davranıştır.",
+  "nativeSecurityAppCheckDisclaimer": "Jetonun kendisi asla gösterilmez veya saklanmaz. Console kaydı ayrı bir takip adımıdır ve diğer güvenlik kartları için zorunlu değildir.",
+  "nativeSecurityRunAppCheckLabel": "App Check jetonunu kontrol et",
+  "nativeSecurityAppCheckIdleHint": "Firebase Console App Check kaydı henüz yapılmadıysa sonuç 'kurulum gerekli' olur. Bu demo için normaldir.",
+  "nativeSecurityAppCheckStatusSetupNeeded": "Kurulum gerekli",
+  "nativeSecurityAppCheckSetupGuidance": "Firebase Console'da App Check sağlayıcılarını kaydedin (yerel derlemeler için Debug; Android'de Play Integrity, iOS'ta App Attest), uygulamayı yeniden derleyin ve tekrar kontrol edin. Diğer yerel güvenlik kartları bu adıma bağlı değildir.",
+  "nativeSecurityAppCheckErrorGuidance": "Bu cihazda doğrulama başarısız oldu. Console kaydı henüz bitmediyse sağlayıcı kurulumunu tamamlayıp yeniden deneyin. Jeton asla gösterilmez.",
+  "nativeSecurityAppCheckIssuedDetail": "Önbellekte jeton alınabilir (yapılandırılmış sağlayıcı: {provider}). Jeton içeriği asla gösterilmez.",
+  "@nativeSecurityAppCheckIssuedDetail": {
+    "placeholders": {
+      "provider": {
+        "type": "String",
+        "example": "debug"
+      }
+    }
+  },
+  "nativeSecurityCardBiometricTitle": "Biyometrik korumalı işlem",
+  "nativeSecurityCardBiometricDescription": "Donanım destekli bir anahtara bağlı biyometrik güçlü bir istem arkasında küçük bir kripto işlemi çalıştırır.",
+  "nativeSecurityRunBiometricLabel": "Biyometrik işlemi çalıştır",
+  "nativeSecurityOutcomeIdle": "Henüz çalıştırılmadı",
+  "nativeSecurityStatusSuccess": "Başarılı",
+  "nativeSecurityStatusUnavailable": "Kullanılamıyor",
+  "nativeSecurityStatusDenied": "Reddedildi",
+  "nativeSecurityStatusFailed": "Başarısız",
+  "nativeSecurityReasonOk": "Cihazda tamamlandı.",
+  "@nativeSecurityReasonOk": {},
+  "nativeSecurityReasonMobileOnly": "Yalnızca iOS ve Android'de kullanılabilir.",
+  "nativeSecurityReasonMissingPlugin": "Yerel işleyici bu derlemede kayıtlı değil.",
+  "nativeSecurityReasonTimeout": "Yerel çağrı zaman aşımına uğradı.",
+  "nativeSecurityReasonMalformedReply": "Yerel yanıt hatalı biçimliydi.",
+  "nativeSecurityReasonPlatformError": "Yerel platform çağrısı başarısız oldu.",
+  "nativeSecurityReasonSecureEnclaveUnavailable": "Bu cihazda Secure Enclave kullanılamıyor.",
+  "nativeSecurityReasonKeystoreUnavailable": "Android Keystore bir anahtar oluşturamadı.",
+  "nativeSecurityReasonBiometricNotEnrolled": "Bu cihazda kayıtlı biyometri yok.",
+  "nativeSecurityReasonBiometricLockout": "Biyometrik sensör geçici olarak kilitlendi.",
+  "nativeSecurityReasonBiometricCanceled": "Biyometrik istem iptal edildi.",
+  "nativeSecurityReasonBiometricUnsupported": "Bu cihazda biyometrik donanım desteklenmiyor.",
+  "nativeSecurityReasonConcurrentPrompt": "Başka bir biyometrik istem zaten etkin.",
+  "nativeSecurityReasonNotConfiguredOrTokenNull": "Henüz App Check jetonu yok — Firebase Console kaydı hâlâ bekleniyor.",
+  "nativeSecurityReasonAppCheckError": "App Check doğrulaması başarısız oldu.",
+  "eventBusDemoTitle": "Event Bus demosu",
+  "@eventBusDemoTitle": {
+    "description": "Title for the Event Bus pattern interactive demo"
+  },
+  "eventBusDemoIntro": "Bağlantısız iletişimi simüle eder: giriş paneli olay yayınlar; ana sayfa ve bildirim panelleri birbirine referans vermeden dinler. Uygulama geneli sinyaller için Event Bus'u ölçülü kullanın — ekran durumunu Cubit/BLoC'ta tutun.",
+  "@eventBusDemoIntro": {
+    "description": "Intro text on the Event Bus demo explaining the pattern"
+  },
+  "eventBusDemoLoginPanelTitle": "Giriş ekranı (yayıncı)",
+  "@eventBusDemoLoginPanelTitle": {
+    "description": "Card title for the login publisher panel in Event Bus demo"
+  },
+  "eventBusDemoHomePanelTitle": "Ana sayfa (dinleyici)",
+  "@eventBusDemoHomePanelTitle": {
+    "description": "Card title for the home listener panel in Event Bus demo"
+  },
+  "eventBusDemoNotificationPanelTitle": "Bildirim servisi (dinleyici)",
+  "@eventBusDemoNotificationPanelTitle": {
+    "description": "Card title for the notification listener panel in Event Bus demo"
+  },
+  "eventBusDemoUserIdLabel": "Kullanıcı ID",
+  "@eventBusDemoUserIdLabel": {
+    "description": "Label for user id text field in Event Bus demo"
+  },
+  "eventBusDemoLoginButton": "UserLoggedInEvent gönder",
+  "@eventBusDemoLoginButton": {
+    "description": "Button that publishes a login event on the demo bus"
+  },
+  "eventBusDemoLogoutButton": "UserLoggedOutEvent gönder",
+  "@eventBusDemoLogoutButton": {
+    "description": "Button that publishes a logout event on the demo bus"
+  },
+  "eventBusDemoHomeWaiting": "UserLoggedInEvent bekleniyor…",
+  "@eventBusDemoHomeWaiting": {
+    "description": "Home listener idle state in Event Bus demo"
+  },
+  "eventBusDemoHomeActive": "Kullanıcı {userId} aktif. Ana sayfa {count} kez yenilendi.",
+  "@eventBusDemoHomeActive": {
+    "description": "Home listener state after login events",
+    "placeholders": {
+      "userId": {
+        "type": "String",
+        "example": "101"
+      },
+      "count": {
+        "type": "int",
+        "example": "1"
+      }
+    }
+  },
+  "eventBusDemoNotificationIdle": "Push kanalı boşta.",
+  "@eventBusDemoNotificationIdle": {
+    "description": "Notification listener idle state in Event Bus demo"
+  },
+  "eventBusDemoNotificationConnected": "Kullanıcı {userId} için push bağlandı.",
+  "@eventBusDemoNotificationConnected": {
+    "description": "Notification listener state after login event",
+    "placeholders": {
+      "userId": {
+        "type": "String",
+        "example": "101"
+      }
+    }
+  },
+  "eventBusDemoGuidance": "Uygun: analitik, tostlar, gevşek modül kancaları. Kaçının: birincil UI durumu ve iş akışları — bunun yerine Cubit/BLoC kullanın. dispose() içinde abonelikleri her zaman iptal edin.",
+  "@eventBusDemoGuidance": {
+    "description": "Footer guidance on when to use Event Bus vs state management"
+  },
+  "exampleGoogleMapsButton": "Google Haritalar demosunu aç",
+  "@exampleGoogleMapsButton": {
+    "description": "Button label that navigates to the Google Maps sample page"
+  },
+  "exampleNativeBatteryLabel": "Pil seviyesi: %{percent}",
+  "@exampleNativeBatteryLabel": {
+    "description": "Label showing the battery level returned from the native platform",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "websocketDemoTitle": "WebSocket demosu",
+  "@websocketDemoTitle": {
+    "description": "Title for the WebSocket demonstration page"
+  },
+  "websocketDemoWebUnsupported": "WebSocket demosu web derlemelerinde henüz kullanılabilir değil.",
+  "@websocketDemoWebUnsupported": {
+    "description": "Message shown when the WebSocket demo is opened on the web platform"
+  },
+  "websocketReconnectTooltip": "Yeniden bağlan",
+  "@websocketReconnectTooltip": {
+    "description": "Tooltip for the reconnect icon button in the WebSocket demo"
+  },
+  "websocketEmptyState": "Henüz mesaj yok. Başlamak için bir mesaj gönderin.",
+  "@websocketEmptyState": {
+    "description": "Empty state text when no WebSocket messages have been exchanged"
+  },
+  "websocketMessageHint": "Bir mesaj yazın",
+  "@websocketMessageHint": {
+    "description": "Placeholder text for the WebSocket message input"
+  },
+  "websocketSendButton": "Gönder",
+  "@websocketSendButton": {
+    "description": "Label for the button that sends a WebSocket message"
+  },
+  "websocketStatusConnected": "{endpoint} adresine bağlandı",
+  "@websocketStatusConnected": {
+    "description": "Status label shown when the WebSocket connection is established",
+    "placeholders": {
+      "endpoint": {
+        "type": "String"
+      }
+    }
+  },
+  "websocketStatusConnecting": "{endpoint} adresine bağlanılıyor...",
+  "@websocketStatusConnecting": {
+    "description": "Status label shown while establishing the WebSocket connection",
+    "placeholders": {
+      "endpoint": {
+        "type": "String"
+      }
+    }
+  },
+  "websocketErrorLabel": "WebSocket hatası: {error}",
+  "@websocketErrorLabel": {
+    "description": "Error message shown when the WebSocket connection fails",
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "googleMapsPageTitle": "Google Haritalar demosu",
+  "@googleMapsPageTitle": {
+    "description": "Google Haritalar örnek sayfasının başlığı"
+  },
+  "googleMapsPageGenericError": "Harita verileri yüklenemedi.",
+  "@googleMapsPageGenericError": {
+    "description": "Harita yüklenemediğinde gösterilen hata mesajı"
+  },
+  "googleMapsPageControlsHeading": "Harita kontrolleri",
+  "@googleMapsPageControlsHeading": {
+    "description": "Harita kontrolleri bölümünün başlığı"
+  },
+  "googleMapsPageMapTypeNormal": "Standart haritayı göster",
+  "@googleMapsPageMapTypeNormal": {
+    "description": "Haritayı standart görünüme döndüren buton etiketi"
+  },
+  "googleMapsPageMapTypeHybrid": "Hibrit haritayı göster",
+  "@googleMapsPageMapTypeHybrid": {
+    "description": "Haritayı hibrit görünüme alan buton etiketi"
+  },
+  "googleMapsPageTrafficToggle": "Canlı trafiği göster",
+  "@googleMapsPageTrafficToggle": {
+    "description": "Trafik katmanını açan anahtar etiketi"
+  },
+  "googleMapsPageApiKeyHelp": "Canlı döşemeleri görebilmek için Google Haritalar API anahtarlarını yerel projelere ekleyin.",
+  "@googleMapsPageApiKeyHelp": {
+    "description": "Google Haritalar API anahtarlarını yapılandırmayı hatırlatan not"
+  },
+  "googleMapsPageEmptyLocations": "Gösterilecek konum yok.",
+  "@googleMapsPageEmptyLocations": {
+    "description": "Örnek konum bulunmadığında gösterilen mesaj"
+  },
+  "googleMapsPageLocationsHeading": "Öne çıkan konumlar",
+  "@googleMapsPageLocationsHeading": {
+    "description": "Konum listesi için başlık"
+  },
+  "googleMapsPageFocusButton": "Odaklan",
+  "@googleMapsPageFocusButton": {
+    "description": "Haritayı seçilen konuma odaklayan buton etiketi"
+  },
+  "googleMapsPageSelectedBadge": "Seçildi",
+  "@googleMapsPageSelectedBadge": {
+    "description": "Seçili konumu gösteren rozet metni"
+  },
+  "googleMapsPageMissingKeyTitle": "Google Haritalar API anahtarı ekle",
+  "googleMapsPageMissingKeyDescription": "Bu demoyu kullanmak için yerel projelere geçerli Google Haritalar API anahtarlarını ekleyin.",
+  "googleMapsPageUnsupportedDescription": "Google Haritalar demosu yalnızca Android ve iOS derlemelerinde kullanılabilir.",
+  "syncStatusOfflineTitle": "Çevrimdışısın",
+  "syncStatusOfflineMessage": "{pendingCount, plural, =0 {Değişikliklerini} one {# değişikliği} other {# değişikliği}} çevrimiçi olduğunda senkronize edeceğiz.",
+  "syncStatusSyncingTitle": "Değişiklikler senkronize ediliyor",
+  "syncStatusSyncingMessage": "{pendingCount, plural, =0 {Son güncellemeler tamamlanıyor.} one {# değişiklik senkronize ediliyor…} other {# değişiklik senkronize ediliyor…}}",
+  "syncStatusPendingTitle": "Bekleyen değişiklikler",
+  "syncStatusPendingMessage": "{pendingCount, plural, one {Senkronizasyon bekleyen # değişiklik.} other {Senkronizasyon bekleyen # değişiklik.}}",
+  "syncStatusDegradedTitle": "Senkronizasyon sorunları algılandı",
+  "syncStatusDegradedMessage": "Bazı veriler senkronize edilmemiş olabilir. Senkronizasyonu yeniden denemek için tekrar dene.",
+  "backendDisabledTitle": "Backend devre dışı",
+  "backendDisabledMessage": "Backend olmadan web modu. Firebase/Supabase yapılandırılmadı.",
+  "syncStatusSyncNowButton": "Şimdi senkronize et",
+  "@syncStatusSyncNowButton": {
+    "description": "Bekleyen değişiklikleri elle senkronize etmeyi başlatan düğme."
+  },
+  "syncQueueInspectorButton": "Senkron kuyruğunu göster",
+  "syncQueueInspectorEmpty": "Bekleyen işlem yok.",
+  "syncQueueInspectorTitle": "Bekleyen senkron işlemleri",
+  "syncQueueInspectorOperation": "Varlık: {entity}, deneme: {attempts}",
+  "counterLastSynced": "Son senkronizasyon: {timestamp}",
+  "@counterLastSynced": {
+    "description": "Label showing the last time the counter synced",
+    "placeholders": {
+      "timestamp": {}
+    }
+  },
+  "counterChangeId": "Değişiklik kimliği: {changeId}",
+  "@counterChangeId": {
+    "description": "Label showing the last change id used for sync",
+    "placeholders": {
+      "changeId": {}
+    }
+  },
+  "openWhiteboardTooltip": "Whiteboard'u aç",
+  "@openWhiteboardTooltip": {
+    "description": "Tooltip for navigating to the Whiteboard feature"
+  },
+  "openMarkdownEditorTooltip": "Markdown Düzenleyici'yi aç",
+  "@openMarkdownEditorTooltip": {
+    "description": "Markdown Düzenleyici özelliğine gitmek için tooltip"
+  },
+  "openTodoTooltip": "Todo Listesi'ni aç",
+  "@openTodoTooltip": {
+    "description": "Todo Listesi özelliğine gitmek için tooltip"
+  },
+  "openWalletconnectAuthTooltip": "Cüzdan Bağla",
+  "@openWalletconnectAuthTooltip": {
+    "description": "Tooltip for navigating to the WalletConnect Auth feature"
+  },
+  "exampleTodoListButton": "Todo List Demo",
+  "@exampleTodoListButton": {
+    "description": "Button label for opening the todo list demo"
+  },
+  "exampleChatListButton": "Chat List Demo",
+  "@exampleChatListButton": {
+    "description": "Button label for opening the chat list demo"
+  },
+  "exampleSearchDemoButton": "Search Demo",
+  "@exampleSearchDemoButton": {
+    "description": "Button label for opening the search demo"
+  },
+  "exampleProfileButton": "Profile Demo",
+  "@exampleProfileButton": {
+    "description": "Button label for opening the profile demo"
+  },
+  "exampleRegisterButton": "Register Demo",
+  "@exampleRegisterButton": {
+    "description": "Button label for opening the register demo"
+  },
+  "exampleLoggedOutButton": "Logged Out Demo",
+  "@exampleLoggedOutButton": {
+    "description": "Button label for opening the logged out demo"
+  },
+  "exampleLibraryDemoButton": "Library Demo",
+  "@exampleLibraryDemoButton": {
+    "description": "Button label for opening the library demo"
+  },
+  "libraryDemoPageTitle": "Library Demo",
+  "@libraryDemoPageTitle": {
+    "description": "Title for the library demo page"
+  },
+  "libraryDemoBrandName": "Epoch",
+  "@libraryDemoBrandName": {
+    "description": "Brand wordmark shown on the library demo page"
+  },
+  "libraryDemoPanelTitle": "Library",
+  "@libraryDemoPanelTitle": {
+    "description": "Title for the library panel section"
+  },
+  "libraryDemoSearchHint": "Search your library",
+  "@libraryDemoSearchHint": {
+    "description": "Hint text for the library search field"
+  },
+  "libraryDemoCategoryScapes": "Scapes",
+  "@libraryDemoCategoryScapes": {
+    "description": "Label for the Scapes category"
+  },
+  "libraryDemoCategoryPacks": "Packs",
+  "@libraryDemoCategoryPacks": {
+    "description": "Label for the Packs category"
+  },
+  "libraryDemoAssetsTitle": "All Assets",
+  "@libraryDemoAssetsTitle": {
+    "description": "Heading for the assets list section"
+  },
+  "libraryDemoAssetName": "Asset Name",
+  "@libraryDemoAssetName": {
+    "description": "Placeholder asset name shown in the demo list"
+  },
+  "libraryDemoAssetTypeObject": "Object",
+  "@libraryDemoAssetTypeObject": {
+    "description": "Label for object asset type"
+  },
+  "libraryDemoAssetTypeImage": "Image",
+  "@libraryDemoAssetTypeImage": {
+    "description": "Label for image asset type"
+  },
+  "libraryDemoAssetTypeSound": "Sound",
+  "@libraryDemoAssetTypeSound": {
+    "description": "Label for sound asset type"
+  },
+  "libraryDemoAssetTypeFootage": "Footage",
+  "@libraryDemoAssetTypeFootage": {
+    "description": "Label for footage asset type"
+  },
+  "libraryDemoAssetDuration": "00:00",
+  "@libraryDemoAssetDuration": {
+    "description": "Placeholder duration for assets"
+  },
+  "libraryDemoFormatObj": "OBJ",
+  "@libraryDemoFormatObj": {
+    "description": "Format label for OBJ assets"
+  },
+  "libraryDemoFormatJpg": "JPG",
+  "@libraryDemoFormatJpg": {
+    "description": "Format label for JPG assets"
+  },
+  "libraryDemoFormatMp4": "MP4",
+  "@libraryDemoFormatMp4": {
+    "description": "Format label for MP4 assets"
+  },
+  "libraryDemoFormatMp3": "MP3",
+  "@libraryDemoFormatMp3": {
+    "description": "Format label for MP3 assets"
+  },
+  "libraryDemoBackButtonLabel": "Back",
+  "@libraryDemoBackButtonLabel": {
+    "description": "Accessibility label for the back button on the library demo page"
+  },
+  "libraryDemoFilterButtonLabel": "Filter",
+  "@libraryDemoFilterButtonLabel": {
+    "description": "Accessibility label for the filter button on the library demo page"
+  },
+  "todoListTitle": "Todo List",
+  "@todoListTitle": {
+    "description": "Title for the todo list page"
+  },
+  "todoListLoadError": "Unable to load todos",
+  "@todoListLoadError": {
+    "description": "Error message shown when todos fail to load"
+  },
+  "todoListAddAction": "Add todo",
+  "@todoListAddAction": {
+    "description": "Primary action label for adding a todo"
+  },
+  "todoListSaveAction": "Save",
+  "@todoListSaveAction": {
+    "description": "Label for saving a todo in the dialog"
+  },
+  "todoListCancelAction": "Cancel",
+  "@todoListCancelAction": {
+    "description": "Label for cancelling a todo dialog"
+  },
+  "todoListDeleteAction": "Delete",
+  "@todoListDeleteAction": {
+    "description": "Label for deleting a todo"
+  },
+  "todoListEditAction": "Düzenle",
+  "@todoListEditAction": {
+    "description": "Label for editing a todo"
+  },
+  "todoListCompleteAction": "Tamamla",
+  "@todoListCompleteAction": {
+    "description": "Label for completing a todo"
+  },
+  "todoListUndoAction": "Aktif yap",
+  "@todoListUndoAction": {
+    "description": "Label for undoing completion and marking a todo active"
+  },
+  "todoListDeleteDialogTitle": "Delete todo?",
+  "@todoListDeleteDialogTitle": {
+    "description": "Title for the delete confirmation dialog"
+  },
+  "todoListDeleteDialogMessage": "Delete \"{title}\"? This cannot be undone.",
+  "@todoListDeleteDialogMessage": {
+    "description": "Confirmation message for deleting a todo",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "todoListAddDialogTitle": "New todo",
+  "@todoListAddDialogTitle": {
+    "description": "Title for the add todo dialog"
+  },
+  "todoListEditDialogTitle": "Edit todo",
+  "@todoListEditDialogTitle": {
+    "description": "Title for the edit todo dialog"
+  },
+  "todoListTitlePlaceholder": "Title",
+  "@todoListTitlePlaceholder": {
+    "description": "Placeholder for the todo title field"
+  },
+  "todoListDescriptionPlaceholder": "Description (optional)",
+  "@todoListDescriptionPlaceholder": {
+    "description": "Placeholder for the todo description field"
+  },
+  "todoListEmptyTitle": "No todos yet",
+  "@todoListEmptyTitle": {
+    "description": "Title shown when the todo list is empty"
+  },
+  "todoListEmptyMessage": "Add your first task to get started.",
+  "@todoListEmptyMessage": {
+    "description": "Message shown when the todo list is empty"
+  },
+  "todoListFilterAll": "All",
+  "@todoListFilterAll": {
+    "description": "Filter label for all todos"
+  },
+  "todoListFilterActive": "Active",
+  "@todoListFilterActive": {
+    "description": "Filter label for active todos"
+  },
+  "todoListFilterCompleted": "Completed",
+  "@todoListFilterCompleted": {
+    "description": "Filter label for completed todos"
+  },
+  "todoListClearCompletedAction": "Clear completed",
+  "@todoListClearCompletedAction": {
+    "description": "Label for clear completed action"
+  },
+  "todoListClearCompletedDialogTitle": "Clear completed todos?",
+  "@todoListClearCompletedDialogTitle": {
+    "description": "Title for the clear completed confirmation dialog"
+  },
+  "todoListClearCompletedDialogMessage": "Delete {count, plural, =1 {1 completed todo} other {{count} completed todos}}? This cannot be undone.",
+  "@todoListClearCompletedDialogMessage": {
+    "description": "Confirmation message for clearing completed todos",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "todoListSearchHint": "Görevleri ara...",
+  "@todoListSearchHint": {
+    "description": "Hint text for the todo search field"
+  },
+  "todoListDeleteUndone": "Görev silindi",
+  "@todoListDeleteUndone": {
+    "description": "Message shown after a todo is deleted"
+  },
+  "todoListSortPriorityDesc": "Öncelik (yüksekten düşüğe)",
+  "@todoListSortPriorityDesc": {
+    "description": "Label for priority descending sort option"
+  },
+  "todoListSortPriorityAsc": "Öncelik (düşükten yükseğe)",
+  "@todoListSortPriorityAsc": {
+    "description": "Label for priority ascending sort option"
+  },
+  "todoListSortDueDateAsc": "Son tarih (en erken önce)",
+  "@todoListSortDueDateAsc": {
+    "description": "Label for due date ascending sort option"
+  },
+  "todoListSortDueDateDesc": "Son tarih (en geç önce)",
+  "@todoListSortDueDateDesc": {
+    "description": "Label for due date descending sort option"
+  },
+  "todoListPriorityNone": "None",
+  "@todoListPriorityNone": {
+    "description": "Label for no priority"
+  },
+  "todoListPriorityLow": "Low",
+  "@todoListPriorityLow": {
+    "description": "Label for low priority"
+  },
+  "todoListPriorityMedium": "Medium",
+  "@todoListPriorityMedium": {
+    "description": "Label for medium priority"
+  },
+  "todoListPriorityHigh": "High",
+  "@todoListPriorityHigh": {
+    "description": "Label for high priority"
+  },
+  "todoListDueDateLabel": "Due date",
+  "@todoListDueDateLabel": {
+    "description": "Label for due date field"
+  },
+  "todoListNoDueDate": "Son tarih yok",
+  "@todoListNoDueDate": {
+    "description": "Placeholder when no due date is selected"
+  },
+  "todoListClearDueDate": "Son tarihi kaldır",
+  "@todoListClearDueDate": {
+    "description": "Label for clearing the due date"
+  },
+  "todoListPriorityLabel": "Priority",
+  "@todoListPriorityLabel": {
+    "description": "Label for priority field"
+  },
+  "todoListSelectAll": "Select all",
+  "@todoListSelectAll": {
+    "description": "Label for select all action"
+  },
+  "todoListClearSelection": "Clear selection",
+  "@todoListClearSelection": {
+    "description": "Label for clear selection action"
+  },
+  "todoListBatchDelete": "Delete selected",
+  "@todoListBatchDelete": {
+    "description": "Label for batch delete action"
+  },
+  "todoListBatchDeleteDialogTitle": "Delete selected todos?",
+  "@todoListBatchDeleteDialogTitle": {
+    "description": "Title for the batch delete confirmation dialog"
+  },
+  "todoListBatchDeleteDialogMessage": "Delete {count, plural, =1 {1 todo} other {{count} todos}}? This cannot be undone.",
+  "@todoListBatchDeleteDialogMessage": {
+    "description": "Confirmation message for batch deleting todos",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "todoListBatchComplete": "Complete selected",
+  "@todoListBatchComplete": {
+    "description": "Label for batch complete action"
+  },
+  "todoListBatchUncomplete": "Uncomplete selected",
+  "@todoListBatchUncomplete": {
+    "description": "Label for batch uncomplete action"
+  },
+  "todoListItemsSelected": "{count} selected",
+  "@todoListItemsSelected": {
+    "description": "Label showing number of selected items",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "todoListSortAction": "Sırala",
+  "@todoListSortAction": {
+    "description": "Tooltip label for the sort action"
+  },
+  "todoListSortDateDesc": "Tarih (en yeni önce)",
+  "@todoListSortDateDesc": {
+    "description": "Sort option for newest date first"
+  },
+  "todoListSortDateAsc": "Tarih (en eski önce)",
+  "@todoListSortDateAsc": {
+    "description": "Sort option for oldest date first"
+  },
+  "todoListSortTitleAsc": "Başlık (A'dan Z'ye)",
+  "@todoListSortTitleAsc": {
+    "description": "Sort option for title ascending"
+  },
+  "todoListSortTitleDesc": "Başlık (Z'den A'ya)",
+  "@todoListSortTitleDesc": {
+    "description": "Sort option for title descending"
+  },
+  "todoListSortManual": "Manuel (sürükleyerek yeniden sırala)",
+  "@todoListSortManual": {
+    "description": "Sort option for manual ordering"
+  },
+  "exampleScapesButton": "Scapes Demo",
+  "@exampleScapesButton": {
+    "description": "Button label for opening the scapes demo"
+  },
+  "exampleWalletconnectAuthButton": "WalletConnect Auth (Demo)",
+  "@exampleWalletconnectAuthButton": {
+    "description": "Button label for opening the WalletConnect Auth demo from the example page"
+  },
+  "exampleCameraGalleryButton": "Kamera ve Galeri Demo",
+  "cameraGalleryPageTitle": "Kamera ve Galeri",
+  "cameraGalleryTakePhoto": "Fotoğraf çek",
+  "cameraGalleryPickFromGallery": "Galeriden seç",
+  "cameraGalleryNoImage": "Resim seçilmedi",
+  "cameraGalleryPermissionDenied": "Kamera veya galeri erişimi reddedildi.",
+  "cameraGalleryCancelled": "Seçim iptal edildi.",
+  "cameraGalleryGenericError": "Bir şeyler yanlış gitti. Lütfen tekrar deneyin.",
+  "cameraGalleryFileTooLarge": "Bu dosya çok büyük. Daha küçük bir görsel seçin.",
+  "cameraGalleryCameraUnavailable": "Kamera kullanılamıyor. Gerçek cihaz kullanın veya galeriden seçin.",
+  "cameraGalleryProcessingLabel": "Cihaz üzerinde işleme",
+  "cameraGalleryFilterOriginal": "Orijinal",
+  "cameraGalleryFilterGrayscale": "Gri tonlama",
+  "cameraGalleryFilterSepia": "Sepya",
+  "cameraGalleryFilterInvert": "Ters çevir",
+  "scapesPageTitle": "Library / Scapes",
+  "@scapesPageTitle": {
+    "description": "Title for the scapes page"
+  },
+  "scapeNameLabel": "Scape Name",
+  "@scapeNameLabel": {
+    "description": "Label for scape name"
+  },
+  "scapeMetadataFormat": "{duration} • {assetCount, plural, =1 {1 ASSET} other {{assetCount} ASSETS}}",
+  "@scapeMetadataFormat": {
+    "description": "Format for scape metadata showing duration and asset count",
+    "placeholders": {
+      "duration": {
+        "type": "String"
+      },
+      "assetCount": {
+        "type": "int"
+      }
+    }
+  },
+  "scapeFavoriteAddTooltip": "Add favorite",
+  "@scapeFavoriteAddTooltip": {
+    "description": "Tooltip for adding a scape to favorites"
+  },
+  "scapeFavoriteRemoveTooltip": "Remove favorite",
+  "@scapeFavoriteRemoveTooltip": {
+    "description": "Tooltip for removing a scape from favorites"
+  },
+  "scapeMoreOptionsTooltip": "More options",
+  "@scapeMoreOptionsTooltip": {
+    "description": "Tooltip for scape item more options button"
+  },
+  "scapesGridViewTooltip": "Grid view",
+  "@scapesGridViewTooltip": {
+    "description": "Tooltip for grid view icon"
+  },
+  "scapesListViewTooltip": "List view",
+  "@scapesListViewTooltip": {
+    "description": "Tooltip for list view icon"
+  },
+  "noWalletConnected": "No wallet connected. Please connect a wallet first.",
+  "@noWalletConnected": {
+    "description": "Error when user tries to link wallet without being connected"
+  },
+  "noWalletLinked": "No wallet linked. Connect and link first.",
+  "@noWalletLinked": {
+    "description": "Error when user tries to relink without a linked wallet"
+  },
+  "couldNotPlayAudio": "Could not play audio",
+  "@couldNotPlayAudio": {
+    "description": "Error when audio playback fails in Playlearn"
+  },
+  "scapesErrorOccurred": "An error occurred",
+  "@scapesErrorOccurred": {
+    "description": "Generic error message on Scapes page"
+  },
+  "noScapesAvailable": "No scapes available",
+  "@noScapesAvailable": {
+    "description": "Empty state when Scapes list is empty"
+  },
+  "genuiDemoPageTitle": "GenUI Demo",
+  "@genuiDemoPageTitle": {
+    "description": "Title for the GenUI demo page"
+  },
+  "genuiDemoHintText": "UI oluşturmak için bir mesaj girin...",
+  "@genuiDemoHintText": {
+    "description": "Placeholder text shown in the GenUI demo input field"
+  },
+  "genuiDemoSendButton": "Gönder",
+  "@genuiDemoSendButton": {
+    "description": "Label for the button that sends a message to generate UI"
+  },
+  "genuiDemoErrorTitle": "Hata",
+  "@genuiDemoErrorTitle": {
+    "description": "Title displayed when an error occurs in the GenUI demo"
+  },
+  "genuiDemoNoApiKey": "GEMINI_API_KEY yapılandırılmamış. Lütfen secrets.json'a ekleyin veya --dart-define=GEMINI_API_KEY=... kullanın",
+  "@genuiDemoNoApiKey": {
+    "description": "Error message shown when the Gemini API key is not configured"
+  },
+  "openGenuiDemoTooltip": "GenUI Demo",
+  "@openGenuiDemoTooltip": {
+    "description": "Tooltip for navigating to the GenUI demo feature"
+  },
+  "walletconnectAuthTitle": "Cüzdan Bağla",
+  "@walletconnectAuthTitle": {
+    "description": "Title for the WalletConnect authentication page"
+  },
+  "connectWalletButton": "Cüzdan Bağla",
+  "@connectWalletButton": {
+    "description": "Label for the button that initiates wallet connection"
+  },
+  "walletAddress": "Cüzdan Adresi",
+  "@walletAddress": {
+    "description": "Label for displaying the wallet address"
+  },
+  "linkToFirebase": "Hesaba Bağla",
+  "@linkToFirebase": {
+    "description": "Label for the button that links wallet to Firebase Auth account"
+  },
+  "relinkToAccount": "Hesaba Yeniden Bağla",
+  "@relinkToAccount": {
+    "description": "Label for the button that re-links the already linked wallet (e.g. refresh profile)"
+  },
+  "disconnectWallet": "Bağlantıyı Kes",
+  "@disconnectWallet": {
+    "description": "Label for the button that disconnects the wallet"
+  },
+  "walletConnected": "Cüzdan Bağlandı",
+  "@walletConnected": {
+    "description": "Message shown when wallet is successfully connected"
+  },
+  "walletLinked": "Cüzdan Hesaba Bağlandı",
+  "@walletLinked": {
+    "description": "Message shown when wallet is successfully linked to Firebase Auth account"
+  },
+  "walletConnectError": "Cüzdan bağlantısı başarısız",
+  "@walletConnectError": {
+    "description": "Error message shown when wallet connection fails"
+  },
+  "walletLinkError": "Cüzdan hesaba bağlanamadı",
+  "@walletLinkError": {
+    "description": "Error message shown when linking wallet to account fails"
+  },
+  "walletProfileSection": "Profil",
+  "@walletProfileSection": {
+    "description": "Section title for wallet user profile on connect wallet screen"
+  },
+  "balanceOffChain": "Bakiye (zincir dışı)",
+  "@balanceOffChain": {
+    "description": "Label for off-chain balance in wallet profile"
+  },
+  "balanceOnChain": "Bakiye (zincir üzeri)",
+  "@balanceOnChain": {
+    "description": "Label for on-chain balance in wallet profile"
+  },
+  "rewards": "Ödüller",
+  "@rewards": {
+    "description": "Label for rewards in wallet profile"
+  },
+  "lastClaim": "Son talep",
+  "@lastClaim": {
+    "description": "Label for last claim date in wallet profile"
+  },
+  "lastClaimNever": "Hiç",
+  "@lastClaimNever": {
+    "description": "Shown when user has never claimed rewards"
+  },
+  "nfts": "NFT'ler",
+  "@nfts": {
+    "description": "Label for NFTs in wallet profile"
+  },
+  "nftsCount": "{count} NFT",
+  "@nftsCount": {
+    "description": "Number of NFTs in wallet profile",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playlearnTitle": "Playlearn",
+  "@playlearnTitle": {
+    "description": "Title for the kids vocabulary playlearn feature"
+  },
+  "playlearnTopicAnimals": "Hayvanlar",
+  "@playlearnTopicAnimals": {
+    "description": "Topic name for animals vocabulary"
+  },
+  "playlearnListen": "Dinle",
+  "@playlearnListen": {
+    "description": "Label for tap-to-hear button"
+  },
+  "playlearnTapToListen": "Dinlemek için dokun",
+  "@playlearnTapToListen": {
+    "description": "Accessibility hint for listen button"
+  },
+  "playlearnBack": "Geri",
+  "@playlearnBack": {
+    "description": "Back button label for playlearn pages"
+  },
+  "openPlaylearnTooltip": "Playlearn'i Aç",
+  "openIgamingDemoTooltip": "iGaming Demo",
+  "@openPlaylearnTooltip": {
+    "description": "Tooltip for Playlearn entry in app bar or menu"
+  },
+  "whiteboardChoosePenColor": "Kalem rengi seç",
+  "whiteboardPickColor": "Renk seç",
+  "whiteboardUndo": "Geri al",
+  "whiteboardUndoLastStroke": "Son çizgiyi geri al",
+  "whiteboardRedo": "Yinele",
+  "whiteboardRedoLastStroke": "Geri alınan çizgiyi yinele",
+  "whiteboardClear": "Temizle",
+  "whiteboardClearAllStrokes": "Tüm çizgileri temizle",
+  "whiteboardPenColor": "Kalem rengi",
+  "whiteboardStrokeWidth": "Çizgi kalınlığı",
+  "whiteboardStrokeWidthThin": "İnce",
+  "whiteboardStrokeWidthMedium": "Orta",
+  "whiteboardStrokeWidthThick": "Kalın",
+  "whiteboardStrokeWidthExtra": "Ekstra",
+  "errorUnknown": "Bilinmeyen bir hata oluştu",
+  "errorNetwork": "Ağ bağlantı hatası. İnternet bağlantınızı kontrol edin.",
+  "errorTimeout": "İstek zaman aşımına uğradı. Lütfen tekrar deneyin.",
+  "errorUnauthorized": "Kimlik doğrulama gerekli. Lütfen tekrar giriş yapın.",
+  "errorForbidden": "Erişim reddedildi. Bu işlem için yetkiniz yok.",
+  "errorNotFound": "İstenen kaynak bulunamadı.",
+  "errorServer": "Sunucu hatası. Lütfen daha sonra tekrar deneyin.",
+  "errorGeneric": "Bir şeyler yanlış gitti. Lütfen tekrar deneyin.",
+  "errorClient": "İstemci hatası. İsteğinizi kontrol edip tekrar deneyin.",
+  "errorTooManyRequests": "Çok fazla istek. Tekrar denemeden önce bekleyin.",
+  "errorServiceUnavailable": "Hizmet geçici olarak kullanılamıyor. Lütfen bir dakika sonra tekrar deneyin.",
+  "igamingDemoLobbyTitle": "iGaming Demo",
+  "igamingDemoBalanceLabel": "Sanal bakiye",
+  "igamingDemoPlayGame": "Şans Çarkı Oyna",
+  "igamingDemoGameTitle": "Şans Çarkı",
+  "igamingDemoStakeLabel": "Bahis",
+  "igamingDemoPlayButton": "Çevir",
+  "igamingDemoResultWin": "Kazandınız!",
+  "igamingDemoResultLoss": "Bu sefer kazanamadınız.",
+  "igamingDemoPlayAgain": "Tekrar oyna",
+  "igamingDemoBackToLobby": "Lobiye dön",
+  "igamingDemoErrorInsufficientBalance": "Bakiye yetersiz",
+  "igamingDemoErrorLoadBalance": "Bakiye yüklenemedi",
+  "igamingDemoSymbolLegendTitle": "Semboller",
+  "igamingDemoSymbolWinHint": "Üç aynı sembol = Kazanç. Farklı semboller = Kazanç yok.",
+  "igamingDemoSymbol7": "Yedi",
+  "igamingDemoSymbolStar": "Yıldız",
+  "igamingDemoSymbolDiamond": "Elmas",
+  "igamingDemoSymbolCircle": "Daire",
+  "igamingDemoSymbolTriangle": "Üçgen",
+  "igamingDemoSymbolGem": "Taş",
+  "exampleIgamingDemoButton": "iGaming Demo",
+  "exampleFcmDemoButton": "FCM Demo",
+  "exampleFirebaseFunctionsButton": "Firebase Functions testi",
+  "firebaseFunctionsTestTitle": "Firebase Functions",
+  "firebaseFunctionsCallButton": "helloWorld çağır",
+  "firebaseFunctionsTokenCallButton": "issueRenderChatDemoHfReadToken çağır",
+  "firebaseFunctionsAuthRequired": "Jeton fonksiyonunu çağırmak için oturum açın.",
+  "firebaseFunctionsSafeError": "Callable başarısız (ayrıntılar gizli).",
+  "firebaseFunctionsGenericError": "Callable başarısız.",
+  "firebaseFunctionsMalformedResponse": "Callable beklenmeyen bir yanıt döndürdü.",
+  "firebaseFunctionsResultLabel": "Sonuç",
+  "firebaseUnavailableMessage": "Firebase başlatılmadı.",
+  "fcmDemoPageTitle": "FCM Demo",
+  "fcmDemoPermissionLabel": "Permission",
+  "fcmDemoPermissionNotDetermined": "Not determined",
+  "fcmDemoPermissionAuthorized": "Granted",
+  "fcmDemoPermissionDenied": "Denied",
+  "fcmDemoPermissionProvisional": "Provisional",
+  "fcmDemoFcmTokenLabel": "FCM token",
+  "fcmDemoApnsTokenLabel": "APNs token",
+  "fcmDemoTokenNotAvailable": "Not available",
+  "fcmDemoCopyToken": "Copy",
+  "fcmDemoCopySuccess": "Copied to clipboard",
+  "fcmDemoCopyFailure": "Copy failed",
+  "fcmDemoLastMessageLabel": "Last message",
+  "fcmDemoLastMessageNone": "None yet",
+  "fcmDemoLastMessageReceived": "Message received",
+  "fcmDemoScopeNoteIos": "On iOS, background/terminated delivery requires APNs key in Firebase Console.",
+  "fcmDemoScopeNoteSimulator": "On iOS Simulator use the .apns file (drag onto simulator or xcrun simctl push).",
+  "iotDemoPageTitle": "IoT Demo",
+  "iotDemoDeviceListEmpty": "Cihaz bulunamadı",
+  "iotDemoConnect": "Bağlan",
+  "iotDemoDisconnect": "Bağlantıyı kes",
+  "iotDemoToggle": "Değiştir",
+  "iotDemoSetValue": "Değer ayarla",
+  "iotDemoSetValueHint": "Değer",
+  "iotDemoStatusDisconnected": "Bağlı değil",
+  "iotDemoStatusConnecting": "Bağlanıyor",
+  "iotDemoStatusConnected": "Bağlı",
+  "iotDemoDeviceTypeLight": "Işık",
+  "iotDemoDeviceTypeThermostat": "Termostat",
+  "iotDemoDeviceTypePlug": "Priz",
+  "iotDemoDeviceTypeSensor": "Sensör",
+  "iotDemoDeviceTypeSwitch": "Anahtar",
+  "iotDemoErrorLoad": "Cihazlar yüklenemedi",
+  "iotDemoErrorConnect": "Bağlantı başarısız",
+  "iotDemoErrorDisconnect": "Bağlantı kesilemedi",
+  "iotDemoErrorCommand": "Komut gönderilemedi",
+  "iotDemoStateOn": "Açık",
+  "iotDemoStateOff": "Kapalı",
+  "iotDemoCurrentValue": "Mevcut değer: {value}",
+  "iotDemoSetValueOutOfRange": "Değer {min} ile {max} arasında olmalıdır",
+  "iotDemoSetValueInvalidNumber": "Geçerli bir sayı girin",
+  "iotDemoAddDevice": "Cihaz ekle",
+  "iotDemoAddDeviceNameHint": "Cihaz adı",
+  "iotDemoAddDeviceNameRequired": "Ad zorunludur",
+  "iotDemoAddDeviceNameTooLong": "Ad en fazla {max} karakter olabilir",
+  "iotDemoAddDeviceTypeHint": "Cihaz türü",
+  "iotDemoAddDeviceInitialValue": "Başlangıç değeri: {value}",
+  "iotDemoAddDeviceTooltip": "Cihaz ekle",
+  "iotDemoErrorAdd": "Cihaz eklenemedi",
+  "iotDemoFilterAll": "Tümü",
+  "iotDemoFilterOnOnly": "Sadece açık",
+  "iotDemoFilterOffOnly": "Sadece kapalı",
+  "openIotDemoTooltip": "IoT demosunu aç",
+  "openRealtimeMarketTooltip": "Gerçek zamanlı piyasa demosunu aç",
+  "searchAllResultsSectionTitle": "TÜM SONUÇLAR",
+  "@searchAllResultsSectionTitle": {
+    "description": "Section title for all search results"
+  },
+  "searchErrorLoadingResults": "Sonuçlar yüklenirken hata oluştu",
+  "@searchErrorLoadingResults": {
+    "description": "Error message when search results fail to load"
+  },
+  "searchNoResultsFound": "Sonuç bulunamadı",
+  "@searchNoResultsFound": {
+    "description": "Message when search returns no results"
+  },
+  "profileSeeMore": "DAHA FAZLA",
+  "@profileSeeMore": {
+    "description": "Button label to see more profile content"
+  },
+  "moreTooltip": "Daha fazla",
+  "@moreTooltip": {
+    "description": "Tooltip for more options"
+  },
+  "whiteboardPageTitle": "Beyaz tahta",
+  "@whiteboardPageTitle": {
+    "description": "Title of the whiteboard page"
+  },
+  "playlearnNoWords": "Kelime yok",
+  "@playlearnNoWords": {
+    "description": "Empty state when a topic has no vocabulary words"
+  },
+  "playlearnNoTopics": "Konu yok",
+  "@playlearnNoTopics": {
+    "description": "Empty state when there are no playlearn topics"
+  },
+  "commonEmptyStateTryAgain": "Tekrar dene",
+  "@commonEmptyStateTryAgain": {
+    "description": "Default label for retry button in empty state"
+  },
+  "profileNoCachedProfile": "Önbelleğe alınmış profil yok",
+  "@profileNoCachedProfile": {
+    "description": "Shown when there is no cached profile data"
+  },
+  "profileCachedProfileDetailsUnavailable": "Profil önbellekte (ayrıntılar kullanılamıyor)",
+  "@profileCachedProfileDetailsUnavailable": {
+    "description": "Profile is cached but sync time and size cannot be shown (missing or invalid metadata)"
+  },
+  "loggedOutPhotoLabel": "fotoğraf",
+  "@loggedOutPhotoLabel": {
+    "description": "Label for photo in logged-out header"
+  },
+  "sessionExpiredMessage": "Oturumunun süresi doldu. Lütfen yeniden oturum aç.",
+  "@sessionExpiredMessage": {
+    "description": "Snackbar shown when Firebase session is invalidated after token refresh failure"
+  },
+  "supabaseAuthTitle": "Supabase Kimlik Doğrulama",
+  "supabaseAuthSignIn": "Giriş yap",
+  "supabaseAuthSignUp": "Kayıt ol",
+  "supabaseAuthSignOut": "Çıkış yap",
+  "supabaseAuthEmailLabel": "E-posta",
+  "supabaseAuthPasswordLabel": "Parola",
+  "supabaseAuthPasswordMinLength": "En az 6 karakter",
+  "supabaseAuthDisplayNameLabel": "Görünen ad (isteğe bağlı)",
+  "supabaseAuthNotConfigured": "Supabase yapılandırılmamış. SUPABASE_URL ve SUPABASE_ANON_KEY değerlerini gizlilere veya ortam değişkenine ekleyin.",
+  "supabaseAuthErrorInvalidCredentials": "Geçersiz e-posta veya parola",
+  "supabaseAuthErrorInvalidEmail": "Lütfen geçerli bir e-posta adresi girin.",
+  "supabaseAuthErrorNetwork": "Ağ hatası. Bağlantınızı kontrol edin.",
+  "supabaseAuthErrorWeakPassword": "Parola en az 6 karakter olmalıdır.",
+  "supabaseAuthErrorUserAlreadyExists": "Bu e-posta ile zaten bir hesap var. Giriş yapmayı deneyin.",
+  "supabaseAuthSignedInAs": "{email} olarak giriş yapıldı",
+  "settingsIntegrationsSection": "Entegrasyonlar",
+  "settingsSupabaseAuth": "Supabase Kimlik Doğrulama",
+  "commonYes": "Yes",
+  "commonNo": "No",
+  "exampleIapDemoButton": "In-app purchases (IAP) demo",
+  "iapDemoPageTitle": "In-App Purchases",
+  "iapDemoDisclaimer": "Store IAP demo. Real purchases require App Store / Play sandbox testing. For emulator/simulator, use the simulated flow.",
+  "iapDemoUseFakeRepoLabel": "Use simulated purchases",
+  "iapDemoForceOutcomeLabel": "Force outcome",
+  "iapDemoEntitlementsTitle": "Entitlements",
+  "iapDemoCreditsLabel": "Credits",
+  "iapDemoPremiumLabel": "Premium owned",
+  "iapDemoSubscriptionLabel": "Subscription active",
+  "iapDemoSubscriptionExpiryLabel": "Subscription expiry",
+  "iapDemoRestoreButton": "Restore purchases",
+  "iapDemoProductsTitle": "Products",
+  "iapDemoConsumablesTitle": "Consumables",
+  "iapDemoNonConsumablesTitle": "Non-consumables",
+  "iapDemoSubscriptionsTitle": "Subscriptions",
+  "iapDemoLastResultLabel": "Last result",
+  "iapDemoBuyButton": "Buy",
+  "iapDemoNoProductsFound": "No products found.",
+  "exampleCaseStudyDemoButton": "Vaka çalışması demosu (diş hekimi)",
+  "caseStudyDemoTitle": "Vaka çalışması demosu",
+  "@caseStudyDemoTitle": {
+    "description": "Diş hekimi vaka çalışması demosu sayfası başlığı"
+  },
+  "caseStudyDemoNewCase": "Yeni vaka",
+  "@caseStudyDemoNewCase": {
+    "description": "Yeni vaka başlatma sekmesi/aksiyonu etiketi"
+  },
+  "caseStudyDemoHistory": "Geçmiş",
+  "@caseStudyDemoHistory": {
+    "description": "Vaka geçmişi sekmesi/aksiyonu etiketi"
+  },
+  "caseStudyDemoSettings": "Ayarlar",
+  "@caseStudyDemoSettings": {
+    "description": "Vaka demosu ayarları sekmesi/aksiyonu etiketi"
+  },
+  "caseStudyDemoMetadataTitle": "Vaka ayrıntıları",
+  "@caseStudyDemoMetadataTitle": {
+    "description": "Vaka meta bilgiler bölüm başlığı"
+  },
+  "caseStudyDoctorNameLabel": "Hekim adı",
+  "@caseStudyDoctorNameLabel": {
+    "description": "Hekim adı alanı etiketi"
+  },
+  "caseStudyCaseTypeLabel": "Vaka tipi",
+  "@caseStudyCaseTypeLabel": {
+    "description": "Vaka tipi alanı etiketi"
+  },
+  "caseStudyNotesLabel": "Notlar (isteğe bağlı)",
+  "@caseStudyNotesLabel": {
+    "description": "Notlar alanı etiketi"
+  },
+  "caseStudyContinue": "Devam",
+  "@caseStudyContinue": {
+    "description": "Bir sonraki adıma ilerleme butonu etiketi"
+  },
+  "caseStudyCaseTypeImplant": "İmplant",
+  "@caseStudyCaseTypeImplant": {
+    "description": "Vaka tipi seçeneği: implant"
+  },
+  "caseStudyCaseTypeOrtho": "Ortodonti",
+  "@caseStudyCaseTypeOrtho": {
+    "description": "Vaka tipi seçeneği: ortodonti"
+  },
+  "caseStudyCaseTypeCosmetic": "Estetik",
+  "@caseStudyCaseTypeCosmetic": {
+    "description": "Vaka tipi seçeneği: estetik"
+  },
+  "caseStudyCaseTypeGeneral": "Genel",
+  "@caseStudyCaseTypeGeneral": {
+    "description": "Vaka tipi seçeneği: genel"
+  },
+  "caseStudyRecordTitle": "Yanıtları kaydet",
+  "@caseStudyRecordTitle": {
+    "description": "Soru yanıtlarını video olarak kaydetme ekranı başlığı"
+  },
+  "caseStudyQuestionProgress": "Soru {current} / {total}",
+  "@caseStudyQuestionProgress": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "caseStudyPickVideoCamera": "Video kaydet",
+  "@caseStudyPickVideoCamera": {
+    "description": "Kamera ile video kaydetme seçeneği etiketi"
+  },
+  "caseStudyPickVideoGallery": "Galeriden seç",
+  "@caseStudyPickVideoGallery": {
+    "description": "Galeriden video seçme seçeneği etiketi"
+  },
+  "caseStudyNext": "İleri",
+  "@caseStudyNext": {
+    "description": "Bir sonraki adıma geçme butonu etiketi"
+  },
+  "caseStudyGoToReview": "İncelemeye geç",
+  "@caseStudyGoToReview": {
+    "description": "İnceleme adımına geçiş butonu etiketi"
+  },
+  "caseStudyBack": "Geri",
+  "@caseStudyBack": {
+    "description": "Geri gitme butonu etiketi"
+  },
+  "caseStudyReviewTitle": "İncele ve gönder",
+  "@caseStudyReviewTitle": {
+    "description": "Vaka inceleme ve gönderme ekranı başlığı"
+  },
+  "caseStudySubmit": "Gönder",
+  "@caseStudySubmit": {
+    "description": "Vakayı gönderme butonu etiketi"
+  },
+  "caseStudyAbandon": "Vakayı bırak",
+  "@caseStudyAbandon": {
+    "description": "Vaka oluşturma akışını bırakma butonu etiketi"
+  },
+  "caseStudyAbandonConfirmBody": "Bu vaka kaydı silinsin ve çekilen tüm klipler silinsin mi?",
+  "@caseStudyAbandonConfirmBody": {
+    "description": "Vakayı bırakmayı onaylama ileti metni"
+  },
+  "caseStudyDeleteDialogTitle": "Vaka silinsin mi?",
+  "@caseStudyDeleteDialogTitle": {
+    "description": "Vaka silme onay ileti başlığı"
+  },
+  "caseStudyDeleteDialogBody": "Bu vaka kalıcı olarak silinsin mi? Bu işlem geri alınamaz.",
+  "@caseStudyDeleteDialogBody": {
+    "description": "Vaka silme onay ileti metni"
+  },
+  "caseStudyUploading": "Yükleniyor…",
+  "@caseStudyUploading": {
+    "description": "Video yükleme sırasında gösterilen durum metni"
+  },
+  "caseStudyDataModeLocalOnly": "Sadece yerel",
+  "@caseStudyDataModeLocalOnly": {
+    "description": "Vaka veri modu seçeneği: sadece yerel"
+  },
+  "caseStudyDataModeSupabase": "Supabase",
+  "@caseStudyDataModeSupabase": {
+    "description": "Vaka veri modu seçeneği: Supabase"
+  },
+  "caseStudyHistoryTitle": "Gönderilen vakalar",
+  "@caseStudyHistoryTitle": {
+    "description": "Gönderilen vakalar (geçmiş) ekranı başlığı"
+  },
+  "caseStudyHistoryEmpty": "Henüz gönderilmiş vaka yok.",
+  "@caseStudyHistoryEmpty": {
+    "description": "Geçmiş listesi boşken gösterilen metin"
+  },
+  "caseStudyHistoryDetailTitle": "Vaka detayı",
+  "@caseStudyHistoryDetailTitle": {
+    "description": "Vaka detay ekranı başlığı"
+  },
+  "caseStudySubmittedAt": "Gönderildi",
+  "@caseStudySubmittedAt": {
+    "description": "Vakanın gönderilme tarih/saat etiketi"
+  },
+  "caseStudyVideoMissing": "Video dosyası bulunamadı",
+  "@caseStudyVideoMissing": {
+    "description": "Video dosyası eksik olduğunda gösterilen hata mesajı"
+  },
+  "caseStudyErrorGeneric": "Bir sorun oluştu. Yeniden deneyin.",
+  "@caseStudyErrorGeneric": {
+    "description": "Vaka akışında genel hata mesajı"
+  },
+  "caseStudyHistoryDetailNotFound": "Bu vaka bulunamadı. Kaldırılmış olabilir veya erişiminiz olmayabilir.",
+  "@caseStudyHistoryDetailNotFound": {
+    "description": "Vaka detayı bulunamadığında gösterilen hata mesajı"
+  },
+  "caseStudyHistoryDetailUnavailable": "Bu vaka yüklenemedi. Bağlantınızı kontrol edip yeniden deneyin.",
+  "@caseStudyHistoryDetailUnavailable": {
+    "description": "Vaka detayı yüklenemediğinde gösterilen hata mesajı"
+  },
+  "caseStudySubmitLocalHistoryFailed": "Vaka bulutta kaydedildi ancak bu cihazdaki yerel geçmiş güncellenemedi. Aşağıdan «Bu cihazda yeniden kaydet»i kullanın veya buluttaki gönderiler için Geçmiş’e bakın.",
+  "@caseStudySubmitLocalHistoryFailed": {
+    "description": "Buluta kayıt başarılı ama cihaz yerel geçmişi güncelleyemediğinde gösterilen mesaj"
+  },
+  "caseStudyRetryLocalSave": "Bu cihazda yeniden kaydet",
+  "@caseStudyRetryLocalSave": {
+    "description": "Yerel geçmişe yeniden kaydetmeyi deneme butonu etiketi"
+  },
+  "caseStudyRefreshDetailTooltip": "Yenile",
+  "@caseStudyRefreshDetailTooltip": {
+    "description": "Vaka detayı yenileme butonu için tooltip/metin"
+  },
+  "caseStudySignedUrlsRefreshHint": "Oynatma geçici bağlantılar kullanır (yaklaşık 24 saat). Bir video çalışmazsa aşağı çekin veya yenileye dokunun.",
+  "@caseStudySignedUrlsRefreshHint": {
+    "description": "Geçici imzalı bağlantılarla oynatma hakkında bilgilendirme metni"
+  },
+  "caseStudyQuestion1": "Hastayı ve baş şikâyeti tanıtın.",
+  "@caseStudyQuestion1": {
+    "description": "Vaka çalışması soru 1 metni"
+  },
+  "caseStudyQuestion2": "İlgili tıbbi öyküyü anlatın.",
+  "@caseStudyQuestion2": {
+    "description": "Vaka çalışması soru 2 metni"
+  },
+  "caseStudyQuestion3": "Ekstraoral muayene bulgularını gösterin.",
+  "@caseStudyQuestion3": {
+    "description": "Vaka çalışması soru 3 metni"
+  },
+  "caseStudyQuestion4": "İntraoral muayene bulgularını gösterin.",
+  "@caseStudyQuestion4": {
+    "description": "Vaka çalışması soru 4 metni"
+  },
+  "caseStudyQuestion5": "Radyografik bulguları açıklayın.",
+  "@caseStudyQuestion5": {
+    "description": "Vaka çalışması soru 5 metni"
+  },
+  "caseStudyQuestion6": "Tanı ve sorun listesini özetleyin.",
+  "@caseStudyQuestion6": {
+    "description": "Vaka çalışması soru 6 metni"
+  },
+  "caseStudyQuestion7": "Görüşülen tedavi seçeneklerini anlatın.",
+  "@caseStudyQuestion7": {
+    "description": "Vaka çalışması soru 7 metni"
+  },
+  "caseStudyQuestion8": "Seçilen tedavi planını detaylandırın.",
+  "@caseStudyQuestion8": {
+    "description": "Vaka çalışması soru 8 metni"
+  },
+  "caseStudyQuestion9": "Acil postoperatif durumu gösterin.",
+  "@caseStudyQuestion9": {
+    "description": "Vaka çalışması soru 9 metni"
+  },
+  "caseStudyQuestion10": "Takip ve prognozu özetleyin.",
+  "@caseStudyQuestion10": {
+    "description": "Vaka çalışması soru 10 metni"
+  },
+  "staffDemoAdminFlagged": "Flagged ({count})",
+  "@staffDemoAdminFlagged": {
+    "description": "Staff demo admin section title for flagged entries count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "staffDemoAdminNoFlagged": "No flagged entries found.",
+  "@staffDemoAdminNoFlagged": {
+    "description": "Staff demo admin when no flagged time entries exist"
+  },
+  "staffDemoAdminRecentEntries": "Recent time entries ({count})",
+  "@staffDemoAdminRecentEntries": {
+    "description": "Staff demo admin heading for recent time entries list",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "staffDemoAdminSeedingReminder": "Seeding reminders: create staffDemoProfiles (user uid), staffDemoSites (site id), and staffDemoShifts (shift id) documents in Firestore for full demo coverage.",
+  "@staffDemoAdminSeedingReminder": {
+    "description": "Staff demo admin helper text for Firestore seed documents"
+  },
+  "staffDemoAdminTitle": "Admin",
+  "@staffDemoAdminTitle": {
+    "description": "Title for the staff app demo admin page"
+  },
+  "staffDemoAssignToStaffLabel": "Assign to staff",
+  "@staffDemoAssignToStaffLabel": {
+    "description": "Label for selecting assignable staff in staff demo messaging"
+  },
+  "staffDemoComposeDefaultShiftBody": "Your shift starts at 10:00. Please meet at the warehouse.",
+  "@staffDemoComposeDefaultShiftBody": {
+    "description": "Default body text for composing a shift assignment message in staff demo"
+  },
+  "staffDemoComposeRecipientUserId": "Recipient userId",
+  "@staffDemoComposeRecipientUserId": {
+    "description": "Label for manual recipient user id field in staff demo compose dialog"
+  },
+  "staffDemoComposeSendShiftAssignment": "Send shift assignment",
+  "@staffDemoComposeSendShiftAssignment": {
+    "description": "Primary action to open compose flow for shift assignment in staff demo"
+  },
+  "staffDemoComposeStaffListFailed": "Failed to load staff list.",
+  "@staffDemoComposeStaffListFailed": {
+    "description": "Error when staff assignee list fails to load in staff demo compose dialog"
+  },
+  "staffDemoComposeStaffListFailedWithDetails": "Failed to load staff list.\n{details}",
+  "@staffDemoComposeStaffListFailedWithDetails": {
+    "description": "Error when staff list fails with exception details in staff demo compose dialog",
+    "placeholders": {
+      "details": {
+        "type": "String"
+      }
+    }
+  },
+  "staffDemoComposeTitle": "Send shift assignment",
+  "@staffDemoComposeTitle": {
+    "description": "Title of the staff demo shift assignment compose dialog"
+  },
+  "staffDemoContentCouldNotLoadUrl": "Could not load file URL.",
+  "@staffDemoContentCouldNotLoadUrl": {
+    "description": "Snack bar when staff demo content download URL cannot be resolved"
+  },
+  "staffDemoContentEmpty": "No content yet.",
+  "@staffDemoContentEmpty": {
+    "description": "Empty state for staff demo published content list"
+  },
+  "staffDemoContentFailedToOpenItem": "Failed to load content.",
+  "@staffDemoContentFailedToOpenItem": {
+    "description": "Error text when staff demo content list fails to load"
+  },
+  "staffDemoContentTitle": "Content",
+  "@staffDemoContentTitle": {
+    "description": "Title for the staff app demo content page"
+  },
+  "staffDemoDashboardHello": "Hello, {name}",
+  "@staffDemoDashboardHello": {
+    "description": "Greeting on staff demo dashboard with display name",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "staffDemoDashboardInactiveProfile": "This staff demo profile is inactive.",
+  "@staffDemoDashboardInactiveProfile": {
+    "description": "Message when staff demo profile exists but is inactive"
+  },
+  "staffDemoDashboardIntro": "Use the bottom tabs to navigate the demo. Accounting flow starts with Timeclock.",
+  "@staffDemoDashboardIntro": {
+    "description": "Intro copy on staff demo home tab"
+  },
+  "staffDemoDashboardLoading": "Loading…",
+  "@staffDemoDashboardLoading": {
+    "description": "Placeholder while staff demo profile is loading"
+  },
+  "staffDemoDashboardNoProfile": "No staff demo profile found for this user. Seed a staffDemoProfiles document keyed by this user's Firebase Auth uid in Firestore.",
+  "@staffDemoDashboardNoProfile": {
+    "description": "Message when no staff demo profile document exists for the signed-in user"
+  },
+  "staffDemoDashboardTitle": "Staff demo",
+  "@staffDemoDashboardTitle": {
+    "description": "Title for the staff app demo dashboard (home) tab"
+  },
+  "staffDemoFormsErrorSiteRequired": "Site ID is required.",
+  "@staffDemoFormsErrorSiteRequired": {
+    "description": "Validation error when site is missing on staff demo manager report form"
+  },
+  "staffDemoFormsManagerReport": "Manager report",
+  "@staffDemoFormsManagerReport": {
+    "description": "Section title for manager report form in staff demo"
+  },
+  "staffDemoFormsNotesLabel": "Notes",
+  "@staffDemoFormsNotesLabel": {
+    "description": "Label for notes field on staff demo manager report form"
+  },
+  "staffDemoFormsSubmitAvailability": "Submit availability",
+  "@staffDemoFormsSubmitAvailability": {
+    "description": "Button to submit weekly availability in staff demo forms"
+  },
+  "staffDemoFormsSubmitReport": "Submit report",
+  "@staffDemoFormsSubmitReport": {
+    "description": "Button to submit manager report in staff demo forms"
+  },
+  "staffDemoFormsSubmitted": "Submitted.",
+  "@staffDemoFormsSubmitted": {
+    "description": "Generic success banner after staff demo form submit when kind is unknown"
+  },
+  "staffDemoFormsSuccessAvailability": "Availability submitted",
+  "@staffDemoFormsSuccessAvailability": {
+    "description": "Success banner after availability submit in staff demo forms"
+  },
+  "staffDemoFormsSuccessManagerReport": "Manager report submitted",
+  "@staffDemoFormsSuccessManagerReport": {
+    "description": "Success banner after manager report submit in staff demo forms"
+  },
+  "staffDemoFormsTitle": "Forms",
+  "@staffDemoFormsTitle": {
+    "description": "Title for the staff app demo forms page"
+  },
+  "staffDemoFormsWeeklyAvailability": "Weekly availability",
+  "@staffDemoFormsWeeklyAvailability": {
+    "description": "Section title for weekly availability in staff demo forms"
+  },
+  "staffDemoMessagesEmpty": "No messages yet.",
+  "@staffDemoMessagesEmpty": {
+    "description": "Empty inbox state in staff demo messages tab"
+  },
+  "staffDemoMessagesErrorInboxLoadFailed": "Failed to load inbox updates.",
+  "@staffDemoMessagesErrorInboxLoadFailed": {
+    "description": "Error when Firestore inbox subscription fails in staff demo messages"
+  },
+  "staffDemoMessagesTitle": "Messages",
+  "@staffDemoMessagesTitle": {
+    "description": "Title for the staff app demo messages page"
+  },
+  "staffDemoNavAdmin": "Admin",
+  "@staffDemoNavAdmin": {
+    "description": "Bottom navigation label for staff demo admin tab"
+  },
+  "staffDemoNavContent": "Content",
+  "@staffDemoNavContent": {
+    "description": "Bottom navigation label for staff demo content tab"
+  },
+  "staffDemoNavForms": "Forms",
+  "@staffDemoNavForms": {
+    "description": "Bottom navigation label for staff demo forms tab"
+  },
+  "staffDemoNavHome": "Home",
+  "@staffDemoNavHome": {
+    "description": "Bottom navigation label for staff demo home tab"
+  },
+  "staffDemoNavMsgs": "Msgs",
+  "@staffDemoNavMsgs": {
+    "description": "Bottom navigation label for staff demo messages tab"
+  },
+  "staffDemoNavProof": "Proof",
+  "@staffDemoNavProof": {
+    "description": "Bottom navigation label for staff demo proof tab"
+  },
+  "staffDemoNavTime": "Time",
+  "@staffDemoNavTime": {
+    "description": "Bottom navigation label for staff demo timeclock tab"
+  },
+  "staffDemoNotSignedIn": "Not signed in.",
+  "@staffDemoNotSignedIn": {
+    "description": "Error when staff demo action requires auth but user id is missing"
+  },
+  "staffDemoProofFailed": "Failed.",
+  "@staffDemoProofFailed": {
+    "description": "Generic failure label in staff demo proof status banner"
+  },
+  "staffDemoProofOfflineQueued": "Offline: queued for sync when online.",
+  "@staffDemoProofOfflineQueued": {
+    "description": "Staff demo proof submitted while offline and queued for sync"
+  },
+  "staffDemoProofPhotos": "Photos",
+  "@staffDemoProofPhotos": {
+    "description": "Section title for photo attachments on staff demo proof page"
+  },
+  "staffDemoProofPickPhoto": "Pick",
+  "@staffDemoProofPickPhoto": {
+    "description": "Button to pick a photo from gallery on staff demo proof page"
+  },
+  "staffDemoProofShiftIdOptional": "Shift ID (optional)",
+  "@staffDemoProofShiftIdOptional": {
+    "description": "Label for optional shift id field on staff demo proof submit card"
+  },
+  "staffDemoProofSignatureClear": "Clear",
+  "@staffDemoProofSignatureClear": {
+    "description": "Button to clear signature pad in staff demo proof flow"
+  },
+  "staffDemoProofSignatureLabel": "Signature",
+  "@staffDemoProofSignatureLabel": {
+    "description": "Heading for signature section in staff demo proof flow"
+  },
+  "staffDemoProofSignatureNotSaved": "Not saved",
+  "@staffDemoProofSignatureNotSaved": {
+    "description": "Label when signature file has not been saved yet"
+  },
+  "staffDemoProofSignatureSave": "Save signature",
+  "@staffDemoProofSignatureSave": {
+    "description": "Button to persist signature PNG in staff demo proof flow"
+  },
+  "staffDemoProofSignatureSaved": "Saved",
+  "@staffDemoProofSignatureSaved": {
+    "description": "Label when signature file path is saved in staff demo proof flow"
+  },
+  "staffDemoProofSignatureSaveBefore": "Please sign before saving.",
+  "@staffDemoProofSignatureSaveBefore": {
+    "description": "Snack bar when user saves signature without drawing"
+  },
+  "staffDemoProofSignatureSaveSuccess": "Signature saved.",
+  "@staffDemoProofSignatureSaveSuccess": {
+    "description": "Snack bar when signature bytes are saved successfully"
+  },
+  "staffDemoProofSubmit": "Submit",
+  "@staffDemoProofSubmit": {
+    "description": "Button to submit proof bundle in staff demo"
+  },
+  "staffDemoProofSubmitProof": "Submit proof",
+  "@staffDemoProofSubmitProof": {
+    "description": "Section title for proof submission card in staff demo"
+  },
+  "staffDemoProofSubmittedEmpty": "Submitted proof",
+  "@staffDemoProofSubmittedEmpty": {
+    "description": "Success banner when proof id is not shown in staff demo"
+  },
+  "staffDemoProofSubmittedWithId": "Submitted proof {proofId}",
+  "@staffDemoProofSubmittedWithId": {
+    "description": "Success banner including proof document id in staff demo",
+    "placeholders": {
+      "proofId": {
+        "type": "String"
+      }
+    }
+  },
+  "staffDemoProofTakePhoto": "Take photo",
+  "@staffDemoProofTakePhoto": {
+    "description": "Button to capture a photo with camera on staff demo proof page"
+  },
+  "staffDemoProofTitle": "Proof",
+  "@staffDemoProofTitle": {
+    "description": "Title for the staff app demo proof page"
+  },
+  "staffDemoSitePickerEmpty": "No sites found in staffDemoSites.",
+  "@staffDemoSitePickerEmpty": {
+    "description": "Helper when staff demo site picker has no Firestore sites"
+  },
+  "staffDemoSitePickerFailed": "Failed to load sites.",
+  "@staffDemoSitePickerFailed": {
+    "description": "Helper when staff demo site list fails to load"
+  },
+  "staffDemoSitePickerLoading": "Loading sites...",
+  "@staffDemoSitePickerLoading": {
+    "description": "Helper while staff demo site list is loading"
+  },
+  "staffDemoSitePickerLabel": "Site",
+  "@staffDemoSitePickerLabel": {
+    "description": "Label for site dropdown in staff demo forms and proof"
+  },
+  "staffDemoSubmitting": "Submitting…",
+  "@staffDemoSubmitting": {
+    "description": "Generic submitting status used in staff demo proof and forms banners"
+  },
+  "staffDemoTimeclockClockIn": "Clock in",
+  "@staffDemoTimeclockClockIn": {
+    "description": "Button to clock in on staff demo timeclock page"
+  },
+  "staffDemoTimeclockClockOut": "Clock out",
+  "@staffDemoTimeclockClockOut": {
+    "description": "Button to clock out on staff demo timeclock page"
+  },
+  "staffDemoTimeclockClockedInStatus": "Status: clocked in ({entryId})",
+  "@staffDemoTimeclockClockedInStatus": {
+    "description": "Status line when user is clocked in with open entry id",
+    "placeholders": {
+      "entryId": {
+        "type": "String"
+      }
+    }
+  },
+  "staffDemoTimeclockClockedOutStatus": "Status: clocked out",
+  "@staffDemoTimeclockClockedOutStatus": {
+    "description": "Status line when user is not clocked in"
+  },
+  "staffDemoTimeclockDistanceMeters": "Distance: {distanceM}m (radius {radiusM}m)",
+  "@staffDemoTimeclockDistanceMeters": {
+    "description": "Geofence distance readout on staff demo timeclock page",
+    "placeholders": {
+      "distanceM": {
+        "type": "String"
+      },
+      "radiusM": {
+        "type": "String"
+      }
+    }
+  },
+  "staffDemoTimeclockLastResultFlags": "Last result flags:",
+  "@staffDemoTimeclockLastResultFlags": {
+    "description": "Label before JSON flags from last clock action in staff demo timeclock"
+  },
+  "staffDemoTimeclockTitle": "Timeclock",
+  "@staffDemoTimeclockTitle": {
+    "description": "Title for the staff app demo timeclock page"
+  },
+  "staffDemoVideoPlayerError": "Could not load this video.",
+  "@staffDemoVideoPlayerError": {
+    "description": "Error body when staff demo content video fails to initialize"
+  },
+  "staffDemoActionSend": "Send",
+  "@staffDemoActionSend": {
+    "description": "Primary send action in staff demo dialogs (e.g. shift assignment)"
+  },
+  "staffDemoComposeMessageBodyLabel": "Message body",
+  "@staffDemoComposeMessageBodyLabel": {
+    "description": "Label for shift assignment message body field in staff demo"
+  },
+  "staffDemoComposeRecipientUserIdHelper": "Enter a Firebase Auth uid.",
+  "@staffDemoComposeRecipientUserIdHelper": {
+    "description": "Helper text for manual recipient user id in staff demo compose dialog"
+  },
+  "staffDemoInboxMessageFallback": "Message",
+  "@staffDemoInboxMessageFallback": {
+    "description": "Inbox list title when message type is empty in staff demo"
+  },
+  "staffDemoShiftConfirmAction": "Confirm",
+  "@staffDemoShiftConfirmAction": {
+    "description": "Button to confirm a shift assignment from inbox in staff demo"
+  },
+  "staffDemoShiftConfirmed": "Confirmed",
+  "@staffDemoShiftConfirmed": {
+    "description": "Label when shift assignment is already confirmed in staff demo inbox"
+  },
+  "exampleRealtimeMarketButton": "Gerçek zamanlı piyasa demosu",
+  "@exampleRealtimeMarketButton": {
+    "description": "Example hub entry that opens the simulated realtime market demo"
+  },
+  "realtimeMarketTitle": "Gerçek zamanlı piyasa demosu",
+  "@realtimeMarketTitle": {
+    "description": "App bar title for the simulated realtime market demo page"
+  },
+  "realtimeMarketRetryButton": "Retry",
+  "@realtimeMarketRetryButton": {
+    "description": "Button to reconnect the simulated market feed after an error"
+  },
+  "realtimeMarketStaleDataLabel": "Showing cached data",
+  "@realtimeMarketStaleDataLabel": {
+    "description": "Banner when the UI displays a snapshot loaded from Hive before live updates"
+  },
+  "realtimeMarketConnectionLive": "Live",
+  "@realtimeMarketConnectionLive": {
+    "description": "Connection pill when the simulated feed is streaming"
+  },
+  "realtimeMarketConnectionReconnecting": "Reconnecting",
+  "@realtimeMarketConnectionReconnecting": {
+    "description": "Connection pill while reconnecting the simulated feed"
+  },
+  "realtimeMarketConnectionOffline": "Offline",
+  "@realtimeMarketConnectionOffline": {
+    "description": "Connection pill when the feed is offline or errored"
+  },
+  "realtimeMarketSideBuy": "Buy",
+  "@realtimeMarketSideBuy": {
+    "description": "Demo-only buy side tab label (no trading)"
+  },
+  "realtimeMarketSideSell": "Sell",
+  "@realtimeMarketSideSell": {
+    "description": "Demo-only sell side tab label (no trading)"
+  },
+  "realtimeMarketOrderBookTitle": "Order book",
+  "@realtimeMarketOrderBookTitle": {
+    "description": "Section title for bid/ask depth in the realtime market demo"
+  },
+  "realtimeMarketTradesTitle": "Recent trades",
+  "@realtimeMarketTradesTitle": {
+    "description": "Section title for recent trades list in the realtime market demo"
+  },
+  "realtimeMarketLastPrice": "Last price",
+  "@realtimeMarketLastPrice": {
+    "description": "Label before last traded price in the realtime market demo"
+  },
+  "realtimeMarketChartTitle": "Price",
+  "@realtimeMarketChartTitle": {
+    "description": "Section title for the mini price chart in the realtime market demo"
+  },
+  "realtimeMarketStatsTitle": "24h stats",
+  "@realtimeMarketStatsTitle": {
+    "description": "Section title for high/low/volume strip in the realtime market demo"
+  },
+  "realtimeMarketStatsHigh24h": "24s yüksek",
+  "@realtimeMarketStatsHigh24h": {
+    "description": "Label for the 24 hour high price in the realtime market stats strip"
+  },
+  "realtimeMarketStatsLow24h": "24s düşük",
+  "@realtimeMarketStatsLow24h": {
+    "description": "Label for the 24 hour low price in the realtime market stats strip"
+  },
+  "realtimeMarketStatsVolume": "Hacim",
+  "@realtimeMarketStatsVolume": {
+    "description": "Label for the 24 hour volume in the realtime market stats strip"
+  },
+  "realtimeMarketLoadError": "Could not load market data.",
+  "@realtimeMarketLoadError": {
+    "description": "Error message when the realtime market demo fails to initialize"
+  },
+  "realtimeMarketOrderBookColumnPrice": "Fiyat",
+  "realtimeMarketOrderBookColumnAmount": "Miktar",
+  "realtimeMarketTradesEmpty": "Henüz işlem yok",
+  "realtimeMarketPullToRefreshHint": "Yenilemek için aşağı çekin",
+  "realtimeMarketDisclaimer": "Yalnızca arayüz demosu için simüle veri — gerçek borsa değil.",
+  "iotDemoHubTabCloud": "Cloud",
+  "iotDemoHubTabBle": "BLE",
+  "iotBleStatusTitle": "Bluetooth status",
+  "iotBleMockModeLabel": "Mock",
+  "iotBleRealModeLabel": "Real",
+  "iotBlePlatformMockOnly": "Real BLE is only available on Android and iOS. Mock mode is used on this platform.",
+  "iotBleAdapterUnknown": "Unknown",
+  "iotBleScanTitle": "Scan",
+  "iotBleScanTimeout10": "10 seconds",
+  "iotBleScanTimeout30": "30 seconds",
+  "iotBleScanTimeout60": "60 seconds",
+  "iotBleStartScan": "Start scan",
+  "iotBleStopScan": "Stop scan",
+  "iotBleNoDevices": "No devices found. Start a scan to discover mock peripherals.",
+  "iotBleDeviceListTitle": "Discovered devices",
+  "iotBleConnectedTitle": "Connection",
+  "iotBleNoDeviceSelected": "No device selected",
+  "iotBleConnect": "Connect",
+  "iotBleDisconnect": "Disconnect",
+  "iotBleReconnect": "Reconnect",
+  "iotBleServicesTitle": "GATT services",
+  "iotBleNoServices": "No services discovered yet",
+  "iotBleCharacteristicCount": "{count, plural, =0{No characteristics} =1{1 characteristic} other{{count} characteristics}}",
+  "iotBleCharacteristicsTitle": "Characteristics",
+  "iotBleReadWriteTitle": "Read / write",
+  "iotBleHexMode": "Hex mode",
+  "iotBleLastValue": "Last value",
+  "iotBleWriteHint": "Value to write",
+  "iotBleRead": "Read",
+  "iotBleWrite": "Write",
+  "iotBleWriteNoResponse": "Write (no response)",
+  "iotBleSubscribe": "Subscribe",
+  "iotBleEventLogTitle": "Event log",
+  "iotBleClearLog": "Clear",
+  "iotBleLogEmpty": "No events yet",
+  "iotBleClassicTitle": "Bluetooth Classic (mock)",
+  "iotBleClassicLimitation": "Real RFCOMM is deferred. This section demonstrates a mock paired-device chat on all platforms.",
+  "iotBleClassicMessageHint": "Message",
+  "iotBleClassicSend": "Send",
+  "iotBleErrorInitialize": "Failed to initialize BLE",
+  "iotBleErrorPermissionDenied": "Bluetooth permission denied",
+  "iotBleErrorBluetoothDisabled": "Bluetooth is disabled",
+  "iotBleErrorScan": "Scan failed",
+  "iotBleErrorConnect": "Connection failed",
+  "iotBleErrorDisconnect": "Disconnect failed",
+  "iotBleErrorDiscover": "Service discovery failed",
+  "iotBleErrorRead": "Read failed",
+  "iotBleErrorWrite": "Write failed",
+  "iotBleErrorSubscribe": "Subscribe failed",
+  "iotBleErrorUnsupportedPlatform": "BLE not supported on this platform",
+  "iotBleErrorCharacteristicNotFound": "Characteristic not found",
+  "certificatePinningDemoTitle": "Certificate pinning demo",
+  "certificatePinningDemoModeLabel": "Active mode: {mode}",
+  "certificatePinningDemoDisabledHint": "Pinning is disabled by default. Demo probes use a local mock validator and do not change Dio TLS. Enable globally with --dart-define=CERT_PINNING_MODE=mockSuccess|mockFailure|real.",
+  "certificatePinningDemoScenarioLabel": "Mock scenario",
+  "certificatePinningDemoProbeButton": "Trigger secure probe",
+  "certificatePinningDemoResetButton": "Reset scenario",
+  "certificatePinningDemoClearLogsButton": "Clear logs",
+  "certificatePinningDemoStatusInitial": "Ready. Select a scenario and run a probe.",
+  "certificatePinningDemoStatusValidating": "Validating pin…",
+  "certificatePinningDemoStatusSuccess": "Validation succeeded ({matchKind}).",
+  "certificatePinningDemoLogsTitle": "Developer logs",
+  "certificatePinningDemoLogsEmpty": "No log entries yet.",
+  "certificatePinningDemoFailurePinMismatch": "Certificate pin did not match. Connection blocked.",
+  "certificatePinningDemoFailureMissingPin": "No pin configured for this host.",
+  "certificatePinningDemoFailureUnsupportedHost": "Host is not allowed for pinning.",
+  "certificatePinningDemoFailureExpired": "Certificate appears expired.",
+  "certificatePinningDemoFailureTimeout": "Certificate validation timed out.",
+  "certificatePinningDemoFailureMalformed": "Certificate data was malformed.",
+  "certificatePinningDemoFailureNetworkUnavailable": "Network unavailable during validation.",
+  "certificatePinningDemoFailureValidation": "Certificate validation failed.",
+  "certificatePinningDemoFailureUnknown": "Something went wrong during validation.",
+  "exampleCertificatePinningDemoButton": "Certificate pinning demo",
+  "openCertificatePinningDemoTooltip": "Open certificate pinning demo",
+  "settingsAnalyticsConsentSectionTitle": "Gizlilik",
+  "settingsAnalyticsConsentTitle": "Ürün analitiği",
+  "settingsAnalyticsConsentExplanation": "Açıkken uygulama yalnızca düşük kardinaliteli ürün olayları (mode, source, result, variant) gönderebilir. Jeton, mesaj içeriği ve kimlikler asla dahil edilmez. Varsayılan kapalıdır.",
+  "settingsAnalyticsUnavailable": "Analitik onayı geçici olarak kullanılamıyor. Ürün analitikleri kapalı kalır.",
+  "productionReadinessPageTitle": "Üretim hazırlığı",
+  "exampleProductionReadinessButton": "Üretim hazırlığı",
+  "productionReadinessModeLabel": "Çalışma modu",
+  "productionReadinessModeLive": "Canlı Firebase",
+  "productionReadinessModeSimulated": "Simüle",
+  "productionReadinessConsentLabel": "Analitik onayı",
+  "productionReadinessConsentOn": "Toplama açık",
+  "productionReadinessConsentOff": "Toplama kapalı (varsayılan)",
+  "productionReadinessEventCountLabel": "Yerel olay sayısı",
+  "productionReadinessReleaseFlagLabel": "Sürüm bayrağı",
+  "productionReadinessReleaseFlagEnabled": "Açık",
+  "productionReadinessReleaseFlagDisabled": "Kapalı (kill-switch)",
+  "productionReadinessVariantLabel": "Varyant",
+  "productionReadinessSourceLabel": "Yapılandırma kaynağı",
+  "productionReadinessCrashlyticsLabel": "Crashlytics",
+  "productionReadinessCrashlyticsActive": "Kullanılabilir (Firebase başlatıldı)",
+  "productionReadinessCrashlyticsUnavailable": "Kullanılamıyor (simüle / Firebase yok)",
+  "productionReadinessCrashlyticsEmitNonFatalButton": "Test non-fatal gönder",
+  "productionReadinessCrashlyticsNonFatalStatusLabel": "Test non-fatal durumu",
+  "productionReadinessCrashlyticsNonFatalIdle": "Boşta",
+  "productionReadinessCrashlyticsNonFatalRecording": "Kaydediliyor…",
+  "productionReadinessCrashlyticsNonFatalRecordedLocal": "Yerel kaydedildi (simüle)",
+  "productionReadinessCrashlyticsNonFatalRecordedFirebase": "Crashlytics'e kaydedildi",
+  "productionReadinessCrashlyticsNonFatalFailed": "Kayıt başarısız",
+  "productionReadinessFcmLabel": "Anlık bildirimler (FCM)",
+  "productionReadinessFcmModeLabel": "FCM modu",
+  "productionReadinessFcmModeLive": "Canlı",
+  "productionReadinessFcmModeSimulated": "Simüle",
+  "productionReadinessFcmPermissionLabel": "İzin",
+  "productionReadinessFcmLastSource": "Son kaynak",
+  "productionReadinessFcmHasTitle": "Başlık var",
+  "productionReadinessFcmHasBody": "Gövde var",
+  "productionReadinessFcmDataKeys": "Veri anahtarları",
+  "productionReadinessFcmNoMessage": "Henüz mesaj alınmadı",
+  "productionReadinessEmitSimulatedButton": "Simüle bildirim gönder",
+  "productionReadinessFrameTimingLabel": "Kare zamanlaması",
+  "productionReadinessFrameSampleCount": "Örnekler",
+  "productionReadinessFrameP90": "P90",
+  "productionReadinessFrameP99": "P99",
+  "productionReadinessFrameMissed": ">16,7 ms kaçan",
+  "productionReadinessKillSwitchBanner": "Sürüm kill-switch kapalı. Üretimde demo özellikleri kapalı olabilir.",
+  "productionReadinessSettingsLink": "Ayarları aç",
+  "productionReadinessNativeShowcaseLink": "Yerel platform vitrini",
+  "exampleSocialFeedDemoButton": "Sosyal akış demosu",
+  "@exampleSocialFeedDemoButton": {
+    "description": "Sosyal akış demosu düğmesi"
+  },
+  "socialFeedDemoTitle": "Sosyal akış demosu",
+  "@socialFeedDemoTitle": {
+    "description": "Sosyal akış demosu page title"
+  },
+  "socialFeedDemoEmpty": "Henüz gönderi yok",
+  "socialFeedDemoOffline": "Simüle çevrimdışı — önbellek yok",
+  "socialFeedDemoMalformed": "Bozuk akış verisi",
+  "socialFeedDemoPageError": "Daha fazla gönderi yüklenemedi",
+  "socialFeedDemoRetry": "Yeniden dene",
+  "socialFeedDemoUnknownError": "Bir şeyler ters gitti",
+  "socialFeedDemoLiked": "Beğenildi",
+  "socialFeedDemoNotLiked": "Beğenilmedi",
+  "socialFeedDemoComment": "Yorum",
+  "socialFeedDemoSubmitComment": "Yorum gönder",
+  "socialFeedDemoCommentsHeading": "Yorumlar",
+  "socialFeedDemoNoComments": "Henüz yorum yok",
+  "socialFeedDemoPending": "Bekliyor",
+  "socialFeedDemoMutationRejected": "İşlem reddedildi",
+  "socialFeedDemoSimulatedOffline": "Simüle çevrimdışı",
+  "socialFeedDemoSimulatedOnline": "Simüle çevrimiçi",
+  "socialFeedDemoStaleCache": "Önbellek verisi ({minutes} dk)",
+  "@socialFeedDemoStaleCache": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "socialFeedDemoPendingCount": "{count, plural, =1{1 bekleyen işlem} other{{count} bekleyen işlem}}",
+  "@socialFeedDemoPendingCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "socialFeedDemoNeedsAttentionCount": "{count, plural, =1{1 dikkat gerektiriyor} other{{count} dikkat gerektiriyor}}",
+  "@socialFeedDemoNeedsAttentionCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "socialFeedDemoReconnecting": "Gerçek zamanlı yeniden bağlanıyor…",
+  "socialFeedDemoNewPosts": "{count, plural, =1{1 yeni gönderi} other{{count} yeni gönderi}}",
+  "@socialFeedDemoNewPosts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "socialFeedDemoScenarioTitle": "Senaryo kontrolleri (simüle)",
+  "socialFeedDemoEmitNewPosts": "3 yeni gönderi yayınla",
+  "socialFeedDemoReset": "Geçerli izleyici demosunu sıfırla",
+  "socialFeedDemoResetTitle": "İzleyici demosu sıfırlansın mı?",
+  "socialFeedDemoResetBody": "Yalnızca {viewer} için önbellek ve kuyruğu temizler.",
+  "@socialFeedDemoResetBody": {
+    "placeholders": {
+      "viewer": {
+        "type": "String"
+      }
+    }
+  },
+  "socialFeedDemoCancel": "İptal",
+  "socialFeedDemoConfirm": "Sıfırla",
+  "exampleSecureMessagingDemoButton": "Güvenli mesajlaşma demosu",
+  "@exampleSecureMessagingDemoButton": {
+    "description": "Example hub button for secure messaging Rust FFI demo"
+  },
+  "secureMessagingDemoTitle": "Güvenli mesajlaşma demosu",
+  "@secureMessagingDemoTitle": {
+    "description": "Secure messaging demo page title"
+  },
+  "secureMessagingDemoSecurityWarning": "Yalnızca demo: AES anahtarı süreç ömrüne bağlıdır. Yeniden başlatmadan sonra şifre çözülemez. Üretim mesajlaşma güvenliği değildir.",
+  "@secureMessagingDemoSecurityWarning": {
+    "description": "Security limitation banner for secure messaging demo"
+  },
+  "secureMessagingDemoUnavailable": "Yerel çekirdek bu platformda kullanılamıyor",
+  "@secureMessagingDemoUnavailable": {
+    "description": "Shown when Rust secure core cannot load (e.g. web)"
+  },
+  "secureMessagingDemoVersionLabel": "Çekirdek sürümü: {version}",
+  "@secureMessagingDemoVersionLabel": {
+    "description": "Shows native core version string",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "secureMessagingDemoPlaintextLabel": "Mesaj",
+  "@secureMessagingDemoPlaintextLabel": {
+    "description": "Plaintext input label"
+  },
+  "secureMessagingDemoEncryptButton": "Şifrele",
+  "@secureMessagingDemoEncryptButton": {
+    "description": "Encrypt action"
+  },
+  "secureMessagingDemoDecryptButton": "Çöz",
+  "@secureMessagingDemoDecryptButton": {
+    "description": "Decrypt action"
+  },
+  "secureMessagingDemoResetButton": "Sıfırla",
+  "@secureMessagingDemoResetButton": {
+    "description": "Reset demo form"
+  },
+  "secureMessagingDemoSuccessLabel": "Tur eşleşti",
+  "@secureMessagingDemoSuccessLabel": {
+    "description": "Shown when decrypt recovers exact plaintext"
+  },
+  "secureMessagingDemoErrorInvalidInput": "Boş olmayan bir mesaj girin",
+  "@secureMessagingDemoErrorInvalidInput": {
+    "description": "Invalid plaintext error"
+  },
+  "secureMessagingDemoErrorMalformed": "Şifreli metin bozuk",
+  "@secureMessagingDemoErrorMalformed": {
+    "description": "Malformed envelope error"
+  },
+  "secureMessagingDemoErrorAuthFailed": "Kimlik doğrulama başarısız",
+  "@secureMessagingDemoErrorAuthFailed": {
+    "description": "GCM auth failure"
+  },
+  "secureMessagingDemoErrorUnsupportedVersion": "Desteklenmeyen zarf sürümü",
+  "@secureMessagingDemoErrorUnsupportedVersion": {
+    "description": "Unsupported format version"
+  },
+  "secureMessagingDemoErrorInternal": "Yerel çekirdek hatası",
+  "@secureMessagingDemoErrorInternal": {
+    "description": "Internal native failure"
+  },
+  "secureMessagingDemoErrorMismatch": "Kurtarılan düz metin eşleşmedi",
+  "@secureMessagingDemoErrorMismatch": {
+    "description": "Round-trip mismatch"
+  },
+  "exampleWeatherDemoButton": "Hava Demo",
+  "exampleNotesDemoButton": "Notlar Demo",
+  "weatherDemoTitle": "Hava",
+  "weatherDemoCityLabel": "Şehir",
+  "weatherDemoCityHint": "örn. Berlin",
+  "weatherDemoSearchButton": "Ara",
+  "weatherDemoIdleHint": "Canlı hava için bir şehir arayın.",
+  "weatherDemoRetryButton": "Yeniden dene",
+  "weatherDemoWindLabel": "Rüzgar: {speed} km/s",
+  "@weatherDemoWindLabel": {
+    "placeholders": {
+      "speed": {
+        "type": "String"
+      }
+    }
+  },
+  "weatherDemoHourlyTitle": "Sonraki saatler",
+  "weatherDemoAttribution": "Hava verisi Open-Meteo.com",
+  "notesDemoTitle": "Notlar",
+  "notesDemoEmpty": "Henüz not yok.",
+  "notesDemoCreateButton": "Not oluştur",
+  "notesDemoCreateTitle": "Yeni not",
+  "notesDemoEditTitle": "Notu düzenle",
+  "notesDemoTitleLabel": "Başlık",
+  "notesDemoBodyLabel": "İçerik",
+  "notesDemoCancelButton": "İptal",
+  "notesDemoSaveButton": "Kaydet",
+  "notesDemoNoBody": "(İçerik yok)"
+}

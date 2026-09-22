@@ -1,0 +1,36 @@
+# Exclude vendored dependencies from markdownlint checks.
+.agents/
+third_party/
+vendor/
+windows/
+linux/
+macos/
+ios/
+android/
+fastlane/
+**/.venv/**
+**/node_modules/**
+**/.dart_tool/**
+build/
+
+# Exclude internal automation documentation from markdownlint checks.
+AGENTS.md
+GEMINI.md
+
+# Exclude archived task history snapshots (repeated section headings).
+tasks/**/history/**
+
+# Exclude vendored custom_lint plugin docs (upstream markdown style).
+custom_lints/**
+
+# Exclude todo trackers from markdownlint checks.
+**/todo.md
+**/TODO.md
+todo.md
+TODO.md
+tasks/**/todo.md
+tasks/**/TODO.md
+tasks/cursor/todo.md
+tasks/cursor/TODO.md
+tasks/codex/todo.md
+tasks/codex/TODO.md

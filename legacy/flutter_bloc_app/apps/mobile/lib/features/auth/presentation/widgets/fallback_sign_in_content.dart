@@ -1,0 +1,78 @@
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:design_system/design_system.dart';
+import 'package:flutter_bloc_app/l10n/app_localizations.dart';
+import 'package:material_ui/material_ui.dart';
+
+class FallbackSignInContent extends StatelessWidget {
+  const new({
+    required this.l10n,
+    required this.theme,
+    required this.upgradingAnonymous,
+    required this.signInGuestButtonKey,
+    required this.signInAnonymously,
+    super.key,
+  });
+
+  final AppLocalizations l10n;
+  final ThemeData theme;
+  final bool upgradingAnonymous;
+  final Key signInGuestButtonKey;
+  final Future<void> Function() signInAnonymously;
+
+  @override
+  Widget build(BuildContext context) {
+    final bool useCupertino = Theme.of(context).platform == TargetPlatform.iOS;
+    final Widget content = Center(
+      child: Padding(
+        padding: context.responsiveStatePadding,
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: <Widget>[
+            Text(
+              l10n.appTitle,
+              textAlign: TextAlign.center,
+              style: theme.textTheme.headlineSmall,
+            ),
+            SizedBox(height: context.responsiveGapL),
+            if (upgradingAnonymous)
+              Padding(
+                padding: EdgeInsets.only(bottom: context.responsiveGapL),
+                child: Text(
+                  l10n.anonymousUpgradeHint,
+                  textAlign: TextAlign.center,
+                  style: theme.textTheme.bodySmall,
+                ),
+              ),
+            Text(
+              l10n.anonymousSignInDescription,
+              textAlign: TextAlign.center,
+              style: theme.textTheme.bodySmall,
+            ),
+            SizedBox(height: context.responsiveGapM),
+            PlatformAdaptive.filledButton(
+              key: signInGuestButtonKey,
+              context: context,
+              onPressed: signInAnonymously,
+              child: Text(l10n.anonymousSignInButton),
+            ),
+          ],
+        ),
+      ),
+    );
+
+    final Widget safeContent = SafeArea(child: content);
+
+    if (useCupertino) {
+      return CupertinoPageScaffold(
+        backgroundColor: theme.colorScheme.surface,
+        child: safeContent,
+      );
+    }
+
+    return Scaffold(
+      backgroundColor: theme.colorScheme.surface,
+      body: safeContent,
+    );
+  }
+}

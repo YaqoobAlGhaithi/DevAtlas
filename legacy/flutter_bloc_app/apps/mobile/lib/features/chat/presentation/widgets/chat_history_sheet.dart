@@ -1,0 +1,146 @@
+import 'package:design_system/design_system.dart';
+import 'package:flutter_bloc_app/app/extensions/build_context_l10n.dart';
+import 'package:flutter_bloc_app/features/chat/domain/chat_conversation.dart';
+import 'package:flutter_bloc_app/features/chat/presentation/cubit/chat_cubit.dart';
+import 'package:flutter_bloc_app/features/chat/presentation/cubit/chat_state.dart';
+import 'package:flutter_bloc_app/features/chat/presentation/widgets/chat_history_conversation_tile.dart';
+import 'package:flutter_bloc_app/features/chat/presentation/widgets/chat_history_empty_state.dart';
+import 'package:flutter_bloc_app/features/chat/presentation/widgets/chat_history_sheet_helpers.dart';
+import 'package:freezed_annotation/freezed_annotation.dart';
+import 'package:ilkersevim_type_safe_bloc/ilkersevim_type_safe_bloc.dart';
+import 'package:material_ui/material_ui.dart';
+
+part 'chat_history_sheet.freezed.dart';
+
+@freezed
+abstract class _HistorySheetData with _$HistorySheetData {
+  const factory({
+    required List<ChatConversation> history,
+    required bool hasHistory,
+    required String? activeConversationId,
+    required bool hasActiveMessages,
+  }) = __HistorySheetData;
+}
+
+class ChatHistorySheet extends StatelessWidget {
+  const new({required this.onClose, super.key});
+
+  final VoidCallback onClose;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = context.l10n;
+    final ThemeData theme = Theme.of(context);
+    final ChatCubit cubit = context.cubit<ChatCubit>();
+
+    return FractionallySizedBox(
+      heightFactor: 0.9,
+      child: ClipRRect(
+        borderRadius: BorderRadius.vertical(
+          top: Radius.circular(context.responsiveCardRadius),
+        ),
+        child: Material(
+          color: theme.colorScheme.surface,
+          child: SafeArea(
+            top: false,
+            child: CommonMaxWidth(
+              maxWidth: context.barMaxWidth,
+              padding: context.responsiveSheetPadding(),
+              child:
+                  TypeSafeBlocSelector<ChatCubit, ChatState, _HistorySheetData>(
+                    key: const ValueKey('chat-history-sheet-content'),
+                    selector: (state) => _HistorySheetData(
+                      history: state.history,
+                      hasHistory: state.hasHistory,
+                      activeConversationId: state.activeConversationId,
+                      hasActiveMessages: state.messages.isNotEmpty,
+                    ),
+                    builder: (context, data) {
+                      final List<ChatConversation> conversations = data.history;
+
+                      return Column(
+                        crossAxisAlignment: CrossAxisAlignment.stretch,
+                        children: <Widget>[
+                          Row(
+                            children: <Widget>[
+                              Expanded(
+                                child: Text(
+                                  l10n.chatHistoryPanelTitle,
+                                  style: theme.textTheme.titleMedium,
+                                ),
+                              ),
+                              IconButton(
+                                tooltip: l10n.chatHistoryHideTooltip,
+                                onPressed: onClose,
+                                icon: const Icon(Icons.close),
+                              ),
+                            ],
+                          ),
+                          SizedBox(height: context.responsiveGapS),
+                          PlatformAdaptive.textButton(
+                            context: context,
+                            onPressed: () async {
+                              await cubit.resetConversation();
+                              onClose();
+                            },
+                            child: IconLabelRow(
+                              icon: Icons.add,
+                              label: l10n.chatHistoryStartNew,
+                            ),
+                          ),
+                          PlatformAdaptive.textButton(
+                            context: context,
+                            onPressed: data.hasHistory
+                                ? () async {
+                                    final bool confirmed =
+                                        await showClearHistoryDialog(context);
+                                    if (!confirmed) return;
+                                    if (!context.mounted) return;
+                                    await cubit.clearHistory();
+                                    onClose();
+                                  }
+                                : null,
+                            child: IconLabelRow(
+                              icon: Icons.delete_outline,
+                              label: l10n.chatHistoryClearAll,
+                            ),
+                          ),
+                          SizedBox(height: context.responsiveGapS),
+                          Expanded(
+                            child: data.hasHistory
+                                ? ListView.separated(
+                                    itemBuilder: (context, index) {
+                                      final ChatConversation conversation =
+                                          conversations[index];
+                                      final bool isActive =
+                                          data.hasActiveMessages &&
+                                          conversation.id ==
+                                              data.activeConversationId;
+                                      return ChatHistoryConversationTile(
+                                        key: ValueKey<String>(
+                                          'chat-history-conv-${conversation.id}',
+                                        ),
+                                        conversation: conversation,
+                                        index: index,
+                                        isActive: isActive,
+                                        onClose: onClose,
+                                      );
+                                    },
+                                    separatorBuilder: (context, _) => SizedBox(
+                                      height: context.responsiveGapS,
+                                    ),
+                                    itemCount: conversations.length,
+                                  )
+                                : ChatHistoryEmptyState(l10n: l10n),
+                          ),
+                        ],
+                      );
+                    },
+                  ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}

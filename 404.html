@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0ea5e9">
+  <title>الصفحة غير موجودة — DevAtlas</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <style>
+    .error-page {
+      min-height: calc(100vh - 64px);
+      display: grid;
+      place-items: center;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .error-code {
+      font-size: clamp(80px, 18vw, 180px);
+      font-weight: 800;
+      line-height: 1;
+      background: linear-gradient(135deg, var(--brand) 0%, var(--brand-2) 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: transparent;
+      letter-spacing: -.04em;
+      margin: 0;
+    }
+    .error-title {
+      margin: 20px 0 12px;
+      font-size: clamp(22px, 4vw, 32px);
+      font-weight: 700;
+    }
+    .error-text {
+      max-width: 520px;
+      margin: 0 auto 32px;
+      font-size: 16px;
+      line-height: 1.7;
+      color: var(--text-mute);
+    }
+    .error-actions {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-bottom: 40px;
+    }
+    .error-links {
+      max-width: 520px;
+      margin: 0 auto;
+      padding: 20px;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      text-align: start;
+    }
+    .error-links h3 {
+      margin: 0 0 12px;
+      font-size: 14px;
+      color: var(--text-mute);
+      font-weight: 600;
+    }
+    .error-links ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .error-links a {
+      display: block;
+      padding: 8px 12px;
+      font-size: 14px;
+      border-radius: var(--radius-sm);
+      transition: background var(--tr-fast);
+    }
+    .error-links a:hover { background: var(--bg-elev); }
+    @media (max-width: 500px) {
+      .error-links ul { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body data-page="404">
+
+<header class="topbar">
+  <a class="brand" href="/index.html">
+    <span class="brand-mark">
+      <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+        <rect width="32" height="32" rx="8" fill="url(#g)"/>
+        <g stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+          <path d="M8 24 L16 8 L24 24"/><line x1="11" y1="19" x2="21" y2="19"/>
+        </g>
+        <g fill="#fff"><circle cx="8" cy="24" r="1.8"/><circle cx="16" cy="8" r="1.8"/><circle cx="24" cy="24" r="1.8"/><circle cx="16" cy="19" r="1.3"/></g>
+        <defs><linearGradient id="g" x1="0" x2="32" y1="0" y2="32"><stop stop-color="#0ea5e9"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs>
+      </svg>
+    </span>
+    <span class="brand-text"><strong>DevAtlas</strong><small>خريطة الهندسة الحديثة</small></span>
+  </a>
+  <div class="topbar-spacer"></div>
+  <button class="search-trigger" data-search-open aria-label="بحث"><span>🔎</span><span class="search-label">ابحث…</span><kbd>Ctrl</kbd><kbd>K</kbd></button>
+  <button class="icon-btn" data-theme-toggle aria-label="تبديل الثيم">🌙</button>
+</header>
+
+<main class="error-page">
+  <div>
+    <h1 class="error-code">404</h1>
+    <h2 class="error-title">الصفحة غير موجودة</h2>
+    <p class="error-text">
+      الرابط الذي تبحث عنه غير صحيح، أو تم نقل الصفحة، أو أنها لم تُنشأ بعد.
+      جرّب البحث أو تصفّح الأقسام أدناه.
+    </p>
+    <div class="error-actions">
+      <a class="btn btn-primary" href="/index.html">🏠 الرئيسية</a>
+      <button class="btn btn-ghost" data-search-open>🔎 ابحث في الخريطة</button>
+    </div>
+    <nav class="error-links">
+      <h3>روابط قد تفيدك:</h3>
+      <ul>
+        <li><a href="/foundation/">🌱 التأسيس</a></li>
+        <li><a href="/design/">🏛️ التصميم</a></li>
+        <li><a href="/build/">🔨 البناء</a></li>
+        <li><a href="/test/">🧪 الاختبار</a></li>
+        <li><a href="/deploy/">🚀 الإطلاق</a></li>
+        <li><a href="/observe/">📊 المراقبة</a></li>
+        <li><a href="/optimize/">⚡ التحسين</a></li>
+        <li><a href="/secure/">🛡️ الحماية</a></li>
+      </ul>
+    </nav>
+  </div>
+</main>
+
+<div class="search-modal" id="searchModal" hidden aria-hidden="true">
+  <div class="search-backdrop" data-search-close></div>
+  <div class="search-panel" role="dialog" aria-modal="true">
+    <div class="search-input-wrap"><span>🔎</span><input type="search" id="searchInput" placeholder="ابحث…" autocomplete="off"><kbd>Esc</kbd></div>
+    <ul class="search-results" id="searchResults"></ul>
+  </div>
+</div>
+
+<script>window.__PAGE__ = { root: '', path: '404.html', page: '404' };</script>
+<script src="https://cdn.jsdelivr.net/npm/fuse.js@7.0.0/dist/fuse.min.js" defer></script>
+<script src="/assets/app.js" defer></script>
+</body>
+</html>

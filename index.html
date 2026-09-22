@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DevAtlas — خريطة الهندسة الحديثة. توثيق شامل لتطوير تطبيقات Flutter: من التأسيس إلى الحماية، مرورًا بالتصميم والبناء والاختبار والإطلاق.">
+  <meta name="theme-color" content="#0ea5e9">
+  <meta name="author" content="Yaqoob AlGhaithi">
+  <meta property="og:title" content="DevAtlas — خريطة الهندسة الحديثة">
+  <meta property="og:description" content="توثيق شامل لرحلة تطوير تطبيقات Flutter من الصفر إلى الإنتاج">
+  <meta property="og:type" content="website">
+
+  <title>DevAtlas — خريطة الهندسة الحديثة</title>
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+
+<body data-page="home">
+
+<!-- ═══════════════════════════════════════════════════════
+     TOPBAR
+     ═══════════════════════════════════════════════════════ -->
+<header class="topbar">
+  <button class="icon-btn menu-toggle" aria-label="القائمة">☰</button>
+
+  <a class="brand" href="./index.html">
+    <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+        <rect width="32" height="32" rx="8" fill="url(#g)"/>
+        <g stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+          <path d="M8 24 L16 8 L24 24"/>
+          <line x1="11" y1="19" x2="21" y2="19"/>
+        </g>
+        <g fill="#fff">
+          <circle cx="8" cy="24" r="1.8"/>
+          <circle cx="16" cy="8" r="1.8"/>
+          <circle cx="24" cy="24" r="1.8"/>
+          <circle cx="16" cy="19" r="1.3"/>
+        </g>
+        <defs><linearGradient id="g" x1="0" x2="32" y1="0" y2="32">
+          <stop stop-color="#0ea5e9"/><stop offset="1" stop-color="#06b6d4"/>
+        </linearGradient></defs>
+      </svg>
+    </span>
+    <span class="brand-text">
+      <strong>DevAtlas</strong>
+      <small>خريطة الهندسة الحديثة</small>
+    </span>
+  </a>
+
+  <nav class="topnav" aria-label="التنقل الرئيسي">
+    <a href="./foundation/">البداية</a>
+    <a href="./design/">التصميم</a>
+    <a href="./build/">البناء</a>
+    <a href="./test/">الاختبار</a>
+    <a href="./deploy/">الإطلاق</a>
+
+    <div class="dropdown">
+      <button class="dropdown-btn" aria-haspopup="true" aria-expanded="false">
+        المزيد <span class="chev">▾</span>
+      </button>
+      <div class="dropdown-menu" role="menu">
+        <a role="menuitem" href="./observe/">📊 المراقبة</a>
+        <a role="menuitem" href="./optimize/">⚡ التحسين</a>
+        <a role="menuitem" href="./secure/">🛡️ الحماية</a>
+        <div class="dropdown-sep"></div>
+        <a role="menuitem" href="./reference/">🔧 المرجع</a>
+        <a role="menuitem" href="./case-studies/">🎓 دراسات حالة</a>
+        <a role="menuitem" href="./learning-paths/">🧭 مسارات التعلم</a>
+        <a role="menuitem" href="./cookbook/">👨‍🍳 Cookbook</a>
+        <a role="menuitem" href="./anti-patterns/">⚠️ Anti-patterns</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="topbar-spacer"></div>
+
+  <button class="search-trigger" data-search-open aria-label="بحث">
+    <span aria-hidden="true">🔎</span>
+    <span class="search-label">ابحث في الخريطة…</span>
+    <kbd>Ctrl</kbd><kbd>K</kbd>
+  </button>
+
+  <button class="icon-btn" data-lang-toggle aria-label="تبديل اللغة" title="English">🌐</button>
+  <button class="icon-btn" data-theme-toggle aria-label="تبديل الثيم">🌙</button>
+
+  <a class="icon-btn github"
+     href="https://github.com/YaqoobAlGhaithi"
+     target="_blank" rel="noopener" aria-label="GitHub">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+      <path d="M12 .5C5.6.5.5 5.6.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 23.5 12C23.5 5.6 18.4.5 12 .5z"/>
+    </svg>
+  </a>
+</header>
+
+<!-- ═══════════════════════════════════════════════════════
+     HERO
+     ═══════════════════════════════════════════════════════ -->
+<section class="hero">
+  <div class="hero-inner">
+    <span class="hero-badge">
+      <span class="dot"></span>
+      DevAtlas · v1.0 · 2026
+    </span>
+
+    <h1 class="hero-title">
+      خريطة الهندسة<br>
+      <span class="grad">الحديثة</span>
+    </h1>
+
+    <p class="hero-lead">
+      من <strong>التأسيس</strong> إلى <strong>الحماية</strong> — رحلة كاملة في
+      <strong>8 مراحل</strong> لتطوير تطبيقات Flutter بمعايير احترافية.
+      كل صفحة علامة على الخريطة، وكل مرحلة بوابة للمرحلة التالية.
+    </p>
+
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="./foundation/">
+        <span>🌱</span> ابدأ الرحلة
+      </a>
+      <a class="btn btn-ghost" href="./design/">
+        <span>🏛️</span> المعمارية
+      </a>
+      <a class="btn btn-ghost" href="https://github.com/YaqoobAlGhaithi" target="_blank" rel="noopener">
+        <span>🐙</span> GitHub
+      </a>
+    </div>
+
+    <div class="hero-search">
+      <button class="hero-search-box" data-search-open>
+        <span>🔎</span>
+        <span>ابحث في أكثر من 200 صفحة…</span>
+        <kbd>Ctrl</kbd><kbd>K</kbd>
+      </button>
+    </div>
+  </div>
+
+  <div class="hero-glow" aria-hidden="true"></div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════
+     STATS STRIP
+     ═══════════════════════════════════════════════════════ -->
+<section class="stats">
+  <div class="stats-grid">
+    <div class="stat">
+      <div class="stat-num">8</div>
+      <div class="stat-lbl">مراحل</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">200+</div>
+      <div class="stat-lbl">صفحة توثيق</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">60+</div>
+      <div class="stat-lbl">ميزة</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">∞</div>
+      <div class="stat-lbl">قابل للتوسّع</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════
+     ROADMAP BAR — المراحل الثمانية
+     ═══════════════════════════════════════════════════════ -->
+<section class="roadmap-bar" aria-label="رحلة المراحل الثمانية">
+  <header class="roadmap-head">
+    <h2>رحلة المراحل الثمانية</h2>
+    <p>من أول أمر تثبيت إلى مراقبة الإنتاج — رحلة متكاملة</p>
+  </header>
+
+  <ol class="roadmap-track">
+    <li class="roadmap-step" data-phase="1">
+      <a href="./foundation/">
+        <span class="roadmap-num">01</span>
+        <span class="roadmap-icon">🌱</span>
+        <span class="roadmap-label">التأسيس</span>
+        <span class="roadmap-desc">الأدوات والتثبيت</span>
+      </a>
+    </li>
+    <li class="roadmap-step" data-phase="2">
+      <a href="./design/">
+        <span class="roadmap-num">02</span>
+        <span class="roadmap-icon">🏛️</span>
+        <span class="roadmap-label">التصميم</span>
+        <span class="roadmap-desc">المعمارية والأنماط</span>
+      </a>
+    </li>
+    <li class="roadmap-step" data-phase="3">
+      <a href="./build/">
+        <span class="roadmap-num">03</span>
+        <span class="roadmap-icon">🔨</span>
+        <span class="roadmap-label">البناء</span>
+        <span class="roadmap-desc">الميزات والتكاملات</span>
+      </a>
+    </li>
+    <li class="roadmap-step" data-phase="4">
+      <a href="./test/">
+        <span class="roadmap-num">04</span>
+        <span class="roadmap-icon">🧪</span>
+        <span class="roadmap-label">الاختبار</span>
+        <span class="roadmap-desc">Unit · Widget · E2E</span>
+      </a>
+    </li>
+    <li class="roadmap-step" data-phase="5">
+      <a href="./deploy/">
+        <span class="roadmap-num">05</span>
+        <span class="roadmap-icon">🚀</span>
+        <span class="roadmap-label">الإطلاق</span>
+        <span class="roadmap-desc">Android · iOS · Web</span>
+      </a>
+    </li>
+    <li class="roadmap-step" data-phase="6">
+      <a href="./observe/">
+        <span class="roadmap-num">06</span>
+        <span class="roadmap-icon">📊</span>
+        <span class="roadmap-label">المراقبة</span>
+        <span class="roadmap-desc">Analytics · Crashlytics</span>
+      </a>
+    </li>
+    <li class="roadmap-step" data-phase="7">
+      <a href="./optimize/">
+        <span class="roadmap-num">07</span>
+        <span class="roadmap-icon">⚡</span>
+        <span class="roadmap-label">التحسين</span>
+        <span class="roadmap-desc">الذاكرة والحجم والسرعة</span>
+      </a>
+    </li>
+    <li class="roadmap-step" data-phase="8">
+      <a href="./secure/">
+        <span class="roadmap-num">08</span>
+        <span class="roadmap-icon">🛡️</span>
+        <span class="roadmap-label">الحماية</span>
+        <span class="roadmap-desc">الأسرار والأمان</span>
+      </a>
+    </li>
+  </ol>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════
+     SECTIONS GRID — المراحل + المرجع + الإضافي
+     ═══════════════════════════════════════════════════════ -->
+<section class="sections" id="sections">
+  <header class="section-head">
+    <h2>كل الأقسام</h2>
+    <p>8 مراحل + المرجع + الإضافي = رحلة متكاملة</p>
+  </header>
+
+  <!-- Phase cards -->
+  <div class="cards-grid">
+
+    <a class="card card-phase" href="./foundation/" data-phase="1">
+      <div class="card-phase-badge">المرحلة 1</div>
+      <div class="card-icon">🌱</div>
+      <h3>التأسيس</h3>
+      <p>الأدوات، التثبيت، أول تشغيل، وبنية المشروع. نقطة الانطلاق.</p>
+      <div class="card-meta"><span>9 صفحات</span></div>
+    </a>
+
+    <a class="card card-phase" href="./design/" data-phase="2">
+      <div class="card-phase-badge">المرحلة 2</div>
+      <div class="card-icon">🏛️</div>
+      <h3>التصميم</h3>
+      <p>Clean Architecture، إدارة الحالة، حقن الاعتماديات، والتنقل.</p>
+      <div class="card-meta"><span>12 صفحة</span></div>
+    </a>
+
+    <a class="card card-phase" href="./build/" data-phase="3">
+      <div class="card-phase-badge">المرحلة 3</div>
+      <div class="card-icon">🔨</div>
+      <h3>البناء</h3>
+      <p>60+ ميزة، طبقة البيانات، طبقة العرض، والتكاملات الخارجية.</p>
+      <div class="card-meta"><span>40+ صفحة</span></div>
+    </a>
+
+    <a class="card card-phase" href="./test/" data-phase="4">
+      <div class="card-phase-badge">المرحلة 4</div>
+      <div class="card-icon">🧪</div>
+      <h3>الاختبار</h3>
+      <p>Unit, Widget, Golden, Integration. 640 اختبار مع أدوات مساعدة.</p>
+      <div class="card-meta"><span>11 صفحة</span></div>
+    </a>
+
+    <a class="card card-phase" href="./deploy/" data-phase="5">
+      <div class="card-phase-badge">المرحلة 5</div>
+      <div class="card-icon">🚀</div>
+      <h3>الإطلاق</h3>
+      <p>Build Flavors، Android AAB، iOS IPA، نشر Web، وEdge Functions.</p>
+      <div class="card-meta"><span>9 صفحات</span></div>
+    </a>
+
+    <a class="card card-phase" href="./observe/" data-phase="6">
+      <div class="card-phase-badge">المرحلة 6</div>
+      <div class="card-icon">📊</div>
+      <h3>المراقبة</h3>
+      <p>Analytics، Crashlytics، Performance Profiler، وFrame Timing.</p>
+      <div class="card-meta"><span>8 صفحات</span></div>
+    </a>
+
+    <a class="card card-phase" href="./optimize/" data-phase="7">
+      <div class="card-phase-badge">المرحلة 7</div>
+      <div class="card-icon">⚡</div>
+      <h3>التحسين</h3>
+      <p>إدارة الذاكرة، Bundle Size، Startup Time، وLazy Loading.</p>
+      <div class="card-meta"><span>10 صفحات</span></div>
+    </a>
+
+    <a class="card card-phase" href="./secure/" data-phase="8">
+      <div class="card-phase-badge">المرحلة 8</div>
+      <div class="card-icon">🛡️</div>
+      <h3>الحماية</h3>
+      <p>إدارة الأسرار، Certificate Pinning، وRLS في Firebase/Supabase.</p>
+      <div class="card-meta"><span>9 صفحات</span></div>
+    </a>
+
+  </div>
+
+  <!-- Reference + Extras -->
+  <div class="extras-grid">
+
+    <a class="card card-extra" href="./reference/">
+      <div class="card-icon">🔧</div>
+      <h3>المرجع</h3>
+      <p>ADRs، الحزم، Custom Lints، CI/CD، الأدوات، الخلفية، وChangelog.</p>
+      <div class="card-meta"><span>50+ صفحة</span></div>
+    </a>
+
+    <a class="card card-extra" href="./case-studies/">
+      <div class="card-icon">🎓</div>
+      <h3>دراسات حالة</h3>
+      <p>أمثلة حقيقية: Staff App، Online Therapy، Social Feed، وغيرها.</p>
+      <div class="card-meta"><span>6 صفحات</span></div>
+    </a>
+
+    <a class="card card-extra" href="./learning-paths/">
+      <div class="card-icon">🧭</div>
+      <h3>مسارات التعلم</h3>
+      <p>4 مسارات: مبتدئ، متوسط، متقدم، ومعماري. تعلّم بترتيب.</p>
+      <div class="card-meta"><span>5 صفحات</span></div>
+    </a>
+
+    <a class="card card-extra" href="./cookbook/">
+      <div class="card-icon">👨‍🍳</div>
+      <h3>Cookbook</h3>
+      <p>وصفات جاهزة: أنشئ Cubit، أضف ميزة، أضف اختبار، أضف مسار.</p>
+      <div class="card-meta"><span>7 صفحات</span></div>
+    </a>
+
+    <a class="card card-extra" href="./anti-patterns/">
+      <div class="card-icon">⚠️</div>
+      <h3>Anti-patterns</h3>
+      <p>ما يجب تجنّبه: تسريب الطبقات، نسيان dispose، IO في الواجهة.</p>
+      <div class="card-meta"><span>6 صفحات</span></div>
+    </a>
+
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════
+     QUICK START
+     ═══════════════════════════════════════════════════════ -->
+<section class="quickstart">
+  <header class="section-head">
+    <h2>جاهز للانطلاق؟</h2>
+    <p>ثلاث خطوات فقط لتبدأ رحلتك في DevAtlas.</p>
+  </header>
+
+  <div class="qs-steps">
+
+    <div class="qs-step">
+      <div class="qs-num">01</div>
+      <h4>ثبّت الأدوات</h4>
+      <p>Flutter 3.47.5 · Dart 3.13.4 · Git · IDE</p>
+      <a href="./foundation/toolchain.html" class="qs-link">→ سلسلة الأدوات</a>
+    </div>
+
+    <div class="qs-step">
+      <div class="qs-num">02</div>
+      <h4>افهم المعمارية</h4>
+      <p>Clean Architecture، BLoC، Feature Modules</p>
+      <a href="./design/" class="qs-link">→ التصميم</a>
+    </div>
+
+    <div class="qs-step">
+      <div class="qs-num">03</div>
+      <h4>ابنِ أول ميزة</h4>
+      <p>Counter، Todo، Notes — من الصفر</p>
+      <a href="./build/core-features/counter.html" class="qs-link">→ ابدأ البناء</a>
+    </div>
+
+  </div>
+
+  <a class="btn btn-primary center" href="./foundation/">
+    ابدأ من التأسيس ←
+  </a>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════
+     LATEST UPDATES
+     ═══════════════════════════════════════════════════════ -->
+<section class="latest">
+  <header class="section-head">
+    <h2>آخر التحديثات</h2>
+    <p>أحدث ما أُضيف إلى الخريطة</p>
+  </header>
+
+  <ol class="timeline">
+    <li class="timeline-item">
+      <span class="timeline-date">2026-09-21</span>
+      <a class="timeline-title" href="./reference/changelog/2026-09.html">
+        إضافة هيكل المراحل الثمانية
+      </a>
+      <span class="timeline-tag tag-feat">ميزة</span>
+    </li>
+    <li class="timeline-item">
+      <span class="timeline-date">2026-09-20</span>
+      <a class="timeline-title" href="./reference/changelog/2026-09.html">
+        تحديثات على قسم الحماية
+      </a>
+      <span class="timeline-tag tag-fix">إصلاح</span>
+    </li>
+    <li class="timeline-item">
+      <span class="timeline-date">2026-09-18</span>
+      <a class="timeline-title" href="./reference/changelog/2026-09.html">
+        إضافة Cookbook و Anti-patterns
+      </a>
+      <span class="timeline-tag tag-feat">ميزة</span>
+    </li>
+    <li class="timeline-item">
+      <span class="timeline-date">2026-09-15</span>
+      <a class="timeline-title" href="./reference/changelog/2026-09.html">
+        تحسين مسارات التعلم
+      </a>
+      <span class="timeline-tag tag-refactor">إعادة هيكلة</span>
+    </li>
+    <li class="timeline-item">
+      <span class="timeline-date">2026-09-10</span>
+      <a class="timeline-title" href="./reference/changelog/2026-09.html">
+        مراجعة قسم الاختبار
+      </a>
+      <span class="timeline-tag tag-tool">أدوات</span>
+    </li>
+  </ol>
+
+  <a class="see-all" href="./reference/changelog/">عرض كل التحديثات ←</a>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════
+     CTA
+     ═══════════════════════════════════════════════════════ -->
+<section class="cta">
+  <div class="cta-inner">
+    <h2>انضم إلى الرحلة</h2>
+    <p>DevAtlas مشروع توثيق مفتوح. شارك، ساهم، أو أضف تجربتك.</p>
+    <div class="cta-actions">
+      <a class="btn btn-primary" href="https://github.com/YaqoobAlGhaithi" target="_blank" rel="noopener">
+        🐙 تابع على GitHub
+      </a>
+      <a class="btn btn-ghost" href="./about.html">
+        👤 عن DevAtlas
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════
+     FOOTER
+     ═══════════════════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="footer-grid">
+
+    <div class="footer-col footer-brand">
+      <a class="brand brand-footer" href="./index.html">
+        <span class="brand-mark">
+          <svg viewBox="0 0 32 32" width="24" height="24" fill="none">
+            <rect width="32" height="32" rx="8" fill="url(#gf)"/>
+            <g stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+              <path d="M8 24 L16 8 L24 24"/>
+              <line x1="11" y1="19" x2="21" y2="19"/>
+            </g>
+            <g fill="#fff">
+              <circle cx="8" cy="24" r="1.5"/>
+              <circle cx="16" cy="8" r="1.5"/>
+              <circle cx="24" cy="24" r="1.5"/>
+            </g>
+            <defs><linearGradient id="gf" x1="0" x2="32" y1="0" y2="32">
+              <stop stop-color="#0ea5e9"/><stop offset="1" stop-color="#06b6d4"/>
+            </linearGradient></defs>
+          </svg>
+        </span>
+        <strong>DevAtlas</strong>
+      </a>
+      <p class="footer-desc">
+        خريطة الهندسة الحديثة — توثيق شامل لرحلة تطوير
+        تطبيقات Flutter من التأسيس إلى الحماية.
+      </p>
+      <div class="social">
+        <a href="https://github.com/YaqoobAlGhaithi" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 .5C5.6.5.5 5.6.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 23.5 12C23.5 5.6 18.4.5 12 .5z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>المراحل</h4>
+      <ul>
+        <li><a href="./foundation/">🌱 التأسيس</a></li>
+        <li><a href="./design/">🏛️ التصميم</a></li>
+        <li><a href="./build/">🔨 البناء</a></li>
+        <li><a href="./test/">🧪 الاختبار</a></li>
+        <li><a href="./deploy/">🚀 الإطلاق</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>المراحل المتقدمة</h4>
+      <ul>
+        <li><a href="./observe/">📊 المراقبة</a></li>
+        <li><a href="./optimize/">⚡ التحسين</a></li>
+        <li><a href="./secure/">🛡️ الحماية</a></li>
+        <li><a href="./reference/">🔧 المرجع</a></li>
+        <li><a href="./reference/changelog/">📋 سجل التغييرات</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>الإضافي</h4>
+      <ul>
+        <li><a href="./case-studies/">🎓 دراسات حالة</a></li>
+        <li><a href="./learning-paths/">🧭 مسارات التعلم</a></li>
+        <li><a href="./cookbook/">👨‍🍳 Cookbook</a></li>
+        <li><a href="./anti-patterns/">⚠️ Anti-patterns</a></li>
+        <li><a href="./about.html">👤 حول الموقع</a></li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <div class="footer-bottom-left">
+      © 2026 <strong>Yaqoob AlGhaithi</strong> — جميع الحقوق محفوظة
+    </div>
+    <div class="footer-bottom-right">
+      <span class="badge"><span class="dot dot-green"></span> موقع نشط</span>
+      <span class="badge">v1.0.0</span>
+      <span class="badge">صُنع بـ ❤️</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══════════════════════════════════════════════════════
+     SEARCH MODAL
+     ═══════════════════════════════════════════════════════ -->
+<div class="search-modal" id="searchModal" hidden aria-hidden="true">
+  <div class="search-backdrop" data-search-close></div>
+  <div class="search-panel" role="dialog" aria-modal="true" aria-label="بحث">
+    <div class="search-input-wrap">
+      <span aria-hidden="true">🔎</span>
+      <input type="search" id="searchInput" placeholder="ابحث في الخريطة…" autocomplete="off" spellcheck="false">
+      <kbd>Esc</kbd>
+    </div>
+    <ul class="search-results" id="searchResults" role="listbox"></ul>
+    <div class="search-hint">
+      <span><kbd>↑</kbd><kbd>↓</kbd> تنقل</span>
+      <span><kbd>Enter</kbd> فتح</span>
+      <span><kbd>Esc</kbd> إغلاق</span>
+    </div>
+  </div>
+</div>
+
+<script>
+  window.__PAGE__ = { root: '.', path: 'index.html', page: 'home' };
+</script>
+<script src="https://cdn.jsdelivr.net/npm/fuse.js@7.0.0/dist/fuse.min.js" defer></script>
+<script src="assets/app.js" defer></script>
+
+<!-- DEVATLAS_SHOWCASE_LINK -->
+<section class="section" aria-labelledby="showcase-title">
+  <div class="container">
+    <div class="card" style="display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap">
+      <div><span class="eyebrow">دراسة حالة جديدة</span><h2 id="showcase-title">Flutter BLoC App داخل الخريطة</h2><p>استكشف كيف يتحول مصدر Flutter القديم إلى مرجع هندسي مرتبط بتوثيق DevAtlas.</p></div>
+      <a class="btn btn-primary" href="./showcase/flutter-bloc-app.html">افتح دراسة الحالة</a>
+    </div>
+  </div>
+</section>
+</body>
+</html>

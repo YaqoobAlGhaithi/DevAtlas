@@ -1,0 +1,156 @@
+part of 'rest_counter_repository.dart';
+
+Future<CounterSnapshot> _restCounterRepositoryLoad(
+  RestCounterRepository repository,
+) async {
+  final Response<String> response =
+      await _restCounterRepositorySendRequest<String>(
+        repository: repository,
+        operation: 'load',
+        request: () => repository._api
+            .getCounter(Options(headers: _headers(repository)))
+            .then(stringResponseFromHttpResponse),
+        errorFactory: CounterError.load,
+        onHttpFailure: (res) => CounterError.load(
+          message: 'REST load failed (HTTP ${_statusCodeLabel(res)}).',
+        ),
+      );
+  final String? body = response.data;
+  final CounterSnapshot snapshot = _parseSnapshot(body ?? '');
+  return _storeSnapshot(repository, snapshot);
+}
+
+Future<void> _restCounterRepositorySave(
+  RestCounterRepository repository,
+  CounterSnapshot snapshot,
+) async {
+  final CounterSnapshot normalized = _normalizeSnapshot(repository, snapshot);
+  // check-ignore: small payload (<8KB) - request body is small
+  final Map<String, dynamic> body = <String, dynamic>{
+    'userId': normalized.userId,
+    'count': normalized.count,
+    'last_changed': normalized.lastChanged?.millisecondsSinceEpoch,
+  };
+  await _restCounterRepositorySendRequest<void>(
+    repository: repository,
+    operation: 'save',
+    request: () => repository._api
+        .saveCounter(
+          body,
+          Options(
+            headers: _headers(repository),
+            contentType: 'application/json',
+          ),
+        )
+        .then((hr) => hr.response),
+    errorFactory: CounterError.save,
+    onHttpFailure: (res) => CounterError.save(
+      originalError: Exception(
+        'Counter save failed (HTTP ${_statusCodeLabel(res)})',
+      ),
+      message: 'Save failed with status ${_statusCodeLabel(res)}',
+    ),
+  );
+  _emitSnapshot(repository, normalized);
+}
+
+Future<Response<T>> _restCounterRepositorySendRequest<T>({
+  required RestCounterRepository repository,
+  required String operation,
+  required Future<Response<T>> Function() request,
+  required CounterError Function({Object? originalError, String? message})
+  errorFactory,
+  CounterError Function(Response<T> response)? onHttpFailure,
+}) => NetworkGuard.executeDio<T, CounterError>(
+  request: request,
+  timeout: repository._requestTimeout,
+  isSuccess: _isSuccess,
+  logContext: 'RestCounterRepository.$operation',
+  onHttpFailure: (response) =>
+      onHttpFailure?.call(response) ??
+      errorFactory(
+        originalError: Exception(
+          'REST $operation failed (HTTP ${_statusCodeLabel(response)})',
+        ),
+        message: 'REST $operation failed (HTTP ${_statusCodeLabel(response)}).',
+      ),
+  onException: (error) => errorFactory(originalError: error),
+  onFailureLog: (response) => _logHttpError<T>(operation, response),
+);
+
+Map<String, String> _headers(
+  RestCounterRepository repository, {
+  Map<String, String>? overrides,
+}) => {...repository._defaultHeaders, ...?overrides};
+
+bool _isSuccess(int statusCode) => statusCode >= 200 && statusCode < 300;
+
+String _statusCodeLabel<T>(Response<T> response) =>
+    response.statusCode?.toString() ?? 'unknown';
+
+CounterSnapshot _storeSnapshot(
+  RestCounterRepository repository,
+  CounterSnapshot snapshot,
+) {
+  final CounterSnapshot normalized = _normalizeSnapshot(repository, snapshot);
+  repository
+    .._latestSnapshot = normalized
+    .._initialLoadHelper.markResolved();
+  return normalized;
+}
+
+CounterSnapshot _normalizeSnapshot(
+  RestCounterRepository repository,
+  CounterSnapshot snapshot,
+) {
+  final String? userId = snapshot.userId;
+  if (userId == null || userId.isEmpty) {
+    return snapshot.copyWith(
+      userId: RestCounterRepository._emptySnapshot.userId,
+    );
+  }
+  return snapshot;
+}
+
+CounterSnapshot _parseSnapshot(String body) {
+  try {
+    // check-ignore: small payload (<8KB) - counter snapshot responses are small
+    final dynamic decoded = jsonDecode(body);
+    if (decoded is! Map<String, dynamic>) {
+      throw CounterError.load(
+        message: 'REST payload was not a JSON object.',
+        originalError: decoded,
+      );
+    }
+    final Map<String, dynamic> json = decoded;
+    final int count = intFromDynamic(json['count']) ?? 0;
+    final int? changedMs = intFromDynamic(json['last_changed']);
+    final DateTime? lastChanged = changedMs != null
+        ? DateTime.fromMillisecondsSinceEpoch(changedMs)
+        : null;
+    final String userId =
+        stringFromDynamic(json['userId']) ??
+        stringFromDynamic(json['id']) ??
+        'rest';
+    return CounterSnapshot(
+      userId: userId,
+      count: count,
+      lastChanged: lastChanged,
+    );
+  } on CounterError {
+    rethrow;
+  } on FormatException catch (error) {
+    throw CounterError.load(
+      message: 'Malformed REST counter payload.',
+      originalError: error,
+    );
+  }
+}
+
+void _logHttpError<T>(String operation, Response<T> response) {
+  AppLogger.error(
+    'RestCounterRepository.$operation non-success: ${_statusCodeLabel(response)}',
+    'Response body omitted for privacy',
+    StackTrace.current,
+  );
+}

@@ -1,0 +1,157 @@
+part of 'simulated_market_feed.dart';
+
+class _SimState({
+  required final String pairId,
+  required final double lastPrice,
+  required final double open24,
+  required final List<OrderBookLevel> bids,
+  required final List<OrderBookLevel> asks,
+  required final List<RecentTrade> recentTrades,
+  required final MarketStats stats,
+  required final List<double> chartCloses,
+}) {
+  factory fromSnapshot(MarketFeedSnapshot snapshot) {
+    final double denominator = 1 + snapshot.changePct24h / 100;
+    final double reconstructedOpen = denominator > 0
+        ? snapshot.lastPrice / denominator
+        : snapshot.lastPrice;
+    final double open24 = reconstructedOpen.isFinite
+        ? reconstructedOpen
+        : snapshot.lastPrice;
+    return _SimState(
+      pairId: snapshot.pairId,
+      lastPrice: snapshot.lastPrice,
+      open24: open24,
+      bids: List<OrderBookLevel>.from(snapshot.bids),
+      asks: List<OrderBookLevel>.from(snapshot.asks),
+      recentTrades: List<RecentTrade>.from(snapshot.recentTrades),
+      stats: snapshot.stats,
+      chartCloses: List<double>.from(snapshot.chartCloses),
+    );
+  }
+
+  factory initial({required String pairId}) {
+    const double price = 43250;
+    const double open = 43000;
+    final List<OrderBookLevel> bids = <OrderBookLevel>[
+      for (var i = 0; i < 16; i++)
+        OrderBookLevel(
+          price: price - 1 - i * 2.5,
+          quantity: 0.5 + i * 0.12,
+          side: .bid,
+        ),
+    ];
+    final List<OrderBookLevel> asks = <OrderBookLevel>[
+      for (var i = 0; i < 16; i++)
+        OrderBookLevel(
+          price: price + 1 + i * 2.5,
+          quantity: 0.48 + i * 0.11,
+          side: .ask,
+        ),
+    ];
+    final List<double> chart = <double>[
+      for (var i = 0; i < 30; i++) open + (price - open) * (i / 29),
+    ];
+    return _SimState(
+      pairId: pairId,
+      lastPrice: price,
+      open24: open,
+      bids: bids,
+      asks: asks,
+      recentTrades: <RecentTrade>[],
+      stats: const MarketStats(
+        high24h: 43370,
+        low24h: 42920,
+        volume24h: 128000,
+      ),
+      chartCloses: chart,
+    );
+  }
+
+  _SimState nudgePrices(Random random) {
+    final double delta = (random.nextDouble() - 0.5) * 8;
+    final double next = (lastPrice + delta).clamp(open24 * 0.95, open24 * 1.08);
+    final List<OrderBookLevel> nb = bids
+        .map(
+          (b) => OrderBookLevel(
+            price: (b.price + delta * 0.15).clamp(1, double.infinity),
+            quantity: (b.quantity + (random.nextDouble() - 0.5) * 0.05).clamp(
+              0.01,
+              999,
+            ),
+            side: .bid,
+          ),
+        )
+        .toList();
+    final List<OrderBookLevel> na = asks
+        .map(
+          (a) => OrderBookLevel(
+            price: (a.price + delta * 0.15).clamp(1, double.infinity),
+            quantity: (a.quantity + (random.nextDouble() - 0.5) * 0.05).clamp(
+              0.01,
+              999,
+            ),
+            side: .ask,
+          ),
+        )
+        .toList();
+    return _SimState(
+      pairId: pairId,
+      lastPrice: next,
+      open24: open24,
+      bids: nb..sort((a, b) => b.price.compareTo(a.price)),
+      asks: na..sort((a, b) => a.price.compareTo(b.price)),
+      recentTrades: recentTrades,
+      stats: stats,
+      chartCloses: chartCloses,
+    );
+  }
+
+  _SimState withNewTrade({
+    required int seq,
+    required Random random,
+    required DateTime Function() clock,
+  }) {
+    final bool isBuy = random.nextBool();
+    final double qty = 0.01 + random.nextDouble() * 0.5;
+    final trade = RecentTrade(
+      id: 't$seq',
+      price: lastPrice,
+      quantity: qty,
+      isBuy: isBuy,
+      at: clock(),
+    );
+    final List<RecentTrade> nextTrades = <RecentTrade>[trade, ...recentTrades];
+    final List<double> nextChart = <double>[...chartCloses, lastPrice];
+    return _SimState(
+      pairId: pairId,
+      lastPrice: lastPrice,
+      open24: open24,
+      bids: bids,
+      asks: asks,
+      recentTrades: nextTrades,
+      stats: MarketStats(
+        high24h: lastPrice > stats.high24h ? lastPrice : stats.high24h,
+        low24h: lastPrice < stats.low24h ? lastPrice : stats.low24h,
+        volume24h: stats.volume24h + qty * 1000,
+      ),
+      chartCloses: nextChart,
+    );
+  }
+
+  MarketFeedSnapshot toSnapshot(DateTime now) {
+    final double changePct = ((lastPrice - open24) / open24) * 100;
+    return MarketFeedSnapshot(
+      pairId: pairId,
+      lastPrice: lastPrice,
+      changePct24h: changePct,
+      connection: .live,
+      bids: bids,
+      asks: asks,
+      recentTrades: recentTrades,
+      stats: stats,
+      chartCloses: chartCloses,
+      updatedAt: now,
+    );
+  }
+}

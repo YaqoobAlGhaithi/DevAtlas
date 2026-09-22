@@ -1,0 +1,125 @@
+import 'dart:async';
+import 'dart:math' as math;
+
+import 'package:auth/auth.dart';
+import 'package:design_system/design_system.dart';
+import 'package:flutter_bloc_app/app/extensions/build_context_l10n.dart';
+import 'package:flutter_bloc_app/app/router/app_routes.dart';
+import 'package:flutter_bloc_app/app/widgets/common_page_layout.dart';
+import 'package:flutter_bloc_app/features/supabase_auth/presentation/cubit/supabase_auth_cubit.dart';
+import 'package:flutter_bloc_app/features/supabase_auth/presentation/cubit/supabase_auth_state.dart';
+import 'package:flutter_bloc_app/l10n/app_localizations.dart';
+import 'package:go_router/go_router.dart';
+import 'package:ilkersevim_type_safe_bloc/ilkersevim_type_safe_bloc.dart';
+import 'package:material_ui/material_ui.dart';
+
+part 'supabase_auth_page_body.part.dart';
+part 'supabase_auth_page_cards.part.dart';
+part 'supabase_auth_page_forms.part.dart';
+
+/// Page for Supabase authentication (sign in, sign up, sign out).
+///
+/// Shown when Supabase is not configured: a message and no forms.
+/// Otherwise shows auth state and email/password forms.
+/// [redirectAfterLogin] if set, navigates to that path after successful sign-in.
+class SupabaseAuthPage extends StatefulWidget {
+  const new({super.key, this.redirectAfterLogin});
+
+  /// Path to navigate to after successful sign-in (e.g. from auth-gated routes).
+  final String? redirectAfterLogin;
+
+  @override
+  State<SupabaseAuthPage> createState() => _SupabaseAuthPageState();
+}
+
+class _SupabaseAuthPageState extends State<SupabaseAuthPage> {
+  final TextEditingController _emailController = TextEditingController();
+  final TextEditingController _passwordController = TextEditingController();
+  final TextEditingController _displayNameController = TextEditingController();
+
+  static const int _minPasswordLength = 6;
+
+  bool get _canSubmitCredentials {
+    final email = _emailController.text.trim();
+    final password = _passwordController.text;
+    return email.isNotEmpty &&
+        password.isNotEmpty &&
+        password.length >= _minPasswordLength;
+  }
+
+  @override
+  void dispose() {
+    _emailController.dispose();
+    _passwordController.dispose();
+    _displayNameController.dispose();
+    super.dispose();
+  }
+
+  void _handleFieldsChanged() => setState(() {});
+
+  void _handleSignIn() {
+    unawaited(
+      context.cubit<SupabaseAuthCubit>().signIn(
+        email: _emailController.text.trim(),
+        password: _passwordController.text,
+      ),
+    );
+  }
+
+  void _handleSignUp() {
+    final String? displayName = _displayNameController.text.trim().isEmpty
+        ? null
+        : _displayNameController.text.trim();
+
+    unawaited(
+      context.cubit<SupabaseAuthCubit>().signUp(
+        email: _emailController.text.trim(),
+        password: _passwordController.text,
+        displayName: displayName,
+      ),
+    );
+  }
+
+  void _handleSignOut() {
+    unawaited(context.cubit<SupabaseAuthCubit>().signOut());
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = context.l10n;
+    final redirectAfterLogin = widget.redirectAfterLogin;
+    return CommonPageLayout(
+      title: l10n.supabaseAuthTitle,
+      body: TypeSafeBlocListener<SupabaseAuthCubit, SupabaseAuthState>(
+        listenWhen: (prev, curr) =>
+            curr.mapOrNull(authenticated: (_) => true) == true &&
+            prev.mapOrNull(authenticated: (_) => true) != true,
+        listener: (context, state) {
+          if (redirectAfterLogin case final String redirectPath
+              when AppRoutes.isSafeRedirectPath(redirectPath)) {
+            if (!context.mounted) return;
+            context.go(redirectPath);
+          }
+        },
+        child: TypeSafeBlocBuilder<SupabaseAuthCubit, SupabaseAuthState>(
+          builder: (context, state) {
+            return SingleChildScrollView(
+              padding: context.pagePadding,
+              child: _SupabaseAuthBody(
+                state: state,
+                emailController: _emailController,
+                passwordController: _passwordController,
+                displayNameController: _displayNameController,
+                canSubmit: _canSubmitCredentials,
+                onFieldsChanged: _handleFieldsChanged,
+                onSignIn: _handleSignIn,
+                onSignUp: _handleSignUp,
+                onSignOut: _handleSignOut,
+              ),
+            );
+          },
+        ),
+      ),
+    );
+  }
+}

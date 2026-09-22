@@ -1,0 +1,19 @@
+import 'package:flutter_bloc_app/features/staff_app_demo/presentation/widgets/staff_demo_inbox_item.dart';
+import 'package:freezed_annotation/freezed_annotation.dart';
+
+part 'staff_demo_messages_state.freezed.dart';
+
+enum StaffDemoMessagesStatus { initial, loading, ready, error }
+
+/// Fixed errors emitted by StaffDemoMessagesCubit; resolved in UI via l10n.
+enum StaffDemoMessagesKnownError { notSignedIn, inboxStreamFailed }
+
+@freezed
+abstract class StaffDemoMessagesState with _$StaffDemoMessagesState {
+  const factory({
+    @Default(StaffDemoMessagesStatus.initial) StaffDemoMessagesStatus status,
+    @Default(<StaffDemoInboxItem>[]) List<StaffDemoInboxItem> items,
+    StaffDemoMessagesKnownError? knownError,
+    String? errorMessage,
+  }) = _StaffDemoMessagesState;
+}

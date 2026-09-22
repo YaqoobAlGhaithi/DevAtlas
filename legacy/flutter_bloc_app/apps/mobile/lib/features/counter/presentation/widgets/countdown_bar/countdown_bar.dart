@@ -1,0 +1,76 @@
+import 'dart:math' as math;
+
+import 'package:design_system/design_system.dart';
+import 'package:flutter_bloc_app/app/extensions/build_context_l10n.dart';
+import 'package:flutter_bloc_app/features/counter/presentation/cubit/counter_cubit.dart';
+import 'package:flutter_bloc_app/features/counter/presentation/widgets/countdown_bar/countdown_bar_content.dart';
+import 'package:ilkersevim_type_safe_bloc/ilkersevim_type_safe_bloc.dart';
+import 'package:material_ui/material_ui.dart';
+
+class CountdownBar extends StatefulWidget {
+  const new({super.key});
+
+  @override
+  State<CountdownBar> createState() => _CountdownBarState();
+}
+
+class _CountdownBarState extends State<CountdownBar> {
+  int? _cycleTotalSeconds;
+  static const Duration _animFast = UI.animFast;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = context.l10n;
+    final ColorScheme colors = Theme.of(context).colorScheme;
+
+    return TypeSafeBlocSelector<CounterCubit, CounterState, _CountdownBarData>(
+      selector: (state) => _CountdownBarData(
+        active: state.isAutoDecrementActive,
+        isLoading: state.isLoading,
+        countdownSeconds: state.countdownSeconds,
+      ),
+      builder: (context, data) {
+        _updateCycleTotalSeconds(data.countdownSeconds);
+        final int total =
+            _cycleTotalSeconds ?? CounterState.defaultCountdownSeconds;
+        final double progress = total <= 0
+            ? 0.0
+            : (data.countdownSeconds / total).clamp(0.0, 1.0);
+
+        final Color targetColor = data.active
+            ? Color.lerp(colors.error, colors.primary, progress) ??
+                  colors.primary
+            : colors.primary;
+
+        return CountdownBarContent(
+          active: data.active,
+          isLoading: data.isLoading,
+          progress: progress,
+          countdownSeconds: data.countdownSeconds,
+          targetColor: targetColor,
+          colors: colors,
+          l10n: l10n,
+          animFast: _animFast,
+        );
+      },
+    );
+  }
+
+  void _updateCycleTotalSeconds(int seconds) {
+    final int current = _cycleTotalSeconds ?? seconds;
+    _cycleTotalSeconds = math.max(current, seconds);
+  }
+}
+
+@immutable
+class _CountdownBarData {
+  const new({
+    required this.active,
+    required this.isLoading,
+    required this.countdownSeconds,
+  });
+
+  final bool active;
+  final bool isLoading;
+  final int countdownSeconds;
+}

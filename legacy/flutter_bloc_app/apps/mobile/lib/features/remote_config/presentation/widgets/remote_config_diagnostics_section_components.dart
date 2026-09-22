@@ -1,0 +1,106 @@
+part of 'remote_config_diagnostics_section.dart';
+
+class _RemoteConfigFlagRow extends StatelessWidget {
+  const new({required this.isEnabled});
+
+  final bool isEnabled;
+
+  @override
+  Widget build(BuildContext context) {
+    final ThemeData theme = Theme.of(context);
+    final TextStyle? style = theme.textTheme.bodyMedium;
+    final String label = isEnabled
+        ? context.l10n.settingsRemoteConfigFlagEnabled
+        : context.l10n.settingsRemoteConfigFlagDisabled;
+
+    return Text(
+      '${context.l10n.settingsRemoteConfigFlagLabel}: $label',
+      style: style,
+    );
+  }
+}
+
+class _RemoteConfigTestValueRow extends StatelessWidget {
+  const new({required this.testValue});
+
+  final String testValue;
+
+  @override
+  Widget build(BuildContext context) {
+    final ThemeData theme = Theme.of(context);
+    final TextStyle? style = theme.textTheme.bodyMedium;
+    final String resolvedValue = testValue.trim().isEmpty
+        ? context.l10n.settingsRemoteConfigTestValueEmpty
+        : testValue;
+
+    return SelectableText(
+      '${context.l10n.settingsRemoteConfigTestValueLabel}: $resolvedValue',
+      style: style,
+    );
+  }
+}
+
+class _RemoteConfigStatusBadge extends StatelessWidget {
+  const new({required this.status, required this.theme});
+
+  final RemoteConfigDiagnosticsStatus status;
+  final ThemeData theme;
+
+  @override
+  Widget build(BuildContext context) {
+    final ColorScheme scheme = theme.colorScheme;
+    final _StatusPalette palette = switch (status) {
+      RemoteConfigDiagnosticsStatus.loading => _StatusPalette(
+        background: scheme.surfaceContainerHigh,
+        color: scheme.onSurface,
+        icon: Icons.sync,
+        label: context.l10n.settingsRemoteConfigStatusLoading,
+      ),
+      RemoteConfigDiagnosticsStatus.loaded => _StatusPalette(
+        background: scheme.surfaceContainerHighest,
+        color: scheme.primary,
+        icon: Icons.check_circle,
+        label: context.l10n.settingsRemoteConfigStatusLoaded,
+      ),
+      RemoteConfigDiagnosticsStatus.error => _StatusPalette(
+        background: scheme.errorContainer,
+        color: scheme.onErrorContainer,
+        icon: Icons.error_outline,
+        label: context.l10n.settingsRemoteConfigStatusError,
+      ),
+      RemoteConfigDiagnosticsStatus.idle => _StatusPalette(
+        background: scheme.surfaceContainerLow,
+        color: scheme.onSurfaceVariant,
+        icon: Icons.hourglass_empty,
+        label: context.l10n.settingsRemoteConfigStatusIdle,
+      ),
+    };
+
+    return CommonCard(
+      color: palette.background,
+      elevation: 0,
+      margin: EdgeInsets.zero,
+      padding: EdgeInsets.symmetric(
+        horizontal: context.responsiveGapM,
+        vertical: context.responsiveGapS,
+      ),
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: <Widget>[
+          Icon(
+            palette.icon,
+            color: palette.color,
+            size: context.responsiveIconSize,
+          ),
+          SizedBox(width: context.responsiveGapS),
+          Flexible(
+            child: Text(
+              palette.label,
+              style: theme.textTheme.bodyMedium?.copyWith(color: palette.color),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}

@@ -1,0 +1,151 @@
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:design_system/design_system.dart';
+import 'package:flutter_bloc_app/app/extensions/build_context_l10n.dart';
+import 'package:material_ui/material_ui.dart';
+
+Future<bool?> showTodoDeleteConfirmDialog({
+  required BuildContext context,
+  required String title,
+}) async {
+  final l10n = context.l10n;
+  final bool isCupertino = PlatformAdaptive.isCupertino(context);
+  return await showAdaptiveDialog<bool>(
+    context: context,
+    builder: (context) => isCupertino
+        ? CupertinoAlertDialog(
+            title: Text(l10n.todoListDeleteDialogTitle),
+            content: Padding(
+              padding: EdgeInsets.only(top: context.responsiveGapS),
+              child: Text(l10n.todoListDeleteDialogMessage(title)),
+            ),
+            actions: [
+              PlatformAdaptive.dialogAction(
+                context: context,
+                onPressed: () => Navigator.of(context).pop(false),
+                label: l10n.todoListCancelAction,
+              ),
+              PlatformAdaptive.dialogAction(
+                context: context,
+                onPressed: () => Navigator.of(context).pop(true),
+                label: l10n.todoListDeleteAction,
+                isDestructive: true,
+              ),
+            ],
+          )
+        : AlertDialog(
+            title: Text(l10n.todoListDeleteDialogTitle),
+            content: Text(l10n.todoListDeleteDialogMessage(title)),
+            actions: [
+              PlatformAdaptive.dialogAction(
+                context: context,
+                onPressed: () => Navigator.of(context).pop(false),
+                label: l10n.todoListCancelAction,
+              ),
+              PlatformAdaptive.dialogAction(
+                context: context,
+                onPressed: () => Navigator.of(context).pop(true),
+                label: l10n.todoListDeleteAction,
+                isDestructive: true,
+              ),
+            ],
+          ),
+  );
+}
+
+Future<bool?> showTodoBatchDeleteConfirmDialog({
+  required BuildContext context,
+  required int count,
+}) async {
+  final l10n = context.l10n;
+  final bool isCupertino = PlatformAdaptive.isCupertino(context);
+  return await showAdaptiveDialog<bool>(
+    context: context,
+    builder: (context) => isCupertino
+        ? CupertinoAlertDialog(
+            title: Text(l10n.todoListBatchDeleteDialogTitle),
+            content: Padding(
+              padding: EdgeInsets.only(top: context.responsiveGapS),
+              child: Text(l10n.todoListBatchDeleteDialogMessage(count)),
+            ),
+            actions: [
+              PlatformAdaptive.dialogAction(
+                context: context,
+                onPressed: () => Navigator.of(context).pop(false),
+                label: l10n.todoListCancelAction,
+              ),
+              PlatformAdaptive.dialogAction(
+                context: context,
+                onPressed: () => Navigator.of(context).pop(true),
+                label: l10n.todoListDeleteAction,
+                isDestructive: true,
+              ),
+            ],
+          )
+        : AlertDialog(
+            title: Text(l10n.todoListBatchDeleteDialogTitle),
+            content: Text(l10n.todoListBatchDeleteDialogMessage(count)),
+            actions: [
+              PlatformAdaptive.dialogAction(
+                context: context,
+                onPressed: () => Navigator.of(context).pop(false),
+                label: l10n.todoListCancelAction,
+              ),
+              PlatformAdaptive.dialogAction(
+                context: context,
+                onPressed: () => Navigator.of(context).pop(true),
+                label: l10n.todoListDeleteAction,
+                isDestructive: true,
+              ),
+            ],
+          ),
+  );
+}
+
+Future<bool?> showTodoClearCompletedConfirmDialog({
+  required BuildContext context,
+  required int count,
+}) async {
+  final l10n = context.l10n;
+  final bool isCupertino = PlatformAdaptive.isCupertino(context);
+  return await showAdaptiveDialog<bool>(
+    context: context,
+    builder: (context) => isCupertino
+        ? CupertinoAlertDialog(
+            title: Text(l10n.todoListClearCompletedDialogTitle),
+            content: Padding(
+              padding: EdgeInsets.only(top: context.responsiveGapS),
+              child: Text(l10n.todoListClearCompletedDialogMessage(count)),
+            ),
+            actions: [
+              PlatformAdaptive.dialogAction(
+                context: context,
+                onPressed: () => Navigator.of(context).pop(false),
+                label: l10n.todoListCancelAction,
+              ),
+              PlatformAdaptive.dialogAction(
+                context: context,
+                onPressed: () => Navigator.of(context).pop(true),
+                label: l10n.todoListDeleteAction,
+                isDestructive: true,
+              ),
+            ],
+          )
+        : AlertDialog(
+            title: Text(l10n.todoListClearCompletedDialogTitle),
+            content: Text(l10n.todoListClearCompletedDialogMessage(count)),
+            actions: [
+              PlatformAdaptive.dialogAction(
+                context: context,
+                onPressed: () => Navigator.of(context).pop(false),
+                label: l10n.todoListCancelAction,
+              ),
+              PlatformAdaptive.dialogAction(
+                context: context,
+                onPressed: () => Navigator.of(context).pop(true),
+                label: l10n.todoListDeleteAction,
+                isDestructive: true,
+              ),
+            ],
+          ),
+  );
+}

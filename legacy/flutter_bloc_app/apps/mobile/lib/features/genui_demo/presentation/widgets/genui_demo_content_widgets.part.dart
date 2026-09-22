@@ -1,0 +1,161 @@
+part of 'genui_demo_content.dart';
+
+class _GenUiMainSection extends StatelessWidget {
+  const new();
+
+  @override
+  Widget build(BuildContext context) {
+    final viewState = context
+        .selectState<
+          GenUiDemoCubit,
+          GenUiDemoState,
+          ({
+            String? errorMessage,
+            List<String> surfaceIds,
+            genui.A2uiMessageProcessor? hostHandle,
+          })
+        >(
+          selector: (state) => (
+            errorMessage: state.maybeWhen(
+              error: (message, _, _, _) => message,
+              orElse: () => null,
+            ),
+            surfaceIds: state.when(
+              initial: () => const <String>[],
+              loading: (surfaceIds, _, _) => surfaceIds,
+              ready: (surfaceIds, _, _) => surfaceIds,
+              error: (_, surfaceIds, _, _) => surfaceIds,
+            ),
+            hostHandle: state.when(
+              initial: () => null,
+              loading: (_, _, hostHandle) => hostHandle,
+              ready: (_, hostHandle, _) => hostHandle,
+              error: (_, _, hostHandle, _) => hostHandle,
+            ),
+          ),
+        );
+
+    final hostHandle = viewState.hostHandle;
+
+    if (viewState.errorMessage case final message?) {
+      return Column(
+        children: [
+          Expanded(
+            child: LayoutBuilder(
+              builder: (context, constraints) => SingleChildScrollView(
+                child: ConstrainedBox(
+                  constraints: BoxConstraints(minHeight: constraints.maxHeight),
+                  child: CommonErrorView(message: message),
+                ),
+              ),
+            ),
+          ),
+          if (hostHandle != null && viewState.surfaceIds.isNotEmpty)
+            Expanded(
+              child: _GenUiSurfacesList(
+                surfaceIds: viewState.surfaceIds,
+                hostHandle: hostHandle,
+              ),
+            ),
+        ],
+      );
+    }
+
+    if (hostHandle != null && viewState.surfaceIds.isNotEmpty) {
+      return _GenUiSurfacesList(
+        surfaceIds: viewState.surfaceIds,
+        hostHandle: hostHandle,
+      );
+    }
+
+    return Center(
+      child: Text(
+        context.l10n.genuiDemoHintText,
+        style: Theme.of(context).textTheme.bodyLarge,
+      ),
+    );
+  }
+}
+
+class _GenUiSurfacesList extends StatelessWidget {
+  const new({required this.surfaceIds, required this.hostHandle});
+
+  final List<String> surfaceIds;
+  final genui.A2uiMessageProcessor hostHandle;
+
+  @override
+  Widget build(BuildContext context) => ListView.builder(
+    scrollCacheExtent: const ScrollCacheExtent.pixels(500),
+    itemCount: surfaceIds.length,
+    itemBuilder: (context, index) {
+      final surfaceId = surfaceIds[index];
+      return RepaintBoundary(
+        key: ValueKey(surfaceId),
+        child: genui.GenUiSurface(host: hostHandle, surfaceId: surfaceId),
+      );
+    },
+  );
+}
+
+class _GenUiInputRow extends StatelessWidget {
+  const new({required this.textController, required this.onSendMessage});
+
+  final TextEditingController textController;
+  final Future<void> Function() onSendMessage;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = context.l10n;
+    final colors = Theme.of(context).colorScheme;
+    final isSending = context.selectState<GenUiDemoCubit, GenUiDemoState, bool>(
+      selector: (state) => state.when(
+        initial: () => false,
+        loading: (_, isSending, _) => isSending,
+        ready: (_, _, isSending) => isSending,
+        error: (_, _, _, isSending) => isSending,
+      ),
+    );
+
+    return SafeArea(
+      child: Container(
+        padding: EdgeInsets.all(context.responsiveGapM),
+        decoration: BoxDecoration(
+          color: colors.surface,
+          border: Border(
+            top: BorderSide(color: colors.outline.withValues(alpha: 0.2)),
+          ),
+        ),
+        child: Row(
+          children: [
+            Expanded(
+              child: PlatformAdaptive.textField(
+                context: context,
+                controller: textController,
+                hintText: l10n.genuiDemoHintText,
+                enabled: !isSending,
+                onSubmitted: (_) => onSendMessage(),
+              ),
+            ),
+            SizedBox(width: context.responsiveGapS),
+            PlatformAdaptive.filledButton(
+              context: context,
+              onPressed: isSending ? null : onSendMessage,
+              child: isSending
+                  ? SizedBox(
+                      width: 20,
+                      height: 20,
+                      child: CircularProgressIndicator(
+                        strokeWidth: 2,
+                        valueColor: AlwaysStoppedAnimation<Color>(
+                          colors.onPrimary,
+                        ),
+                      ),
+                    )
+                  : Text(l10n.genuiDemoSendButton),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}

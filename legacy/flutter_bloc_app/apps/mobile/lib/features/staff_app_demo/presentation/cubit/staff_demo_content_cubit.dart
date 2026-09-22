@@ -1,0 +1,47 @@
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:flutter_bloc_app/app/utils/cubit_async_operations.dart';
+import 'package:flutter_bloc_app/features/staff_app_demo/domain/staff_demo_content_item.dart';
+import 'package:flutter_bloc_app/features/staff_app_demo/domain/staff_demo_content_repository.dart';
+import 'package:flutter_bloc_app/features/staff_app_demo/presentation/cubit/staff_demo_content_state.dart';
+
+class StaffDemoContentCubit extends Cubit<StaffDemoContentState> {
+  new({required this._repository}) : super(const StaffDemoContentState());
+
+  final StaffDemoContentRepository _repository;
+
+  Future<void> load() async {
+    emit(state.copyWith(status: StaffDemoContentStatus.loading));
+    await CubitExceptionHandler.executeAsync<List<StaffDemoContentItem>>(
+      operation: _repository.listPublished,
+      isAlive: () => !isClosed,
+      onSuccess: (items) {
+        if (isClosed) return;
+        emit(
+          state.copyWith(
+            status: StaffDemoContentStatus.ready,
+            items: items,
+            errorMessage: null,
+          ),
+        );
+      },
+      onError: (message) {
+        if (isClosed) return;
+        emit(
+          state.copyWith(
+            status: StaffDemoContentStatus.error,
+            errorMessage: message,
+          ),
+        );
+      },
+      logContext: 'StaffDemoContentCubit.load',
+    );
+  }
+
+  Future<Uri?> resolveUrl(StaffDemoContentItem item) async {
+    try {
+      return await _repository.getDownloadUrl(storagePath: item.storagePath);
+    } on Exception {
+      return null;
+    }
+  }
+}

@@ -1,0 +1,4573 @@
+{
+  "@@locale": "en",
+  "autoLabel": "Auto",
+  "@autoLabel": {
+    "description": "Label for choosing automatic behaviour, such as using the system theme"
+  },
+  "pausedLabel": "Paused",
+  "@pausedLabel": {
+    "description": "Label displayed when an automatic process is temporarily stopped"
+  },
+  "nextAutoDecrementIn": "Next auto-decrement in: {s}s",
+  "@nextAutoDecrementIn": {
+    "description": "Countdown message that shows how many seconds remain before the counter auto-decrements",
+    "placeholders": {
+      "s": {
+        "type": "int"
+      }
+    }
+  },
+  "autoDecrementPaused": "Auto-decrement paused !!!",
+  "@autoDecrementPaused": {
+    "description": "Warning text shown when the automatic decrement routine is paused"
+  },
+  "lastChangedLabel": "Last changed:",
+  "@lastChangedLabel": {
+    "description": "Caption shown before the timestamp of the last counter update"
+  },
+  "appTitle": "Flutter Demo",
+  "@appTitle": {
+    "description": "Application title shown on the launcher and app switcher"
+  },
+  "homeTitle": "Home Page",
+  "@homeTitle": {
+    "description": "Title for the home screen in the demo application"
+  },
+  "pushCountLabel": "You have pushed the button this many times:",
+  "@pushCountLabel": {
+    "description": "Label preceding the current count value"
+  },
+  "incrementTooltip": "Increment",
+  "@incrementTooltip": {
+    "description": "Tooltip for the button that increases the counter"
+  },
+  "decrementTooltip": "Decrement",
+  "@decrementTooltip": {
+    "description": "Tooltip for the button that decreases the counter"
+  },
+  "loadErrorMessage": "Failed to load saved counter",
+  "@loadErrorMessage": {
+    "description": "Error message shown when counter data cannot be loaded from storage"
+  },
+  "saveErrorMessage": "Failed to save counter",
+  "@saveErrorMessage": {
+    "description": "Error message shown when counter data cannot be saved to storage"
+  },
+  "startAutoHint": "Tap + to start auto-decrement",
+  "@startAutoHint": {
+    "description": "Hint explaining how to start the automatic decrement feature"
+  },
+  "cannotGoBelowZero": "Count cannot go below 0",
+  "@cannotGoBelowZero": {
+    "description": "Error message displayed when the user tries to decrement past zero"
+  },
+  "openExampleTooltip": "Open example page",
+  "@openExampleTooltip": {
+    "description": "Tooltip for navigating to the example feature page"
+  },
+  "openCaseStudyDemoTooltip": "Open dentist case study demo",
+  "@openCaseStudyDemoTooltip": {
+    "description": "Tooltip for opening the case study demo flow from the home screen"
+  },
+  "openCalculatorTooltip": "Open payment calculator",
+  "@openCalculatorTooltip": {
+    "description": "Tooltip for navigating to the payment calculator page"
+  },
+  "examplePageTitle": "Example Page",
+  "@examplePageTitle": {
+    "description": "Title of the example feature page"
+  },
+  "examplePageDescription": "This page demonstrates navigation with GoRouter.",
+  "@examplePageDescription": {
+    "description": "Description shown on the example page summarising its purpose"
+  },
+  "exampleBackButtonLabel": "Back to counter",
+  "@exampleBackButtonLabel": {
+    "description": "Label for the button that returns from the example page to the counter"
+  },
+  "exampleNativeInfoButton": "Fetch native info",
+  "@exampleNativeInfoButton": {
+    "description": "Button label that triggers fetching platform information via MethodChannel"
+  },
+  "exampleNativeInfoTitle": "Platform info",
+  "@exampleNativeInfoTitle": {
+    "description": "Title displayed above the platform information section"
+  },
+  "exampleNativeInfoError": "Unable to fetch native platform info.",
+  "@exampleNativeInfoError": {
+    "description": "Error message shown when fetching native platform information fails"
+  },
+  "exampleNativeInfoDialogTitle": "Platform details",
+  "@exampleNativeInfoDialogTitle": {
+    "description": "Title shown in the adaptive dialog that displays native platform information"
+  },
+  "exampleNativeInfoDialogPlatformLabel": "Platform",
+  "@exampleNativeInfoDialogPlatformLabel": {
+    "description": "Label for the platform name inside the platform info dialog"
+  },
+  "exampleNativeInfoDialogVersionLabel": "Version",
+  "@exampleNativeInfoDialogVersionLabel": {
+    "description": "Label for the platform version inside the platform info dialog"
+  },
+  "exampleNativeInfoDialogManufacturerLabel": "Manufacturer",
+  "@exampleNativeInfoDialogManufacturerLabel": {
+    "description": "Label for the platform manufacturer inside the platform info dialog"
+  },
+  "exampleNativeInfoDialogModelLabel": "Model",
+  "@exampleNativeInfoDialogModelLabel": {
+    "description": "Label for the platform model inside the platform info dialog"
+  },
+  "exampleNativeInfoDialogBatteryLabel": "Battery level",
+  "@exampleNativeInfoDialogBatteryLabel": {
+    "description": "Label for the battery level row inside the platform info dialog"
+  },
+  "exampleDialogCloseButton": "Close",
+  "@exampleDialogCloseButton": {
+    "description": "Label for the button that dismisses the platform info dialog"
+  },
+  "exampleRunIsolatesButton": "Run isolate samples",
+  "@exampleRunIsolatesButton": {
+    "description": "Button label to execute isolate demo functions"
+  },
+  "exampleIsolateParallelPending": "Running parallel tasks...",
+  "@exampleIsolateParallelPending": {
+    "description": "Status text shown while isolate tasks are in progress"
+  },
+  "exampleIsolateFibonacciLabel": "Fibonacci({input}) = {value}",
+  "@exampleIsolateFibonacciLabel": {
+    "description": "Displays the fibonacci result returned from an isolate",
+    "placeholders": {
+      "input": {
+        "type": "int"
+      },
+      "value": {
+        "type": "int"
+      }
+    }
+  },
+  "exampleIsolateParallelComplete": "Parallel doubled values: {values} (completed in {milliseconds} ms)",
+  "@exampleIsolateParallelComplete": {
+    "description": "Shows the doubled list and elapsed time of the isolate demo",
+    "placeholders": {
+      "values": {
+        "type": "String"
+      },
+      "milliseconds": {
+        "type": "int"
+      }
+    }
+  },
+  "calculatorTitle": "Payment calculator",
+  "@calculatorTitle": {
+    "description": "Title for the payment calculator screen"
+  },
+  "calculatorSummaryHeader": "Payment summary",
+  "@calculatorSummaryHeader": {
+    "description": "Heading for the payment summary card"
+  },
+  "calculatorResultLabel": "Result",
+  "@calculatorResultLabel": {
+    "description": "Label for the committed calculation result"
+  },
+  "calculatorSubtotalLabel": "Subtotal",
+  "@calculatorSubtotalLabel": {
+    "description": "Label for the subtotal amount"
+  },
+  "calculatorTaxLabel": "Tax ({rate})",
+  "@calculatorTaxLabel": {
+    "description": "Label for the tax amount row",
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      }
+    }
+  },
+  "calculatorTipLabel": "Tip ({rate})",
+  "@calculatorTipLabel": {
+    "description": "Label for the tip amount row",
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      }
+    }
+  },
+  "calculatorTotalLabel": "Amount to collect",
+  "@calculatorTotalLabel": {
+    "description": "Label for the final total amount"
+  },
+  "calculatorTaxPresetsLabel": "Tax presets",
+  "@calculatorTaxPresetsLabel": {
+    "description": "Caption for the tax preset chips"
+  },
+  "calculatorCustomTaxLabel": "Custom tax",
+  "@calculatorCustomTaxLabel": {
+    "description": "Label for opening the custom tax dialog"
+  },
+  "calculatorCustomTaxDialogTitle": "Custom tax",
+  "@calculatorCustomTaxDialogTitle": {
+    "description": "Dialog title asking for a custom tax percentage"
+  },
+  "calculatorCustomTaxFieldLabel": "Tax percentage",
+  "@calculatorCustomTaxFieldLabel": {
+    "description": "Label for the custom tax text field"
+  },
+  "calculatorResetTax": "Reset tax",
+  "@calculatorResetTax": {
+    "description": "Action label for clearing the configured tax"
+  },
+  "calculatorTipRateLabel": "Tip presets",
+  "@calculatorTipRateLabel": {
+    "description": "Caption for the tip preset chips"
+  },
+  "calculatorCustomTipLabel": "Custom tip",
+  "@calculatorCustomTipLabel": {
+    "description": "Label for opening the custom tip dialog"
+  },
+  "calculatorResetTip": "Clear tip",
+  "@calculatorResetTip": {
+    "description": "Action label for clearing the selected tip"
+  },
+  "calculatorCustomTipDialogTitle": "Custom tip",
+  "@calculatorCustomTipDialogTitle": {
+    "description": "Dialog title asking for a custom tip percentage"
+  },
+  "calculatorCustomTipFieldLabel": "Tip percentage",
+  "@calculatorCustomTipFieldLabel": {
+    "description": "Label for the text field requesting a custom tip"
+  },
+  "calculatorCancel": "Cancel",
+  "@calculatorCancel": {
+    "description": "Generic cancel button label"
+  },
+  "calculatorApply": "Apply",
+  "@calculatorApply": {
+    "description": "Label for applying a custom configuration"
+  },
+  "calculatorKeypadHeader": "Keypad",
+  "@calculatorKeypadHeader": {
+    "description": "Heading for the calculator keypad card"
+  },
+  "calculatorClearLabel": "Clear",
+  "@calculatorClearLabel": {
+    "description": "Button label that clears the calculator state"
+  },
+  "calculatorBackspace": "Backspace",
+  "@calculatorBackspace": {
+    "description": "Button label that removes the last character"
+  },
+  "calculatorPercentCommand": "Percent",
+  "@calculatorPercentCommand": {
+    "description": "Button label that applies the percentage operation"
+  },
+  "calculatorToggleSign": "Toggle sign",
+  "@calculatorToggleSign": {
+    "description": "Button label that toggles the sign of the current value"
+  },
+  "calculatorDecimalPointLabel": "Decimal point",
+  "@calculatorDecimalPointLabel": {
+    "description": "Button label that inserts a decimal separator"
+  },
+  "calculatorErrorTitle": "Error",
+  "@calculatorErrorTitle": {
+    "description": "Title displayed when the calculator encounters an error"
+  },
+  "calculatorErrorDivisionByZero": "Cannot divide by zero",
+  "@calculatorErrorDivisionByZero": {
+    "description": "Error message shown when attempting to divide by zero"
+  },
+  "calculatorErrorInvalidResult": "Result is not a valid number",
+  "@calculatorErrorInvalidResult": {
+    "description": "Error message shown when an operation results in NaN or infinity"
+  },
+  "calculatorErrorNonPositiveTotal": "Total must be greater than zero",
+  "@calculatorErrorNonPositiveTotal": {
+    "description": "Error message shown when attempting to settle a payment with zero or negative amount"
+  },
+  "calculatorEquals": "Charge total",
+  "@calculatorEquals": {
+    "description": "Label for the button finalising the calculation"
+  },
+  "calculatorPaymentTitle": "Payment summary",
+  "@calculatorPaymentTitle": {
+    "description": "Title for the payment breakdown screen"
+  },
+  "calculatorNewCalculation": "New calculation",
+  "@calculatorNewCalculation": {
+    "description": "Button label to return to the calculator"
+  },
+  "settingsBiometricPrompt": "Authenticate to open Settings",
+  "@settingsBiometricPrompt": {
+    "description": "Biometric prompt displayed before navigating to settings"
+  },
+  "settingsBiometricFailed": "Couldn't verify your identity.",
+  "@settingsBiometricFailed": {
+    "description": "Shown when biometric authentication fails"
+  },
+  "settingsBiometricUnavailable": "Biometric authentication isn't available on web. Opening Settings anyway.",
+  "@settingsBiometricUnavailable": {
+    "description": "Shown when biometrics are unavailable on the current platform (e.g. Flutter Web) and we still allow navigating to Settings"
+  },
+  "openChartsTooltip": "Open charts",
+  "@openChartsTooltip": {
+    "description": "Tooltip for the action that opens the charts feature"
+  },
+  "openGraphqlTooltip": "Explore GraphQL sample",
+  "@openGraphqlTooltip": {
+    "description": "Tooltip for navigating to the GraphQL demo page"
+  },
+  "openSettingsTooltip": "Open settings",
+  "@openSettingsTooltip": {
+    "description": "Tooltip for navigating to the settings page"
+  },
+  "settingsPageTitle": "Settings",
+  "@settingsPageTitle": {
+    "description": "Title for the settings screen"
+  },
+  "settingsThrowTestException": "Throw Test Exception",
+  "@settingsThrowTestException": {
+    "description": "Dev-only button label to trigger a test exception for error handling"
+  },
+  "accountSectionTitle": "Account",
+  "@accountSectionTitle": {
+    "description": "Heading for the account and authentication section"
+  },
+  "accountSignedInAs": "Signed in as {name}",
+  "@accountSignedInAs": {
+    "description": "Label showing the current authenticated user",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "accountSignedOutLabel": "Not signed in.",
+  "@accountSignedOutLabel": {
+    "description": "Label shown when the user has not authenticated"
+  },
+  "accountSignInButton": "Sign in",
+  "@accountSignInButton": {
+    "description": "Button label that navigates to the sign-in flow"
+  },
+  "accountManageButton": "Manage account",
+  "@accountManageButton": {
+    "description": "Button label that opens the profile management page"
+  },
+  "accountGuestLabel": "Using guest account",
+  "@accountGuestLabel": {
+    "description": "Label shown when the current user is anonymous"
+  },
+  "accountGuestDescription": "You are signed in anonymously. Create an account to sync your data across devices.",
+  "@accountGuestDescription": {
+    "description": "Helper text encouraging guest users to upgrade"
+  },
+  "accountUpgradeButton": "Create or link account",
+  "@accountUpgradeButton": {
+    "description": "Button label inviting anonymous users to upgrade"
+  },
+  "themeSectionTitle": "Appearance",
+  "@themeSectionTitle": {
+    "description": "Heading for the appearance/theme selection section"
+  },
+  "themeModeSystem": "System default",
+  "@themeModeSystem": {
+    "description": "Option label for matching the system theme"
+  },
+  "themeModeLight": "Light",
+  "@themeModeLight": {
+    "description": "Option label for forcing light theme"
+  },
+  "themeModeDark": "Dark",
+  "@themeModeDark": {
+    "description": "Option label for forcing dark theme"
+  },
+  "languageSectionTitle": "Language",
+  "@languageSectionTitle": {
+    "description": "Heading for the language selection section"
+  },
+  "languageSystemDefault": "Use device language",
+  "@languageSystemDefault": {
+    "description": "Option label that follows the device language setting"
+  },
+  "languageEnglish": "English",
+  "@languageEnglish": {
+    "description": "Language option for English"
+  },
+  "languageTurkish": "Türkçe",
+  "@languageTurkish": {
+    "description": "Language option for Turkish"
+  },
+  "languageGerman": "Deutsch",
+  "@languageGerman": {
+    "description": "Language option for German"
+  },
+  "languageFrench": "Français",
+  "@languageFrench": {
+    "description": "Language option for French"
+  },
+  "languageSpanish": "Español",
+  "@languageSpanish": {
+    "description": "Language option for Spanish"
+  },
+  "languageArabic": "العربية",
+  "@languageArabic": {
+    "description": "Language option for Arabic"
+  },
+  "appInfoSectionTitle": "App info",
+  "@appInfoSectionTitle": {
+    "description": "Heading for the section that displays application metadata"
+  },
+  "settingsRemoteConfigSectionTitle": "Remote config",
+  "@settingsRemoteConfigSectionTitle": {
+    "description": "Heading for the developer-only section that surfaces remote config health"
+  },
+  "settingsRemoteConfigStatusIdle": "Waiting for first fetch",
+  "@settingsRemoteConfigStatusIdle": {
+    "description": "Status label shown before any remote config fetch completes"
+  },
+  "settingsRemoteConfigStatusLoading": "Loading latest values...",
+  "@settingsRemoteConfigStatusLoading": {
+    "description": "Status label shown while remote config values are being fetched"
+  },
+  "settingsRemoteConfigStatusLoaded": "Latest values loaded",
+  "@settingsRemoteConfigStatusLoaded": {
+    "description": "Status label shown after values load successfully"
+  },
+  "settingsRemoteConfigStatusError": "Failed to load remote config",
+  "@settingsRemoteConfigStatusError": {
+    "description": "Status label shown when remote config fetch fails"
+  },
+  "settingsRemoteConfigErrorLabel": "Last error",
+  "@settingsRemoteConfigErrorLabel": {
+    "description": "Label that prefixes the most recent remote config error message"
+  },
+  "remoteConfigAwesomeFeatureEnabled": "Awesome feature is enabled",
+  "@remoteConfigAwesomeFeatureEnabled": {
+    "description": "Message shown when the awesome feature flag is enabled"
+  },
+  "settingsRemoteConfigFlagLabel": "Awesome feature flag",
+  "@settingsRemoteConfigFlagLabel": {
+    "description": "Label that displays the current awesome feature flag value"
+  },
+  "settingsRemoteConfigFlagEnabled": "Enabled",
+  "@settingsRemoteConfigFlagEnabled": {
+    "description": "Text shown when a boolean flag is enabled"
+  },
+  "settingsRemoteConfigFlagDisabled": "Disabled",
+  "@settingsRemoteConfigFlagDisabled": {
+    "description": "Text shown when a boolean flag is disabled"
+  },
+  "settingsRemoteConfigTestValueLabel": "Test value",
+  "@settingsRemoteConfigTestValueLabel": {
+    "description": "Label that displays the current remote config test value"
+  },
+  "settingsRemoteConfigTestValueEmpty": "Not set",
+  "@settingsRemoteConfigTestValueEmpty": {
+    "description": "Placeholder shown when the test value string is empty"
+  },
+  "settingsRemoteConfigRetryButton": "Retry fetch",
+  "@settingsRemoteConfigRetryButton": {
+    "description": "Button label that retries the remote config fetch"
+  },
+  "settingsRemoteConfigClearCacheButton": "Clear config cache",
+  "@settingsRemoteConfigClearCacheButton": {
+    "description": "Button label that clears the locally cached Remote Config values"
+  },
+  "settingsSyncDiagnosticsTitle": "Sync diagnostics",
+  "@settingsSyncDiagnosticsTitle": {
+    "description": "Heading for the developer-only sync diagnostics section"
+  },
+  "settingsSyncDiagnosticsEmpty": "No sync runs recorded yet.",
+  "@settingsSyncDiagnosticsEmpty": {
+    "description": "Placeholder copy when no sync cycle summary exists"
+  },
+  "settingsSyncLastRunLabel": "Last run: {timestamp}",
+  "@settingsSyncLastRunLabel": {
+    "description": "Label showing the last sync timestamp",
+    "placeholders": {
+      "timestamp": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsSyncOperationsLabel": "Ops: {processed} processed, {failed} failed",
+  "@settingsSyncOperationsLabel": {
+    "description": "Label showing operations processed/failed during last sync",
+    "placeholders": {
+      "processed": {
+        "type": "int"
+      },
+      "failed": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsSyncPendingLabel": "Pending at start: {count}",
+  "@settingsSyncPendingLabel": {
+    "description": "Label showing pending operations count at the start of last sync",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsSyncPrunedLabel": "Pruned: {count}",
+  "@settingsSyncPrunedLabel": {
+    "description": "Label showing how many queued operations were pruned after sync",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsSyncDurationLabel": "Duration: {ms}ms",
+  "@settingsSyncDurationLabel": {
+    "description": "Label showing last sync duration in milliseconds",
+    "placeholders": {
+      "ms": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsSyncHistoryTitle": "Recent sync runs",
+  "@settingsSyncHistoryTitle": {
+    "description": "Heading for the sync history list in diagnostics"
+  },
+  "settingsGraphqlCacheSectionTitle": "GraphQL cache",
+  "@settingsGraphqlCacheSectionTitle": {
+    "description": "Heading for the developer-only section that clears the GraphQL demo cache"
+  },
+  "settingsGraphqlCacheDescription": "Clear the cached countries/continents used by the GraphQL demo. Fresh data will be fetched on next load.",
+  "@settingsGraphqlCacheDescription": {
+    "description": "Helper text describing what the GraphQL demo cache does"
+  },
+  "settingsGraphqlCacheClearButton": "Clear GraphQL cache",
+  "@settingsGraphqlCacheClearButton": {
+    "description": "Button label that clears the cached GraphQL demo data"
+  },
+  "settingsGraphqlCacheClearedMessage": "GraphQL cache cleared",
+  "@settingsGraphqlCacheClearedMessage": {
+    "description": "Confirmation snackbar message displayed after clearing the GraphQL cache"
+  },
+  "settingsGraphqlCacheErrorMessage": "Couldn't clear GraphQL cache",
+  "@settingsGraphqlCacheErrorMessage": {
+    "description": "Error snackbar message displayed if clearing the GraphQL cache fails"
+  },
+  "settingsProfileCacheSectionTitle": "Profile cache",
+  "@settingsProfileCacheSectionTitle": {
+    "description": "Heading for the developer-only section that manages the profile cache"
+  },
+  "settingsProfileCacheDescription": "Clear the locally cached profile snapshot used to render the profile screen offline.",
+  "@settingsProfileCacheDescription": {
+    "description": "Helper text describing what the profile cache does"
+  },
+  "settingsProfileCacheClearButton": "Clear profile cache",
+  "@settingsProfileCacheClearButton": {
+    "description": "Button label that clears the cached profile snapshot"
+  },
+  "settingsProfileCacheClearedMessage": "Profile cache cleared",
+  "@settingsProfileCacheClearedMessage": {
+    "description": "Confirmation snackbar message displayed after clearing the profile cache"
+  },
+  "settingsProfileCacheErrorMessage": "Couldn't clear profile cache",
+  "@settingsProfileCacheErrorMessage": {
+    "description": "Error snackbar message displayed if clearing the profile cache fails"
+  },
+  "settingsDiagnosticsLastSyncedAt": "Last synced: {formattedDate} {formattedTime}",
+  "@settingsDiagnosticsLastSyncedAt": {
+    "description": "Diagnostics line showing when data was last synced; date and time are preformatted for the locale",
+    "placeholders": {
+      "formattedDate": {
+        "type": "String"
+      },
+      "formattedTime": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsDiagnosticsCacheSizeKb": "Cache size: {kilobytes} KB",
+  "@settingsDiagnosticsCacheSizeKb": {
+    "description": "Diagnostics line for approximate local cache size in kilobytes",
+    "placeholders": {
+      "kilobytes": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsDiagnosticsDataSource": "Source: {name}",
+  "@settingsDiagnosticsDataSource": {
+    "description": "Diagnostics line naming the configuration data source",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "networkRetryingSnackBarMessage": "Retrying…",
+  "@networkRetryingSnackBarMessage": {
+    "description": "Short snackbar message shown while the app is automatically retrying a network request"
+  },
+  "appInfoVersionLabel": "Version",
+  "@appInfoVersionLabel": {
+    "description": "Label shown before the application version string"
+  },
+  "appInfoBuildNumberLabel": "Build number",
+  "@appInfoBuildNumberLabel": {
+    "description": "Label shown before the build number string"
+  },
+  "appInfoLoadingLabel": "Loading app info...",
+  "@appInfoLoadingLabel": {
+    "description": "Status text shown while the app info is loading"
+  },
+  "appInfoLoadErrorLabel": "Failed to load app info.",
+  "@appInfoLoadErrorLabel": {
+    "description": "Error message shown when app info fails to load"
+  },
+  "appInfoRetryButtonLabel": "Retry",
+  "@appInfoRetryButtonLabel": {
+    "description": "Button label to retry loading the app info"
+  },
+  "openChatTooltip": "Chat with AI",
+  "@openChatTooltip": {
+    "description": "Tooltip for navigating to the AI chat feature"
+  },
+  "openGenuiDemoTooltip": "GenUI Demo",
+  "@openGenuiDemoTooltip": {
+    "description": "Tooltip for navigating to the GenUI demo feature"
+  },
+  "openGoogleMapsTooltip": "Open Google/Apple Maps demo",
+  "@openGoogleMapsTooltip": {
+    "description": "Tooltip for navigating to the Google/Apple Maps sample page"
+  },
+  "openWhiteboardTooltip": "Open Whiteboard",
+  "@openWhiteboardTooltip": {
+    "description": "Tooltip for navigating to the Whiteboard feature"
+  },
+  "openMarkdownEditorTooltip": "Open Markdown Editor",
+  "@openMarkdownEditorTooltip": {
+    "description": "Tooltip for navigating to the Markdown Editor feature"
+  },
+  "openTodoTooltip": "Open Todo List",
+  "@openTodoTooltip": {
+    "description": "Tooltip for navigating to the Todo List feature"
+  },
+  "openWalletconnectAuthTooltip": "Connect Wallet",
+  "@openWalletconnectAuthTooltip": {
+    "description": "Tooltip for navigating to the WalletConnect Auth feature"
+  },
+  "chatPageTitle": "AI Chat",
+  "@chatPageTitle": {
+    "description": "Title for the AI chat page"
+  },
+  "chatTransportSupabase": "Supabase",
+  "@chatTransportSupabase": {
+    "description": "Chip label when chat completions use the Supabase Edge proxy"
+  },
+  "chatTransportDirect": "Direct",
+  "@chatTransportDirect": {
+    "description": "Chip label when chat calls Hugging Face from the app (direct)"
+  },
+  "chatTransportSupabaseSemanticsLabel": "Supabase. Chat replies use the Supabase Edge proxy; Hugging Face runs on the server.",
+  "@chatTransportSupabaseSemanticsLabel": {
+    "description": "Screen reader and tooltip for the chat transport chip when using the Edge proxy"
+  },
+  "chatTransportDirectSemanticsLabel": "Direct. This app calls Hugging Face directly for chat replies.",
+  "@chatTransportDirectSemanticsLabel": {
+    "description": "Screen reader and tooltip for the chat transport chip when using direct Hugging Face"
+  },
+  "chatTransportRenderOrchestration": "Orchestration",
+  "@chatTransportRenderOrchestration": {
+    "description": "Chip label when chat completions use the FastAPI Cloud orchestration demo"
+  },
+  "chatTransportRenderOrchestrationSemanticsLabel": "Orchestration. Chat replies use your FastAPI Cloud service, which routes to Hugging Face.",
+  "@chatTransportRenderOrchestrationSemanticsLabel": {
+    "description": "Screen reader and tooltip for the FastAPI Cloud orchestration transport chip"
+  },
+  "chatFastApiCloudBadgeLabel": "FastAPI Cloud",
+  "@chatFastApiCloudBadgeLabel": {
+    "description": "Chip label shown when orchestration is hosted on FastAPI Cloud"
+  },
+  "chatFastApiCloudBadgeSemanticsLabel": "FastAPI Cloud. Orchestration is running on FastAPI Cloud.",
+  "@chatFastApiCloudBadgeSemanticsLabel": {
+    "description": "Screen reader and tooltip for the FastAPI Cloud hosting badge"
+  },
+  "chatModelAuto": "Auto",
+  "@chatModelAuto": {
+    "description": "Chat model picker entry that lets the server choose mini vs full model"
+  },
+  "chatRenderStrictMode": "FastAPI Cloud demo strict mode is on; fallthrough is disabled.",
+  "@chatRenderStrictMode": {
+    "description": "Shown when CHAT_RENDER_DEMO_STRICT prevents falling back to Supabase/direct"
+  },
+  "chatAuthRefreshRequired": "Sign in again to continue using the FastAPI Cloud chat demo.",
+  "@chatAuthRefreshRequired": {
+    "description": "User-visible copy when caller auth must be refreshed for the orchestration path"
+  },
+  "chatSessionEnded": "Your session ended. Start a new chat after signing in.",
+  "@chatSessionEnded": {
+    "description": "Shown when the signed-in session no longer supports the orchestration demo path"
+  },
+  "chatSwitchAccount": "Switch account to refresh credentials for the FastAPI Cloud chat demo.",
+  "@chatSwitchAccount": {
+    "description": "Hint when a different Firebase user is required before sending"
+  },
+  "chatTokenMissing": "Hugging Face token is missing. Check your connection and try again.",
+  "@chatTokenMissing": {
+    "description": "Shown when the HF read token is unavailable for the Render path"
+  },
+  "chatOrchestrationTooltip": "Uses server-side routing between models when Auto is selected.",
+  "@chatOrchestrationTooltip": {
+    "description": "Optional tooltip explaining orchestration when Auto is selected"
+  },
+  "chatOfflineBadgeLabel": "Offline",
+  "@chatOfflineBadgeLabel": {
+    "description": "Chip label when the device has no network route (chat transport chip hidden)"
+  },
+  "chatOfflineBadgeSemanticsLabel": "Offline. Messages will sync when you're back online.",
+  "@chatOfflineBadgeSemanticsLabel": {
+    "description": "Screen reader and tooltip text for the chat offline connectivity chip"
+  },
+  "chatInputHint": "Ask the assistant anything...",
+  "@chatInputHint": {
+    "description": "Placeholder text shown in the chat input field"
+  },
+  "searchHint": "Search...",
+  "@searchHint": {
+    "description": "Placeholder text shown in search input fields"
+  },
+  "retryButtonLabel": "TRY AGAIN",
+  "@retryButtonLabel": {
+    "description": "Label for retry button in error views"
+  },
+  "featureLoadError": "Unable to load this feature. Please try again.",
+  "@featureLoadError": {
+    "description": "Shown when a deferred feature fails to load"
+  },
+  "chatSendButton": "Send message",
+  "@chatSendButton": {
+    "description": "Tooltip and accessibility label for the button that sends a chat message"
+  },
+  "chatEmptyState": "Start the conversation by sending a message.",
+  "@chatEmptyState": {
+    "description": "Empty-state message displayed before any chat messages exist"
+  },
+  "chatModelLabel": "Model",
+  "@chatModelLabel": {
+    "description": "Label shown before the chat model dropdown"
+  },
+  "chatModelGptOss20b": "GPT-OSS-20B",
+  "@chatModelGptOss20b": {
+    "description": "Display name for the GPT-OSS-20B chat model"
+  },
+  "chatModelGptOss120b": "GPT-OSS-120B",
+  "@chatModelGptOss120b": {
+    "description": "Display name for the GPT-OSS-120B chat model"
+  },
+  "chatHistoryShowTooltip": "Show history",
+  "@chatHistoryShowTooltip": {
+    "description": "Tooltip for the action that opens the chat history"
+  },
+  "chatHistoryHideTooltip": "Hide history",
+  "@chatHistoryHideTooltip": {
+    "description": "Tooltip for the action that closes the chat history"
+  },
+  "chatHistoryPanelTitle": "Conversation history",
+  "@chatHistoryPanelTitle": {
+    "description": "Heading for the chat history panel"
+  },
+  "chatHistoryStartNew": "Start new conversation",
+  "@chatHistoryStartNew": {
+    "description": "Button label for creating a new chat conversation"
+  },
+  "chatHistoryClearAll": "Delete history",
+  "@chatHistoryClearAll": {
+    "description": "Button label for clearing all stored chat conversations"
+  },
+  "chatHistoryDeleteConversation": "Delete conversation",
+  "@chatHistoryDeleteConversation": {
+    "description": "Tooltip for removing a single conversation from history"
+  },
+  "chatHistoryClearAllWarning": "This will permanently delete all stored conversations.",
+  "@chatHistoryClearAllWarning": {
+    "description": "Warning message shown before clearing all chat history"
+  },
+  "chatMessageStatusPending": "Pending sync",
+  "@chatMessageStatusPending": {
+    "description": "Status label shown under a user message that has not been synchronized yet"
+  },
+  "chatMessageStatusSyncing": "Syncing…",
+  "@chatMessageStatusSyncing": {
+    "description": "Status label shown while a pending message is being synchronized"
+  },
+  "chatMessageStatusOffline": "Offline — will send when connected",
+  "@chatMessageStatusOffline": {
+    "description": "Status label shown when offline to indicate the message will sync later"
+  },
+  "registerTitle": "Register",
+  "@registerTitle": {
+    "description": "Title for the registration form page"
+  },
+  "registerFullNameLabel": "Full name",
+  "@registerFullNameLabel": {
+    "description": "Label for the full name text field on the registration form"
+  },
+  "registerFullNameHint": "Jane Doe",
+  "@registerFullNameHint": {
+    "description": "Placeholder example shown in the full name field"
+  },
+  "registerEmailLabel": "Email address",
+  "@registerEmailLabel": {
+    "description": "Label for the email text field on the registration form"
+  },
+  "registerEmailHint": "jane.doe@example.com",
+  "@registerEmailHint": {
+    "description": "Placeholder example shown in the email field"
+  },
+  "registerPhoneLabel": "Phone number",
+  "@registerPhoneLabel": {
+    "description": "Label for the phone number text field on the registration form"
+  },
+  "registerPhoneHint": "5551234567",
+  "@registerPhoneHint": {
+    "description": "Placeholder example shown in the phone number field"
+  },
+  "registerCountryPickerTitle": "Choose your country code",
+  "@registerCountryPickerTitle": {
+    "description": "Title for the country selection sheet on the register page"
+  },
+  "registerPasswordLabel": "Password",
+  "@registerPasswordLabel": {
+    "description": "Label for the password text field on the registration form"
+  },
+  "registerPasswordHint": "Create password",
+  "@registerPasswordHint": {
+    "description": "Placeholder example shown in the password field"
+  },
+  "registerConfirmPasswordLabel": "Confirm password",
+  "@registerConfirmPasswordLabel": {
+    "description": "Label for the confirm password text field on the registration form"
+  },
+  "registerConfirmPasswordHint": "Re-enter password",
+  "@registerConfirmPasswordHint": {
+    "description": "Placeholder example shown in the confirm password field"
+  },
+  "registerSubmitButton": "Next",
+  "@registerSubmitButton": {
+    "description": "Label for the button that submits the registration form"
+  },
+  "registerDialogTitle": "Registration complete",
+  "@registerDialogTitle": {
+    "description": "Title shown in the success dialog after registration"
+  },
+  "registerDialogMessage": "Welcome aboard, {name}!",
+  "@registerDialogMessage": {
+    "description": "Success message shown after the registration form is submitted",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "registerDialogOk": "OK",
+  "@registerDialogOk": {
+    "description": "Label for the button that closes the registration success dialog"
+  },
+  "registerFullNameEmptyError": "Please enter your full name",
+  "@registerFullNameEmptyError": {
+    "description": "Validation error shown when the full name field is empty"
+  },
+  "registerFullNameTooShortError": "Name must be at least 2 characters",
+  "@registerFullNameTooShortError": {
+    "description": "Validation error shown when the full name is shorter than two characters"
+  },
+  "registerEmailEmptyError": "Please enter your email",
+  "@registerEmailEmptyError": {
+    "description": "Validation error shown when the email field is empty"
+  },
+  "registerEmailInvalidError": "Please enter a valid email",
+  "@registerEmailInvalidError": {
+    "description": "Validation error shown when the email field is not a valid address"
+  },
+  "registerPasswordEmptyError": "Please enter your password",
+  "@registerPasswordEmptyError": {
+    "description": "Validation error shown when the password field is empty"
+  },
+  "registerPasswordTooShortError": "Password must be at least 8 characters",
+  "@registerPasswordTooShortError": {
+    "description": "Validation error shown when the password is too short"
+  },
+  "registerPasswordLettersAndNumbersError": "Use letters and numbers",
+  "@registerPasswordLettersAndNumbersError": {
+    "description": "Validation error shown when the password does not contain both letters and numbers"
+  },
+  "registerPasswordWhitespaceError": "Password can’t contain spaces",
+  "@registerPasswordWhitespaceError": {
+    "description": "Validation error shown when the password includes whitespace characters"
+  },
+  "registerTermsCheckboxPrefix": "I have read and agree to the ",
+  "@registerTermsCheckboxPrefix": {
+    "description": "Prefix text before the terms and conditions link in the checkbox label"
+  },
+  "registerTermsCheckboxSuffix": ".",
+  "@registerTermsCheckboxSuffix": {
+    "description": "Suffix text shown after the terms and conditions link"
+  },
+  "registerTermsLinkLabel": "Terms & Conditions",
+  "@registerTermsLinkLabel": {
+    "description": "Label for the link that opens the terms and conditions dialog"
+  },
+  "registerTermsError": "Please accept the terms to continue",
+  "@registerTermsError": {
+    "description": "Validation error shown when the user has not accepted the terms"
+  },
+  "registerTermsDialogTitle": "Terms & Conditions",
+  "@registerTermsDialogTitle": {
+    "description": "Title for the dialog that displays the terms and conditions"
+  },
+  "registerTermsDialogBody": "By creating an account, you agree to use this app responsibly, respect other users, and comply with all applicable laws. You consent to our privacy policy, acknowledge that service availability may change, and accept that your account may be suspended for misuse or violations of these terms.",
+  "@registerTermsDialogBody": {
+    "description": "Body text shown in the terms and conditions dialog"
+  },
+  "registerTermsAcceptButton": "Accept",
+  "@registerTermsAcceptButton": {
+    "description": "Button label to accept the terms in the dialog"
+  },
+  "registerTermsRejectButton": "Cancel",
+  "@registerTermsRejectButton": {
+    "description": "Button label to dismiss the terms dialog without accepting"
+  },
+  "registerTermsPrompt": "Please review and accept the terms before continuing.",
+  "@registerTermsPrompt": {
+    "description": "Instructional text shown above the terms controls"
+  },
+  "registerTermsButtonLabel": "Read terms & conditions",
+  "@registerTermsButtonLabel": {
+    "description": "Button label that opens the terms and conditions sheet"
+  },
+  "registerTermsSheetTitle": "Terms & Conditions",
+  "@registerTermsSheetTitle": {
+    "description": "Title for the terms and conditions sheet"
+  },
+  "registerTermsSheetBody": "These terms outline the acceptable use of this demo application. By continuing, you agree to handle your account responsibly, protect your credentials, and comply with any applicable laws. The content provided is illustrative only and may change without notice. If you do not agree to these terms, please discontinue the registration process.",
+  "@registerTermsSheetBody": {
+    "description": "Body copy shown inside the terms sheet"
+  },
+  "registerTermsDialogAcknowledge": "I have read the terms",
+  "@registerTermsDialogAcknowledge": {
+    "description": "Button label inside the terms sheet to confirm the user has read the content"
+  },
+  "registerTermsCheckboxLabel": "I accept the Terms & Conditions",
+  "@registerTermsCheckboxLabel": {
+    "description": "Checkbox label for accepting the terms"
+  },
+  "registerTermsCheckboxDisabledHint": "Read the terms before accepting them.",
+  "@registerTermsCheckboxDisabledHint": {
+    "description": "Helper text shown when the checkbox is disabled because the terms haven’t been viewed"
+  },
+  "registerTermsNotAcceptedError": "You must accept the terms to continue.",
+  "@registerTermsNotAcceptedError": {
+    "description": "Error shown when the form is submitted without accepting the terms"
+  },
+  "registerConfirmPasswordEmptyError": "Please confirm your password",
+  "@registerConfirmPasswordEmptyError": {
+    "description": "Validation error shown when the confirm password field is empty"
+  },
+  "registerConfirmPasswordMismatchError": "Passwords do not match",
+  "@registerConfirmPasswordMismatchError": {
+    "description": "Validation error shown when the password and confirmation do not match"
+  },
+  "registerPhoneEmptyError": "Please enter your phone number",
+  "@registerPhoneEmptyError": {
+    "description": "Validation error shown when the phone number field is empty"
+  },
+  "registerPhoneInvalidError": "Enter 6-15 digits",
+  "@registerPhoneInvalidError": {
+    "description": "Validation error shown when the phone number is outside the accepted digit range"
+  },
+  "profilePageTitle": "Profile",
+  "@profilePageTitle": {
+    "description": "Title for the account profile management page"
+  },
+  "anonymousSignInButton": "Continue as guest",
+  "@anonymousSignInButton": {
+    "description": "Button label for anonymous sign-in"
+  },
+  "anonymousSignInDescription": "You can explore the app without creating an account. You can upgrade later from Settings.",
+  "@anonymousSignInDescription": {
+    "description": "Helper text explaining anonymous sign-in"
+  },
+  "anonymousSignInFailed": "Couldn't start guest session. Please try again.",
+  "@anonymousSignInFailed": {
+    "description": "Snackbar message shown if anonymous sign-in fails"
+  },
+  "anonymousUpgradeHint": "You're currently using a guest session. Sign in to keep your data across installs and devices.",
+  "@anonymousUpgradeHint": {
+    "description": "Informational text for anonymous users upgrading"
+  },
+  "authErrorInvalidEmail": "The email address appears to be malformed.",
+  "@authErrorInvalidEmail": {
+    "description": "Error shown when the email is invalid"
+  },
+  "authErrorUserDisabled": "This account has been disabled. Contact support for help.",
+  "@authErrorUserDisabled": {
+    "description": "Error when the Firebase user is disabled"
+  },
+  "authErrorUserNotFound": "We couldn't find an account with those details.",
+  "@authErrorUserNotFound": {
+    "description": "Error when the user does not exist"
+  },
+  "authErrorWrongPassword": "The password is incorrect. Check it and try again.",
+  "@authErrorWrongPassword": {
+    "description": "Error when password is wrong"
+  },
+  "authErrorEmailInUse": "That email is already linked to another account.",
+  "@authErrorEmailInUse": {
+    "description": "Error when email already in use"
+  },
+  "authErrorOperationNotAllowed": "This sign-in method is currently disabled. Please try a different option.",
+  "@authErrorOperationNotAllowed": {
+    "description": "Error when provider is not enabled"
+  },
+  "authErrorWeakPassword": "Choose a stronger password before continuing.",
+  "@authErrorWeakPassword": {
+    "description": "Error for weak password"
+  },
+  "authErrorRequiresRecentLogin": "Please sign in again to complete this action.",
+  "@authErrorRequiresRecentLogin": {
+    "description": "Error when recent login is required"
+  },
+  "authErrorCredentialInUse": "Those credentials are already associated with another account.",
+  "@authErrorCredentialInUse": {
+    "description": "Error when credential already in use"
+  },
+  "authErrorInvalidCredential": "The provided credentials are invalid or expired.",
+  "@authErrorInvalidCredential": {
+    "description": "Error when credential invalid"
+  },
+  "authErrorGeneric": "We couldn't complete the request. Please try again.",
+  "@authErrorGeneric": {
+    "description": "Fallback error message for authentication"
+  },
+  "authErrorNetworkRequestFailed": "Check your connection and try again.",
+  "@authErrorNetworkRequestFailed": {
+    "description": "Firebase auth error when network request fails"
+  },
+  "authErrorTooManyRequests": "Too many attempts. Please wait before trying again.",
+  "@authErrorTooManyRequests": {
+    "description": "Firebase auth rate limit error"
+  },
+  "chatHistoryDeleteConversationWarning": "Delete \"{title}\"?",
+  "@chatHistoryDeleteConversationWarning": {
+    "description": "Warning displayed before deleting a specific conversation",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "cancelButtonLabel": "Cancel",
+  "@cancelButtonLabel": {
+    "description": "Generic cancel button label"
+  },
+  "okButtonLabel": "OK",
+  "@okButtonLabel": {
+    "description": "Generic confirmation button label"
+  },
+  "doneButtonLabel": "Done",
+  "@doneButtonLabel": {
+    "description": "Generic done button label"
+  },
+  "logoutButtonLabel": "Logout",
+  "@logoutButtonLabel": {
+    "description": "Generic logout button label"
+  },
+  "sendButtonLabel": "Send",
+  "@sendButtonLabel": {
+    "description": "Generic send button label"
+  },
+  "retryButtonShortLabel": "Retry",
+  "@retryButtonShortLabel": {
+    "description": "Short retry button label (not uppercase)"
+  },
+  "conversationHintLabel": "Conversation",
+  "@conversationHintLabel": {
+    "description": "Hint label for selecting a conversation"
+  },
+  "selectAppointmentHintLabel": "Select appointment",
+  "@selectAppointmentHintLabel": {
+    "description": "Hint label for selecting an appointment"
+  },
+  "cameraLabel": "Camera",
+  "@cameraLabel": {
+    "description": "Generic label for camera"
+  },
+  "microphoneLabel": "Microphone",
+  "@microphoneLabel": {
+    "description": "Generic label for microphone"
+  },
+  "cameraPermissionGrantedLabel": "Camera permission granted",
+  "@cameraPermissionGrantedLabel": {
+    "description": "Checkbox label indicating camera permission granted"
+  },
+  "microphonePermissionGrantedLabel": "Microphone permission granted",
+  "@microphonePermissionGrantedLabel": {
+    "description": "Checkbox label indicating microphone permission granted"
+  },
+  "createSessionButtonLabel": "Create session",
+  "@createSessionButtonLabel": {
+    "description": "Button label for creating a session"
+  },
+  "joinButtonLabel": "Join",
+  "@joinButtonLabel": {
+    "description": "Button label for joining a session"
+  },
+  "approveButtonLabel": "Approve",
+  "@approveButtonLabel": {
+    "description": "Generic approve button label"
+  },
+  "bookButtonLabel": "Book",
+  "@bookButtonLabel": {
+    "description": "Generic book button label"
+  },
+  "bookedLabel": "Booked",
+  "@bookedLabel": {
+    "description": "Status label indicating something is already booked"
+  },
+  "cancelledLabel": "Cancelled",
+  "@cancelledLabel": {
+    "description": "Status label indicating something is cancelled"
+  },
+  "typeMessageHint": "Type a message…",
+  "@typeMessageHint": {
+    "description": "Hint text for message composer"
+  },
+  "onlineTherapyDemoControlsTitle": "Demo controls",
+  "@onlineTherapyDemoControlsTitle": {
+    "description": "Title for the online therapy demo controls page"
+  },
+  "onlineTherapyDemoControlsIntro": "Failure injection (demo-friendly). Changes affect the fake API behavior.",
+  "@onlineTherapyDemoControlsIntro": {
+    "description": "Intro text on the online therapy demo controls page"
+  },
+  "onlineTherapyDemoControlsModeLabel": "Mode: {mode}",
+  "@onlineTherapyDemoControlsModeLabel": {
+    "description": "Dropdown item label prefix for network mode",
+    "placeholders": {
+      "mode": {
+        "type": "String"
+      }
+    }
+  },
+  "onlineTherapyDemoControlsExplainNormal": "Baseline success.",
+  "@onlineTherapyDemoControlsExplainNormal": {
+    "description": "Explanation for normal network mode in the online therapy demo"
+  },
+  "onlineTherapyDemoControlsExplainSlow": "Adds delay so loading states are visible.",
+  "@onlineTherapyDemoControlsExplainSlow": {
+    "description": "Explanation for slow network mode in the online therapy demo"
+  },
+  "onlineTherapyDemoControlsExplainOffline": "Throws Offline errors for failure UX.",
+  "@onlineTherapyDemoControlsExplainOffline": {
+    "description": "Explanation for offline network mode in the online therapy demo"
+  },
+  "onlineTherapyDemoControlsExplainMessageFailure": "First message send fails (failed), retry succeeds (sent).",
+  "@onlineTherapyDemoControlsExplainMessageFailure": {
+    "description": "Explanation for message failure mode in the online therapy demo"
+  },
+  "onlineTherapyDemoControlsExplainCallFailure": "Video join fails and shows fallback state.",
+  "@onlineTherapyDemoControlsExplainCallFailure": {
+    "description": "Explanation for call failure mode in the online therapy demo"
+  },
+  "onlineTherapyDemoLoggedOutTitle": "You are logged out.",
+  "@onlineTherapyDemoLoggedOutTitle": {
+    "description": "Title shown in online therapy demo when user is logged out"
+  },
+  "onlineTherapyDemoLoggedOutMessage": "Go back to the landing screen to sign in.",
+  "@onlineTherapyDemoLoggedOutMessage": {
+    "description": "Prompt shown in online therapy demo when user is logged out"
+  },
+  "onlineTherapyDemoGoToLandingButton": "Go to landing",
+  "@onlineTherapyDemoGoToLandingButton": {
+    "description": "Button label to navigate back to the online therapy demo landing page"
+  },
+  "onlineTherapyDemoClientHubTitle": "Client — Therapy demo",
+  "@onlineTherapyDemoClientHubTitle": {
+    "description": "Page title for the online therapy demo client hub"
+  },
+  "onlineTherapyDemoTherapistHubTitle": "Therapist — Therapy demo",
+  "@onlineTherapyDemoTherapistHubTitle": {
+    "description": "Page title for the online therapy demo therapist hub"
+  },
+  "onlineTherapyDemoAdminHubTitle": "Admin — Therapy demo",
+  "@onlineTherapyDemoAdminHubTitle": {
+    "description": "Page title for the online therapy demo admin hub"
+  },
+  "onlineTherapyDemoNavTherapists": "Therapists",
+  "@onlineTherapyDemoNavTherapists": {
+    "description": "Navigation label for therapists list in online therapy demo"
+  },
+  "onlineTherapyDemoNavMyAppointments": "My appointments",
+  "@onlineTherapyDemoNavMyAppointments": {
+    "description": "Navigation label for appointments list in online therapy demo client flow"
+  },
+  "onlineTherapyDemoNavAppointments": "Appointments",
+  "@onlineTherapyDemoNavAppointments": {
+    "description": "Navigation label for appointments in online therapy demo therapist flow"
+  },
+  "onlineTherapyDemoNavMessaging": "Messaging",
+  "@onlineTherapyDemoNavMessaging": {
+    "description": "Navigation label for messaging in online therapy demo"
+  },
+  "onlineTherapyDemoNavCall": "Call",
+  "@onlineTherapyDemoNavCall": {
+    "description": "Navigation label for call in online therapy demo"
+  },
+  "onlineTherapyDemoNavControls": "Controls",
+  "@onlineTherapyDemoNavControls": {
+    "description": "Navigation label for controls in online therapy demo"
+  },
+  "onlineTherapyDemoControlsNavTitle": "Controls (network/failure injection)",
+  "@onlineTherapyDemoControlsNavTitle": {
+    "description": "Navigation label for the controls entry on the online therapy demo landing page"
+  },
+  "onlineTherapyDemoNavTherapistVerification": "Therapist verification",
+  "@onlineTherapyDemoNavTherapistVerification": {
+    "description": "Navigation label for therapist verification in online therapy demo admin flow"
+  },
+  "onlineTherapyDemoNavAuditFeed": "Audit feed",
+  "@onlineTherapyDemoNavAuditFeed": {
+    "description": "Navigation label for audit feed in online therapy demo admin flow"
+  },
+  "deleteButtonLabel": "Delete",
+  "@deleteButtonLabel": {
+    "description": "Generic delete button label"
+  },
+  "chatHistoryEmpty": "No past conversations yet.",
+  "@chatHistoryEmpty": {
+    "description": "Message shown when no stored chat history is available"
+  },
+  "chatHistoryConversationTitle": "Conversation {index}",
+  "@chatHistoryConversationTitle": {
+    "description": "Generated title for a conversation in the history list",
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "chatHistoryUpdatedAt": "Updated {timestamp}",
+  "@chatHistoryUpdatedAt": {
+    "description": "Indicates when a conversation in the history was last updated",
+    "placeholders": {
+      "timestamp": {
+        "type": "String"
+      }
+    }
+  },
+  "chartPageTitle": "Bitcoin Price (USD)",
+  "@chartPageTitle": {
+    "description": "Title for the cryptocurrency chart page"
+  },
+  "chartPageDescription": "Closing price over the past 7 days (powered by CoinGecko)",
+  "@chartPageDescription": {
+    "description": "Description text explaining what data the chart represents"
+  },
+  "chartPageError": "Unable to load chart data.",
+  "@chartPageError": {
+    "description": "Error message shown when fetching chart data fails"
+  },
+  "chartPageEmpty": "No chart data available yet.",
+  "@chartPageEmpty": {
+    "description": "Message displayed when there is no chart data to show"
+  },
+  "chartZoomToggleLabel": "Enable pinch zoom",
+  "@chartZoomToggleLabel": {
+    "description": "Toggle label for enabling pinch-to-zoom on the chart"
+  },
+  "chartDataSourceCache": "Cache",
+  "@chartDataSourceCache": {
+    "description": "Chart data source badge when data is from local cache"
+  },
+  "chartDataSourceSupabaseEdge": "Supabase (Edge)",
+  "@chartDataSourceSupabaseEdge": {
+    "description": "Chart data source badge when data is from Supabase Edge Function"
+  },
+  "chartDataSourceSupabaseTables": "Supabase (Tables)",
+  "@chartDataSourceSupabaseTables": {
+    "description": "Chart data source badge when data is from Supabase table fallback"
+  },
+  "chartDataSourceFirebaseCloud": "Firebase (Cloud)",
+  "@chartDataSourceFirebaseCloud": {
+    "description": "Chart data source badge when data is from Firebase Cloud Function"
+  },
+  "chartDataSourceFirebaseFirestore": "Firebase (Firestore)",
+  "@chartDataSourceFirebaseFirestore": {
+    "description": "Chart data source badge when data is from Firebase Firestore fallback"
+  },
+  "chartDataSourceRemote": "Remote",
+  "@chartDataSourceRemote": {
+    "description": "Chart data source badge when data is from direct remote API"
+  },
+  "graphqlSampleTitle": "GraphQL Countries",
+  "@graphqlSampleTitle": {
+    "description": "App bar title for the GraphQL demo page"
+  },
+  "graphqlSampleFilterLabel": "Filter by continent",
+  "@graphqlSampleFilterLabel": {
+    "description": "Label shown above the continent filter control"
+  },
+  "graphqlSampleAllContinents": "All continents",
+  "@graphqlSampleAllContinents": {
+    "description": "Dropdown option that clears the continent filter"
+  },
+  "graphqlSampleErrorTitle": "Something went wrong",
+  "@graphqlSampleErrorTitle": {
+    "description": "Headline shown when the GraphQL request fails"
+  },
+  "graphqlSampleGenericError": "We couldn't load countries right now.",
+  "@graphqlSampleGenericError": {
+    "description": "Fallback error text used when no specific message is available"
+  },
+  "graphqlSampleRetryButton": "Try again",
+  "@graphqlSampleRetryButton": {
+    "description": "Button label for retrying the GraphQL request"
+  },
+  "graphqlSampleEmpty": "No countries matched the selected filters.",
+  "@graphqlSampleEmpty": {
+    "description": "Message shown when the query returns zero countries"
+  },
+  "graphqlSampleCapitalLabel": "Capital",
+  "@graphqlSampleCapitalLabel": {
+    "description": "Label used before the capital city name"
+  },
+  "graphqlSampleCurrencyLabel": "Currency",
+  "@graphqlSampleCurrencyLabel": {
+    "description": "Label used before the currency code"
+  },
+  "graphqlSampleNetworkError": "Network error. Check your connection and try again.",
+  "@graphqlSampleNetworkError": {
+    "description": "Shown when the GraphQL call fails due to connectivity"
+  },
+  "graphqlSampleInvalidRequestError": "The request was rejected. Try a different filter.",
+  "@graphqlSampleInvalidRequestError": {
+    "description": "Shown when the GraphQL endpoint rejects the query"
+  },
+  "graphqlSampleServerError": "The service is unavailable right now. Please try again later.",
+  "@graphqlSampleServerError": {
+    "description": "Shown when the GraphQL endpoint returns a server error"
+  },
+  "graphqlSampleDataError": "We received an unexpected response. Please try again.",
+  "@graphqlSampleDataError": {
+    "description": "Shown when the GraphQL response is malformed or missing data"
+  },
+  "graphqlSampleDataSourceCache": "Cache",
+  "@graphqlSampleDataSourceCache": {
+    "description": "Badge label when GraphQL data is from local cache"
+  },
+  "graphqlSampleDataSourceSupabaseEdge": "Supabase (Edge)",
+  "@graphqlSampleDataSourceSupabaseEdge": {
+    "description": "Badge label when GraphQL data is returned by Supabase Edge Function"
+  },
+  "graphqlSampleDataSourceSupabaseTables": "Supabase (Tables)",
+  "@graphqlSampleDataSourceSupabaseTables": {
+    "description": "Badge label when GraphQL data is read from Supabase tables"
+  },
+  "graphqlSampleDataSourceRemote": "Remote",
+  "@graphqlSampleDataSourceRemote": {
+    "description": "Badge label when GraphQL data is from remote server"
+  },
+  "exampleWebsocketButton": "Open WebSocket demo",
+  "@exampleWebsocketButton": {
+    "description": "Button label that navigates to the WebSocket demo page"
+  },
+  "exampleEventBusDemoButton": "Open Event Bus demo",
+  "@exampleEventBusDemoButton": {
+    "description": "Button label that navigates to the Event Bus pattern demo page"
+  },
+  "exampleNativePlatformShowcaseButton": "Open Native Platform showcase",
+  "@exampleNativePlatformShowcaseButton": {
+    "description": "Button label that navigates to the native platform showcase demo"
+  },
+  "nativePlatformShowcaseTitle": "Native platform showcase",
+  "@nativePlatformShowcaseTitle": {
+    "description": "Title for the native platform showcase demo page"
+  },
+  "nativePlatformShowcaseIntro": "Flutter runs on many platforms. This page calls Swift, Kotlin, and C/C++ from Dart so you can see how non-Dart code fits behind repositories and channels.",
+  "@nativePlatformShowcaseIntro": {
+    "description": "Intro paragraph on the native platform showcase page"
+  },
+  "nativePlatformShowcaseInteropTitle": "Live native interop",
+  "@nativePlatformShowcaseInteropTitle": {
+    "description": "Section title for live Swift, Kotlin, and C/C++ calls"
+  },
+  "nativePlatformShowcaseInteropSubtitle": "Each row is a real call from Dart into host or native code on this device.",
+  "@nativePlatformShowcaseInteropSubtitle": {
+    "description": "Section subtitle explaining live interop demos"
+  },
+  "nativePlatformShowcaseInteropSwiftLabel": "Dart → Swift (MethodChannel)",
+  "@nativePlatformShowcaseInteropSwiftLabel": {
+    "description": "Label for Swift interop demo row"
+  },
+  "nativePlatformShowcaseInteropKotlinLabel": "Dart → Kotlin (MethodChannel)",
+  "@nativePlatformShowcaseInteropKotlinLabel": {
+    "description": "Label for Kotlin interop demo row"
+  },
+  "nativePlatformShowcaseInteropCppLabel": "Dart → C/C++ (FFI)",
+  "@nativePlatformShowcaseInteropCppLabel": {
+    "description": "Label for C/C++ FFI demo row"
+  },
+  "nativePlatformShowcaseInteropStatusSuccess": "Success",
+  "@nativePlatformShowcaseInteropStatusSuccess": {
+    "description": "Status label when a native interop call succeeds"
+  },
+  "nativePlatformShowcaseInteropStatusUnavailable": "Unavailable on this platform",
+  "@nativePlatformShowcaseInteropStatusUnavailable": {
+    "description": "Status label when a native interop bridge is not supported on the current platform"
+  },
+  "nativePlatformShowcaseInteropStatusFailed": "Call failed",
+  "@nativePlatformShowcaseInteropStatusFailed": {
+    "description": "Status label when a native interop call throws or returns an error"
+  },
+  "nativePlatformShowcaseRuntimePlatformLabel": "Runtime platform",
+  "@nativePlatformShowcaseRuntimePlatformLabel": {
+    "description": "Label for detected runtime platform in summary card"
+  },
+  "nativePlatformShowcaseUiFamilyLabel": "UI family",
+  "@nativePlatformShowcaseUiFamilyLabel": {
+    "description": "Label for adaptive UI family in summary card"
+  },
+  "nativePlatformShowcaseUiCupertino": "Cupertino",
+  "@nativePlatformShowcaseUiCupertino": {
+    "description": "Cupertino UI family label"
+  },
+  "nativePlatformShowcaseUiMaterial": "Material",
+  "@nativePlatformShowcaseUiMaterial": {
+    "description": "Material UI family label"
+  },
+  "nativePlatformShowcasePlatformAndroid": "Android",
+  "@nativePlatformShowcasePlatformAndroid": {
+    "description": "Android platform label in native platform showcase"
+  },
+  "nativePlatformShowcasePlatformIos": "iOS",
+  "@nativePlatformShowcasePlatformIos": {
+    "description": "iOS platform label in native platform showcase"
+  },
+  "nativePlatformShowcasePlatformMacos": "macOS",
+  "@nativePlatformShowcasePlatformMacos": {
+    "description": "macOS platform label in native platform showcase"
+  },
+  "nativePlatformShowcasePlatformWindows": "Windows",
+  "@nativePlatformShowcasePlatformWindows": {
+    "description": "Windows platform label in native platform showcase"
+  },
+  "nativePlatformShowcasePlatformLinux": "Linux",
+  "@nativePlatformShowcasePlatformLinux": {
+    "description": "Linux platform label in native platform showcase"
+  },
+  "nativePlatformShowcasePlatformWeb": "Web",
+  "@nativePlatformShowcasePlatformWeb": {
+    "description": "Web platform label in native platform showcase"
+  },
+  "nativePlatformShowcaseCapabilityNativeViewEmbeddingTitle": "Native view embedding",
+  "@nativePlatformShowcaseCapabilityNativeViewEmbeddingTitle": {
+    "description": "Title for native view embedding capability card"
+  },
+  "nativePlatformShowcaseCapabilityNativeViewEmbeddingSummary": "Embed native UI surfaces inside Flutter layouts when widgets are not enough.",
+  "@nativePlatformShowcaseCapabilityNativeViewEmbeddingSummary": {
+    "description": "Summary for native view embedding capability card"
+  },
+  "nativePlatformShowcaseCapabilityPlatformPackageManagerTitle": "Platform packaging",
+  "@nativePlatformShowcaseCapabilityPlatformPackageManagerTitle": {
+    "description": "Title for platform packaging capability card"
+  },
+  "nativePlatformShowcaseCapabilityPlatformPackageManagerSummary": "Ship and update platform packages alongside the Flutter bundle.",
+  "@nativePlatformShowcaseCapabilityPlatformPackageManagerSummary": {
+    "description": "Summary for platform packaging capability card"
+  },
+  "nativePlatformShowcaseCapabilityNativeCodeInteropTitle": "Native code interop",
+  "@nativePlatformShowcaseCapabilityNativeCodeInteropTitle": {
+    "description": "Title for native code interop capability card"
+  },
+  "nativePlatformShowcaseCapabilityNativeCodeInteropSummary": "Call platform languages behind repositories and platform channels.",
+  "@nativePlatformShowcaseCapabilityNativeCodeInteropSummary": {
+    "description": "Summary for native code interop capability card"
+  },
+  "nativePlatformShowcaseCapabilityLowLevelGraphicsTitle": "Low-level graphics",
+  "@nativePlatformShowcaseCapabilityLowLevelGraphicsTitle": {
+    "description": "Title for low-level graphics capability card"
+  },
+  "nativePlatformShowcaseCapabilityLowLevelGraphicsSummary": "Reach GPU-backed APIs when Flutter's canvas layer needs a boost.",
+  "@nativePlatformShowcaseCapabilityLowLevelGraphicsSummary": {
+    "description": "Summary for low-level graphics capability card"
+  },
+  "nativePlatformShowcaseCapabilityAdaptiveGesturesTitle": "Adaptive gestures",
+  "@nativePlatformShowcaseCapabilityAdaptiveGesturesTitle": {
+    "description": "Title for adaptive gestures capability card"
+  },
+  "nativePlatformShowcaseCapabilityAdaptiveGesturesSummary": "Tune motion, haptics, and navigation to each platform's expectations.",
+  "@nativePlatformShowcaseCapabilityAdaptiveGesturesSummary": {
+    "description": "Summary for adaptive gestures capability card"
+  },
+  "nativePlatformShowcaseLesson1Title": "Compose, don't replace",
+  "@nativePlatformShowcaseLesson1Title": {
+    "description": "Title for native platform showcase lesson 1"
+  },
+  "nativePlatformShowcaseLesson1Body": "Flutter can integrate with native platform views instead of replacing them.",
+  "@nativePlatformShowcaseLesson1Body": {
+    "description": "Body for native platform showcase lesson 1"
+  },
+  "nativePlatformShowcaseLesson2Title": "Decouple design systems",
+  "@nativePlatformShowcaseLesson2Title": {
+    "description": "Title for native platform showcase lesson 2"
+  },
+  "nativePlatformShowcaseLesson2Body": "Design systems should be decoupled from core app logic.",
+  "@nativePlatformShowcaseLesson2Body": {
+    "description": "Body for native platform showcase lesson 2"
+  },
+  "nativePlatformShowcaseLesson3Title": "Isolate platform behavior",
+  "@nativePlatformShowcaseLesson3Title": {
+    "description": "Title for native platform showcase lesson 3"
+  },
+  "nativePlatformShowcaseLesson3Body": "Platform-specific behaviour should be isolated, not scattered across widgets.",
+  "@nativePlatformShowcaseLesson3Body": {
+    "description": "Body for native platform showcase lesson 3"
+  },
+  "nativePlatformShowcaseLesson4Title": "Abstract native interop",
+  "@nativePlatformShowcaseLesson4Title": {
+    "description": "Title for native platform showcase lesson 4"
+  },
+  "nativePlatformShowcaseLesson4Body": "Native interop should sit behind abstractions so the app remains testable.",
+  "@nativePlatformShowcaseLesson4Body": {
+    "description": "Body for native platform showcase lesson 4"
+  },
+  "nativePlatformShowcaseLoadError": "Could not load platform showcase data.",
+  "@nativePlatformShowcaseLoadError": {
+    "description": "Error message when showcase repository load fails"
+  },
+  "nativePlatformShowcaseRetry": "Try again",
+  "@nativePlatformShowcaseRetry": {
+    "description": "Retry button on native platform showcase error state"
+  },
+  "nativePlatformShowcaseTelemetryTitle": "Native telemetry stream",
+  "@nativePlatformShowcaseTelemetryTitle": {
+    "description": "Title for the EventChannel telemetry demo section"
+  },
+  "nativePlatformShowcaseTelemetrySubtitle": "High-frequency native samples are aggregated off the main thread and delivered as bounded EventChannel events.",
+  "@nativePlatformShowcaseTelemetrySubtitle": {
+    "description": "Subtitle explaining the telemetry EventChannel demo"
+  },
+  "nativePlatformShowcaseTelemetryWaiting": "Waiting for native telemetry…",
+  "@nativePlatformShowcaseTelemetryWaiting": {
+    "description": "Shown before the first telemetry snapshot arrives"
+  },
+  "nativePlatformShowcaseTelemetryUnavailable": "Native telemetry stream unavailable on this platform.",
+  "@nativePlatformShowcaseTelemetryUnavailable": {
+    "description": "Shown when EventChannel telemetry is not supported"
+  },
+  "nativePlatformShowcaseTelemetryFailed": "Native telemetry stream failed.",
+  "@nativePlatformShowcaseTelemetryFailed": {
+    "description": "Fallback error when telemetry stream fails without a message"
+  },
+  "nativePlatformShowcaseTelemetrySourceRateLabel": "Source rate",
+  "@nativePlatformShowcaseTelemetrySourceRateLabel": {
+    "description": "Label for native source sample rate"
+  },
+  "nativePlatformShowcaseTelemetryDeliveredRateLabel": "Delivered rate",
+  "@nativePlatformShowcaseTelemetryDeliveredRateLabel": {
+    "description": "Label for Flutter delivery rate"
+  },
+  "nativePlatformShowcaseTelemetrySampleCountLabel": "Samples per event",
+  "@nativePlatformShowcaseTelemetrySampleCountLabel": {
+    "description": "Label for aggregated sample count"
+  },
+  "nativePlatformShowcaseTelemetryDroppedCountLabel": "Dropped samples",
+  "@nativePlatformShowcaseTelemetryDroppedCountLabel": {
+    "description": "Label for filtered/dropped sample count"
+  },
+  "nativePlatformShowcaseTelemetryAverageValueLabel": "Latest average",
+  "@nativePlatformShowcaseTelemetryAverageValueLabel": {
+    "description": "Label for latest aggregate average value"
+  },
+  "nativePlatformShowcaseTelemetryRateValue": "{rate} Hz",
+  "@nativePlatformShowcaseTelemetryRateValue": {
+    "description": "Formats a telemetry rate in hertz",
+    "placeholders": {
+      "rate": {
+        "type": "int"
+      }
+    }
+  },
+  "nativePlatformShowcasePlatformViewTitle": "Native platform view",
+  "@nativePlatformShowcasePlatformViewTitle": {
+    "description": "Title for the live PlatformView banner section"
+  },
+  "nativePlatformShowcasePlatformViewBody": "This banner is a real UiKitView or AndroidView hosted by custom Swift/Kotlin factories.",
+  "@nativePlatformShowcasePlatformViewBody": {
+    "description": "Explains the live PlatformView demo"
+  },
+  "nativePlatformShowcasePlatformViewUnavailable": "Native platform view embedding is available on iOS and Android devices.",
+  "@nativePlatformShowcasePlatformViewUnavailable": {
+    "description": "Placeholder when PlatformView is not supported"
+  },
+  "nativePlatformShowcaseActionsTitle": "Native actions",
+  "@nativePlatformShowcaseActionsTitle": {
+    "description": "Title for haptic and share action controls"
+  },
+  "nativePlatformShowcaseActionsSubtitle": "Call host MethodChannel commands for haptics and the system share sheet.",
+  "@nativePlatformShowcaseActionsSubtitle": {
+    "description": "Subtitle for haptic and share actions"
+  },
+  "nativePlatformShowcaseHapticButton": "Trigger haptic",
+  "@nativePlatformShowcaseHapticButton": {
+    "description": "Button that triggers native haptic feedback"
+  },
+  "nativePlatformShowcaseShareButton": "Share demo text",
+  "@nativePlatformShowcaseShareButton": {
+    "description": "Button that opens the system share sheet"
+  },
+  "nativePlatformShowcaseShareDemoText": "Hello from Flutter native platform showcase",
+  "@nativePlatformShowcaseShareDemoText": {
+    "description": "Frozen text payload shared via the native share sheet"
+  },
+  "nativePlatformShowcaseActionSuccess": "Success",
+  "@nativePlatformShowcaseActionSuccess": {
+    "description": "Status label for a successful native action"
+  },
+  "nativePlatformShowcaseActionFailed": "Failed",
+  "@nativePlatformShowcaseActionFailed": {
+    "description": "Status label for a failed native action"
+  },
+  "nativePlatformShowcaseActionUnavailable": "Unavailable",
+  "@nativePlatformShowcaseActionUnavailable": {
+    "description": "Status label when a native action is unavailable"
+  },
+  "nativePlatformShowcaseLastActionLabel": "Last action",
+  "@nativePlatformShowcaseLastActionLabel": {
+    "description": "Fallback label for the last native action result"
+  },
+  "nativeSecurityShowcaseSectionTitle": "Native security",
+  "@nativeSecurityShowcaseSectionTitle": {
+    "description": "Title of the native security showcase section"
+  },
+  "nativeSecurityShowcaseSectionSubtitle": "Live crypto, secure storage, and attestation calls into Android Keystore / biometrics and iOS CryptoKit / Keychain / Secure Enclave. Only status, reason codes, and counts ever reach Dart.",
+  "@nativeSecurityShowcaseSectionSubtitle": {
+    "description": "Subtitle explaining the native security showcase section"
+  },
+  "nativeSecurityCardCryptoTitle": "Native crypto",
+  "@nativeSecurityCardCryptoTitle": {
+    "description": "Title of the native crypto card"
+  },
+  "nativeSecurityCardCryptoDescription": "P-256 keys use Secure Enclave or Android Keystore when available; AES-GCM key residency is shown per device.",
+  "@nativeSecurityCardCryptoDescription": {
+    "description": "Description of the native crypto card"
+  },
+  "nativeSecurityRunP256Label": "Run P-256 sign/verify",
+  "@nativeSecurityRunP256Label": {
+    "description": "Button label to run the P-256 sign/verify operation"
+  },
+  "nativeSecurityRunAesLabel": "Run AES-GCM round trip",
+  "@nativeSecurityRunAesLabel": {
+    "description": "Button label to run the AES-GCM round trip operation"
+  },
+  "nativeSecurityCardCertificateTitle": "Certificate pinning policy",
+  "@nativeSecurityCardCertificateTitle": {
+    "description": "Title of the certificate pinning policy card"
+  },
+  "nativeSecurityCardCertificateDescription": "Summary of the app's configured TLS/SPKI pin policy. Pins themselves are never shown.",
+  "@nativeSecurityCardCertificateDescription": {
+    "description": "Description of the certificate pinning policy card"
+  },
+  "nativeSecurityCertificateModeLabel": "Mode",
+  "@nativeSecurityCertificateModeLabel": {
+    "description": "Label for the certificate pinning mode row"
+  },
+  "nativeSecurityCertificatePinHashLabel": "Pin hash kind",
+  "@nativeSecurityCertificatePinHashLabel": {
+    "description": "Label for the certificate pin hash kind row"
+  },
+  "nativeSecurityCertificateHostCountLabel": "Configured hosts",
+  "@nativeSecurityCertificateHostCountLabel": {
+    "description": "Label for the configured host count row"
+  },
+  "nativeSecurityCertificatePrimaryPinCountLabel": "Configured pins",
+  "@nativeSecurityCertificatePrimaryPinCountLabel": {
+    "description": "Label for the configured pin count row"
+  },
+  "nativeSecurityCertificateBackupPinCountLabel": "Backup pins",
+  "@nativeSecurityCertificateBackupPinCountLabel": {
+    "description": "Label for the backup pin count row"
+  },
+  "nativeSecurityOpenCertificateDemoLabel": "Open mutable pin demo",
+  "@nativeSecurityOpenCertificateDemoLabel": {
+    "description": "Button label to open the certificate pinning demo route"
+  },
+  "nativeSecurityCertificateMutableDemoUnavailable": "Mutable demo unavailable in this build.",
+  "@nativeSecurityCertificateMutableDemoUnavailable": {
+    "description": "Shown instead of the open-demo button in release/prod builds"
+  },
+  "nativeSecurityCardStorageTitle": "Secure storage lifecycle",
+  "@nativeSecurityCardStorageTitle": {
+    "description": "Title of the secure storage lifecycle card"
+  },
+  "nativeSecurityCardStorageDescription": "Writes, reads back, and deletes a sentinel value from Keystore/Keychain-backed storage. The value itself is never logged or shown.",
+  "@nativeSecurityCardStorageDescription": {
+    "description": "Description of the secure storage lifecycle card"
+  },
+  "nativeSecurityRunStorageLabel": "Run storage lifecycle",
+  "@nativeSecurityRunStorageLabel": {
+    "description": "Button label to run the secure storage lifecycle operation"
+  },
+  "nativeSecurityCardAppCheckTitle": "App Check attestation",
+  "@nativeSecurityCardAppCheckTitle": {
+    "description": "Title of the App Check attestation card"
+  },
+  "nativeSecurityCardAppCheckDescription": "Checks whether a cached Firebase App Check token is obtainable. Until providers are registered in Firebase Console, this probe reports setup needed — that is expected.",
+  "@nativeSecurityCardAppCheckDescription": {
+    "description": "Description of the App Check attestation card"
+  },
+  "nativeSecurityAppCheckDisclaimer": "The token itself is never shown or stored. Console registration is a separate Follow-up step and is not required for the other security cards.",
+  "@nativeSecurityAppCheckDisclaimer": {
+    "description": "Disclaimer clarifying App Check token is never displayed"
+  },
+  "nativeSecurityRunAppCheckLabel": "Probe App Check token",
+  "@nativeSecurityRunAppCheckLabel": {
+    "description": "Button label to probe the cached App Check token"
+  },
+  "nativeSecurityAppCheckIdleHint": "If Firebase Console App Check registration is still pending, the result will say setup needed. That is normal for this demo.",
+  "@nativeSecurityAppCheckIdleHint": {
+    "description": "Pre-run hint that missing Console registration is expected"
+  },
+  "nativeSecurityAppCheckStatusSetupNeeded": "Setup needed",
+  "@nativeSecurityAppCheckStatusSetupNeeded": {
+    "description": "Friendly status label when App Check has no cached token yet"
+  },
+  "nativeSecurityAppCheckSetupGuidance": "Register App Check providers in Firebase Console (Debug for local builds; Play Integrity on Android and App Attest on iOS for release), rebuild the app, then probe again. Other native security cards do not depend on this step.",
+  "@nativeSecurityAppCheckSetupGuidance": {
+    "description": "Guidance shown when App Check is not configured or token is null"
+  },
+  "nativeSecurityAppCheckErrorGuidance": "Attestation failed on this device. If Console registration is still unfinished, complete provider setup and retry. Token material is never shown.",
+  "@nativeSecurityAppCheckErrorGuidance": {
+    "description": "Guidance shown when App Check probe throws or fails"
+  },
+  "nativeSecurityAppCheckIssuedDetail": "Cached token obtainable (configured provider: {provider}). Token material is never shown.",
+  "@nativeSecurityAppCheckIssuedDetail": {
+    "description": "Success detail for App Check probe including allowlisted provider label",
+    "placeholders": {
+      "provider": {
+        "type": "String",
+        "example": "debug"
+      }
+    }
+  },
+  "nativeSecurityCardBiometricTitle": "Biometric protected operation",
+  "@nativeSecurityCardBiometricTitle": {
+    "description": "Title of the biometric protected operation card"
+  },
+  "nativeSecurityCardBiometricDescription": "Runs a small crypto operation gated behind a biometric-strong prompt tied to a hardware-backed key.",
+  "@nativeSecurityCardBiometricDescription": {
+    "description": "Description of the biometric protected operation card"
+  },
+  "nativeSecurityRunBiometricLabel": "Run biometric operation",
+  "@nativeSecurityRunBiometricLabel": {
+    "description": "Button label to run the biometric protected operation"
+  },
+  "nativeSecurityOutcomeIdle": "Not run yet",
+  "@nativeSecurityOutcomeIdle": {
+    "description": "Shown before a native security card has been run"
+  },
+  "nativeSecurityStatusSuccess": "Success",
+  "@nativeSecurityStatusSuccess": {
+    "description": "Native security outcome status: success"
+  },
+  "nativeSecurityStatusUnavailable": "Unavailable",
+  "@nativeSecurityStatusUnavailable": {
+    "description": "Native security outcome status: unavailable"
+  },
+  "nativeSecurityStatusDenied": "Denied",
+  "@nativeSecurityStatusDenied": {
+    "description": "Native security outcome status: denied"
+  },
+  "nativeSecurityStatusFailed": "Failed",
+  "@nativeSecurityStatusFailed": {
+    "description": "Native security outcome status: failed"
+  },
+  "nativeSecurityReasonOk": "Completed on-device.",
+  "@nativeSecurityReasonOk": {
+    "description": "Native security reason when the operation completed successfully"
+  },
+  "nativeSecurityReasonMobileOnly": "Available on iOS and Android only.",
+  "@nativeSecurityReasonMobileOnly": {
+    "description": "Native security reason when feature is mobile-only"
+  },
+  "nativeSecurityReasonMissingPlugin": "Native handler is not registered on this build.",
+  "@nativeSecurityReasonMissingPlugin": {
+    "description": "Native security reason when the platform plugin is missing"
+  },
+  "nativeSecurityReasonTimeout": "Native call timed out.",
+  "@nativeSecurityReasonTimeout": {
+    "description": "Native security reason when the platform call times out"
+  },
+  "nativeSecurityReasonMalformedReply": "Native reply was malformed.",
+  "@nativeSecurityReasonMalformedReply": {
+    "description": "Native security reason when the platform reply is malformed"
+  },
+  "nativeSecurityReasonPlatformError": "Native platform call failed.",
+  "@nativeSecurityReasonPlatformError": {
+    "description": "Native security reason for a generic platform error"
+  },
+  "nativeSecurityReasonSecureEnclaveUnavailable": "Secure Enclave unavailable on this device.",
+  "@nativeSecurityReasonSecureEnclaveUnavailable": {
+    "description": "Native security reason when Secure Enclave is unavailable"
+  },
+  "nativeSecurityReasonKeystoreUnavailable": "Android Keystore could not create a key.",
+  "@nativeSecurityReasonKeystoreUnavailable": {
+    "description": "Native security reason when Android Keystore is unavailable"
+  },
+  "nativeSecurityReasonBiometricNotEnrolled": "No biometrics enrolled on this device.",
+  "@nativeSecurityReasonBiometricNotEnrolled": {
+    "description": "Native security reason when no biometrics are enrolled"
+  },
+  "nativeSecurityReasonBiometricLockout": "Biometric sensor is temporarily locked out.",
+  "@nativeSecurityReasonBiometricLockout": {
+    "description": "Native security reason when biometrics are locked out"
+  },
+  "nativeSecurityReasonBiometricCanceled": "Biometric prompt was canceled.",
+  "@nativeSecurityReasonBiometricCanceled": {
+    "description": "Native security reason when the biometric prompt is canceled"
+  },
+  "nativeSecurityReasonBiometricUnsupported": "Biometric hardware unsupported on this device.",
+  "@nativeSecurityReasonBiometricUnsupported": {
+    "description": "Native security reason when biometric hardware is unsupported"
+  },
+  "nativeSecurityReasonConcurrentPrompt": "Another biometric prompt is already active.",
+  "@nativeSecurityReasonConcurrentPrompt": {
+    "description": "Native security reason when another biometric prompt is active"
+  },
+  "nativeSecurityReasonNotConfiguredOrTokenNull": "No App Check token yet — Firebase Console registration is still pending.",
+  "@nativeSecurityReasonNotConfiguredOrTokenNull": {
+    "description": "Native security reason when App Check is not configured or token is null"
+  },
+  "nativeSecurityReasonAppCheckError": "App Check attestation failed.",
+  "@nativeSecurityReasonAppCheckError": {
+    "description": "Native security reason when App Check attestation fails"
+  },
+  "eventBusDemoTitle": "Event Bus demo",
+  "@eventBusDemoTitle": {
+    "description": "Title for the Event Bus pattern interactive demo"
+  },
+  "eventBusDemoIntro": "Simulates decoupled communication: the login panel fires events; home and notification panels listen without referencing each other. Use Event Bus sparingly for app-wide signals — keep screen state in Cubit/BLoC.",
+  "@eventBusDemoIntro": {
+    "description": "Intro text on the Event Bus demo explaining the pattern"
+  },
+  "eventBusDemoLoginPanelTitle": "Login screen (publisher)",
+  "@eventBusDemoLoginPanelTitle": {
+    "description": "Card title for the login publisher panel in Event Bus demo"
+  },
+  "eventBusDemoHomePanelTitle": "Home screen (listener)",
+  "@eventBusDemoHomePanelTitle": {
+    "description": "Card title for the home listener panel in Event Bus demo"
+  },
+  "eventBusDemoNotificationPanelTitle": "Notification service (listener)",
+  "@eventBusDemoNotificationPanelTitle": {
+    "description": "Card title for the notification listener panel in Event Bus demo"
+  },
+  "eventBusDemoUserIdLabel": "User ID",
+  "@eventBusDemoUserIdLabel": {
+    "description": "Label for user id text field in Event Bus demo"
+  },
+  "eventBusDemoLoginButton": "Fire UserLoggedInEvent",
+  "@eventBusDemoLoginButton": {
+    "description": "Button that publishes a login event on the demo bus"
+  },
+  "eventBusDemoLogoutButton": "Fire UserLoggedOutEvent",
+  "@eventBusDemoLogoutButton": {
+    "description": "Button that publishes a logout event on the demo bus"
+  },
+  "eventBusDemoHomeWaiting": "Waiting for UserLoggedInEvent…",
+  "@eventBusDemoHomeWaiting": {
+    "description": "Home listener idle state in Event Bus demo"
+  },
+  "eventBusDemoHomeActive": "User {userId} is active. Home refreshed {count} time(s).",
+  "@eventBusDemoHomeActive": {
+    "description": "Home listener state after login events",
+    "placeholders": {
+      "userId": {
+        "type": "String",
+        "example": "101"
+      },
+      "count": {
+        "type": "int",
+        "example": "1"
+      }
+    }
+  },
+  "eventBusDemoNotificationIdle": "Push channel idle.",
+  "@eventBusDemoNotificationIdle": {
+    "description": "Notification listener idle state in Event Bus demo"
+  },
+  "eventBusDemoNotificationConnected": "Push connected for user {userId}.",
+  "@eventBusDemoNotificationConnected": {
+    "description": "Notification listener state after login event",
+    "placeholders": {
+      "userId": {
+        "type": "String",
+        "example": "101"
+      }
+    }
+  },
+  "eventBusDemoGuidance": "Good fits: analytics, toasts, loose module hooks. Avoid: primary UI state and business flows — use Cubit/BLoC instead. Always cancel stream subscriptions in dispose().",
+  "@eventBusDemoGuidance": {
+    "description": "Footer guidance on when to use Event Bus vs state management"
+  },
+  "exampleGoogleMapsButton": "Open Google/Apple Maps demo",
+  "@exampleGoogleMapsButton": {
+    "description": "Button label that navigates to the Google/Apple Maps sample page"
+  },
+  "exampleNativeBatteryLabel": "Battery level: {percent}%",
+  "@exampleNativeBatteryLabel": {
+    "description": "Label showing the battery level returned from the native platform",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "websocketDemoTitle": "WebSocket demo",
+  "@websocketDemoTitle": {
+    "description": "Title for the WebSocket demonstration page"
+  },
+  "websocketDemoWebUnsupported": "The WebSocket demo isn't available on web builds yet.",
+  "@websocketDemoWebUnsupported": {
+    "description": "Message shown when the WebSocket demo is opened on the web platform"
+  },
+  "websocketReconnectTooltip": "Reconnect",
+  "@websocketReconnectTooltip": {
+    "description": "Tooltip for the reconnect icon button in the WebSocket demo"
+  },
+  "websocketEmptyState": "No messages yet. Send a message to get started.",
+  "@websocketEmptyState": {
+    "description": "Empty state text when no WebSocket messages have been exchanged"
+  },
+  "websocketMessageHint": "Type a message",
+  "@websocketMessageHint": {
+    "description": "Placeholder text for the WebSocket message input"
+  },
+  "websocketSendButton": "Send",
+  "@websocketSendButton": {
+    "description": "Label for the button that sends a WebSocket message"
+  },
+  "websocketStatusConnected": "Connected to {endpoint}",
+  "@websocketStatusConnected": {
+    "description": "Status label shown when the WebSocket connection is established",
+    "placeholders": {
+      "endpoint": {
+        "type": "String"
+      }
+    }
+  },
+  "websocketStatusConnecting": "Connecting to {endpoint}...",
+  "@websocketStatusConnecting": {
+    "description": "Status label shown while establishing the WebSocket connection",
+    "placeholders": {
+      "endpoint": {
+        "type": "String"
+      }
+    }
+  },
+  "websocketErrorLabel": "WebSocket error: {error}",
+  "@websocketErrorLabel": {
+    "description": "Error message shown when the WebSocket connection fails",
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "googleMapsPageTitle": "Maps demo",
+  "@googleMapsPageTitle": {
+    "description": "Title for the Google Maps sample page"
+  },
+  "googleMapsPageGenericError": "We couldn't load map data right now.",
+  "@googleMapsPageGenericError": {
+    "description": "Fallback error message shown when the Google Maps sample fails to load"
+  },
+  "googleMapsPageControlsHeading": "Map controls",
+  "@googleMapsPageControlsHeading": {
+    "description": "Section title for the map interaction controls"
+  },
+  "googleMapsPageMapTypeNormal": "Show standard map",
+  "@googleMapsPageMapTypeNormal": {
+    "description": "Button label that switches the map back to the normal style"
+  },
+  "googleMapsPageMapTypeHybrid": "Show hybrid map",
+  "@googleMapsPageMapTypeHybrid": {
+    "description": "Button label that switches the map to the hybrid style"
+  },
+  "googleMapsPageTrafficToggle": "Show real-time traffic",
+  "@googleMapsPageTrafficToggle": {
+    "description": "Toggle label for enabling traffic overlays on the map"
+  },
+  "googleMapsPageApiKeyHelp": "Add your Google Maps API keys to the native projects to see live tiles.",
+  "@googleMapsPageApiKeyHelp": {
+    "description": "Helper text reminding developers to configure API keys for the Google Maps demo"
+  },
+  "googleMapsPageEmptyLocations": "No locations to display yet.",
+  "@googleMapsPageEmptyLocations": {
+    "description": "Message shown when there are no sample map locations"
+  },
+  "googleMapsPageLocationsHeading": "Featured locations",
+  "@googleMapsPageLocationsHeading": {
+    "description": "Heading displayed above the list of sample map locations"
+  },
+  "googleMapsPageFocusButton": "Focus",
+  "@googleMapsPageFocusButton": {
+    "description": "Button label that re-centres the map on a selected location"
+  },
+  "googleMapsPageSelectedBadge": "Selected",
+  "@googleMapsPageSelectedBadge": {
+    "description": "Badge text shown next to the currently selected location"
+  },
+  "googleMapsPageMissingKeyTitle": "Add a Google Maps API key",
+  "@googleMapsPageMissingKeyTitle": {
+    "description": "Headline shown when no Google Maps API key is configured"
+  },
+  "googleMapsPageMissingKeyDescription": "Update the platform projects with valid Google Maps API keys to use this demo.",
+  "@googleMapsPageMissingKeyDescription": {
+    "description": "Helper text prompting developers to configure Google Maps keys"
+  },
+  "googleMapsPageUnsupportedDescription": "The Google Maps demo is only available on Android and iOS builds.",
+  "@googleMapsPageUnsupportedDescription": {
+    "description": "Message shown when the Google Maps demo is opened on an unsupported platform"
+  },
+  "syncStatusOfflineTitle": "You're offline",
+  "@syncStatusOfflineTitle": {
+    "description": "Title displayed when device is offline"
+  },
+  "syncStatusOfflineMessage": "We will sync {pendingCount, plural, =0 {your changes} one {# change} other {# changes}} once you're back online.",
+  "@syncStatusOfflineMessage": {
+    "description": "Explains queued sync while offline",
+    "placeholders": {
+      "pendingCount": {
+        "type": "int"
+      }
+    }
+  },
+  "syncStatusSyncingTitle": "Syncing changes",
+  "@syncStatusSyncingTitle": {
+    "description": "Title when sync is in progress"
+  },
+  "syncStatusSyncingMessage": "{pendingCount, plural, =0 {Wrapping up your latest updates.} one {Syncing # change…} other {Syncing # changes…}}",
+  "@syncStatusSyncingMessage": {
+    "description": "Message when sync is running",
+    "placeholders": {
+      "pendingCount": {
+        "type": "int"
+      }
+    }
+  },
+  "syncStatusPendingTitle": "Changes queued",
+  "@syncStatusPendingTitle": {
+    "description": "Title when changes are still pending"
+  },
+  "syncStatusPendingMessage": "{pendingCount, plural, one {# change waiting to sync.} other {# changes waiting to sync.}}",
+  "@syncStatusPendingMessage": {
+    "description": "Message describing pending operations",
+    "placeholders": {
+      "pendingCount": {
+        "type": "int"
+      }
+    }
+  },
+  "syncStatusDegradedTitle": "Sync issues detected",
+  "@syncStatusDegradedTitle": {
+    "description": "Title shown when background sync enters a degraded state"
+  },
+  "syncStatusDegradedMessage": "Some data may not be synced. Tap retry to attempt synchronization.",
+  "@syncStatusDegradedMessage": {
+    "description": "Message shown when background sync is degraded and the user can retry"
+  },
+  "backendDisabledTitle": "Backend disabled",
+  "@backendDisabledTitle": {
+    "description": "Title for banner shown when Firebase/Supabase is not configured on web builds"
+  },
+  "backendDisabledMessage": "Running in web no-backend mode. Firebase/Supabase not configured.",
+  "@backendDisabledMessage": {
+    "description": "Body text for banner shown when Firebase/Supabase is not configured on web builds"
+  },
+  "syncStatusSyncNowButton": "Sync now",
+  "@syncStatusSyncNowButton": {
+    "description": "Button label to trigger manual syncing of pending changes."
+  },
+  "counterLastSynced": "Last synced: {timestamp}",
+  "@counterLastSynced": {
+    "description": "Label showing the last time the counter synced",
+    "placeholders": {
+      "timestamp": {}
+    }
+  },
+  "counterChangeId": "Change ID: {changeId}",
+  "@counterChangeId": {
+    "description": "Label showing the last change id used for sync",
+    "placeholders": {
+      "changeId": {}
+    }
+  },
+  "syncQueueInspectorButton": "View sync queue",
+  "@syncQueueInspectorButton": {
+    "description": "Button label for opening the sync queue inspector"
+  },
+  "syncQueueInspectorEmpty": "No pending operations.",
+  "@syncQueueInspectorEmpty": {
+    "description": "Shown when inspector has no items"
+  },
+  "syncQueueInspectorTitle": "Pending Sync Operations",
+  "@syncQueueInspectorTitle": {
+    "description": "Title for the sync queue inspector sheet"
+  },
+  "syncQueueInspectorOperation": "Entity: {entity}, attempts: {attempts}",
+  "@syncQueueInspectorOperation": {
+    "description": "Describes a pending operation",
+    "placeholders": {
+      "entity": {
+        "type": "String"
+      },
+      "attempts": {
+        "type": "int"
+      }
+    }
+  },
+  "exampleTodoListButton": "Todo List Demo",
+  "@exampleTodoListButton": {
+    "description": "Button label for opening the todo list demo"
+  },
+  "exampleChatListButton": "Chat List Demo",
+  "@exampleChatListButton": {
+    "description": "Button label for opening the chat list demo"
+  },
+  "exampleSearchDemoButton": "Search Demo",
+  "@exampleSearchDemoButton": {
+    "description": "Button label for opening the search demo"
+  },
+  "exampleProfileButton": "Profile Demo",
+  "@exampleProfileButton": {
+    "description": "Button label for opening the profile demo"
+  },
+  "exampleRegisterButton": "Register Demo",
+  "@exampleRegisterButton": {
+    "description": "Button label for opening the register demo"
+  },
+  "exampleLoggedOutButton": "Logged Out Demo",
+  "@exampleLoggedOutButton": {
+    "description": "Button label for opening the logged out demo"
+  },
+  "exampleLibraryDemoButton": "Library Demo",
+  "@exampleLibraryDemoButton": {
+    "description": "Button label for opening the library demo"
+  },
+  "libraryDemoPageTitle": "Library Demo",
+  "@libraryDemoPageTitle": {
+    "description": "Title for the library demo page"
+  },
+  "libraryDemoBrandName": "Epoch",
+  "@libraryDemoBrandName": {
+    "description": "Brand wordmark shown on the library demo page"
+  },
+  "libraryDemoPanelTitle": "Library",
+  "@libraryDemoPanelTitle": {
+    "description": "Title for the library panel section"
+  },
+  "libraryDemoSearchHint": "Search your library",
+  "@libraryDemoSearchHint": {
+    "description": "Hint text for the library search field"
+  },
+  "libraryDemoCategoryScapes": "Scapes",
+  "@libraryDemoCategoryScapes": {
+    "description": "Label for the Scapes category"
+  },
+  "libraryDemoCategoryPacks": "Packs",
+  "@libraryDemoCategoryPacks": {
+    "description": "Label for the Packs category"
+  },
+  "libraryDemoAssetsTitle": "All Assets",
+  "@libraryDemoAssetsTitle": {
+    "description": "Heading for the assets list section"
+  },
+  "libraryDemoAssetName": "Asset Name",
+  "@libraryDemoAssetName": {
+    "description": "Placeholder asset name shown in the demo list"
+  },
+  "libraryDemoAssetTypeObject": "Object",
+  "@libraryDemoAssetTypeObject": {
+    "description": "Label for object asset type"
+  },
+  "libraryDemoAssetTypeImage": "Image",
+  "@libraryDemoAssetTypeImage": {
+    "description": "Label for image asset type"
+  },
+  "libraryDemoAssetTypeSound": "Sound",
+  "@libraryDemoAssetTypeSound": {
+    "description": "Label for sound asset type"
+  },
+  "libraryDemoAssetTypeFootage": "Footage",
+  "@libraryDemoAssetTypeFootage": {
+    "description": "Label for footage asset type"
+  },
+  "libraryDemoAssetDuration": "00:00",
+  "@libraryDemoAssetDuration": {
+    "description": "Placeholder duration for assets"
+  },
+  "libraryDemoFormatObj": "OBJ",
+  "@libraryDemoFormatObj": {
+    "description": "Format label for OBJ assets"
+  },
+  "libraryDemoFormatJpg": "JPG",
+  "@libraryDemoFormatJpg": {
+    "description": "Format label for JPG assets"
+  },
+  "libraryDemoFormatMp4": "MP4",
+  "@libraryDemoFormatMp4": {
+    "description": "Format label for MP4 assets"
+  },
+  "libraryDemoFormatMp3": "MP3",
+  "@libraryDemoFormatMp3": {
+    "description": "Format label for MP3 assets"
+  },
+  "libraryDemoBackButtonLabel": "Back",
+  "@libraryDemoBackButtonLabel": {
+    "description": "Accessibility label for the back button on the library demo page"
+  },
+  "libraryDemoFilterButtonLabel": "Filter",
+  "@libraryDemoFilterButtonLabel": {
+    "description": "Accessibility label for the filter button on the library demo page"
+  },
+  "todoListTitle": "Todo List",
+  "@todoListTitle": {
+    "description": "Title for the todo list page"
+  },
+  "todoListLoadError": "Unable to load todos",
+  "@todoListLoadError": {
+    "description": "Error message shown when todos fail to load"
+  },
+  "todoListAddAction": "Add todo",
+  "@todoListAddAction": {
+    "description": "Primary action label for adding a todo"
+  },
+  "todoListSaveAction": "Save",
+  "@todoListSaveAction": {
+    "description": "Label for saving a todo in the dialog"
+  },
+  "todoListCancelAction": "Cancel",
+  "@todoListCancelAction": {
+    "description": "Label for cancelling a todo dialog"
+  },
+  "todoListDeleteAction": "Delete",
+  "@todoListDeleteAction": {
+    "description": "Label for deleting a todo"
+  },
+  "todoListEditAction": "Edit",
+  "@todoListEditAction": {
+    "description": "Label for editing a todo"
+  },
+  "todoListCompleteAction": "Complete",
+  "@todoListCompleteAction": {
+    "description": "Label for completing a todo"
+  },
+  "todoListUndoAction": "Mark active",
+  "@todoListUndoAction": {
+    "description": "Label for undoing completion and marking a todo active"
+  },
+  "todoListDeleteDialogTitle": "Delete todo?",
+  "@todoListDeleteDialogTitle": {
+    "description": "Title for the delete confirmation dialog"
+  },
+  "todoListDeleteDialogMessage": "Delete \"{title}\"? This cannot be undone.",
+  "@todoListDeleteDialogMessage": {
+    "description": "Confirmation message for deleting a todo",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "todoListSearchHint": "Search todos...",
+  "@todoListSearchHint": {
+    "description": "Hint text for the todo search field"
+  },
+  "todoListDeleteUndone": "Todo deleted",
+  "@todoListDeleteUndone": {
+    "description": "Message shown when a todo is deleted"
+  },
+  "todoListSortAction": "Sort",
+  "@todoListSortAction": {
+    "description": "Label for the sort action button"
+  },
+  "todoListSortDateDesc": "Date (newest first)",
+  "@todoListSortDateDesc": {
+    "description": "Sort option for date descending"
+  },
+  "todoListSortDateAsc": "Date (oldest first)",
+  "@todoListSortDateAsc": {
+    "description": "Sort option for date ascending"
+  },
+  "todoListSortTitleAsc": "Title (A-Z)",
+  "@todoListSortTitleAsc": {
+    "description": "Sort option for title ascending"
+  },
+  "todoListSortTitleDesc": "Title (Z-A)",
+  "@todoListSortTitleDesc": {
+    "description": "Sort option for title descending"
+  },
+  "todoListSortManual": "Manual (drag to reorder)",
+  "@todoListSortManual": {
+    "description": "Sort option for manual ordering"
+  },
+  "todoListSortPriorityDesc": "Priority (high to low)",
+  "@todoListSortPriorityDesc": {
+    "description": "Label for priority descending sort option"
+  },
+  "todoListSortPriorityAsc": "Priority (low to high)",
+  "@todoListSortPriorityAsc": {
+    "description": "Label for priority ascending sort option"
+  },
+  "todoListSortDueDateAsc": "Due date (earliest first)",
+  "@todoListSortDueDateAsc": {
+    "description": "Label for due date ascending sort option"
+  },
+  "todoListSortDueDateDesc": "Due date (latest first)",
+  "@todoListSortDueDateDesc": {
+    "description": "Label for due date descending sort option"
+  },
+  "todoListPriorityNone": "None",
+  "@todoListPriorityNone": {
+    "description": "Label for no priority"
+  },
+  "todoListPriorityLow": "Low",
+  "@todoListPriorityLow": {
+    "description": "Label for low priority"
+  },
+  "todoListPriorityMedium": "Medium",
+  "@todoListPriorityMedium": {
+    "description": "Label for medium priority"
+  },
+  "todoListPriorityHigh": "High",
+  "@todoListPriorityHigh": {
+    "description": "Label for high priority"
+  },
+  "todoListDueDateLabel": "Due date",
+  "@todoListDueDateLabel": {
+    "description": "Label for due date field"
+  },
+  "todoListNoDueDate": "No due date",
+  "@todoListNoDueDate": {
+    "description": "Placeholder when no due date is selected"
+  },
+  "todoListClearDueDate": "Clear due date",
+  "@todoListClearDueDate": {
+    "description": "Label for clearing the due date"
+  },
+  "todoListPriorityLabel": "Priority",
+  "@todoListPriorityLabel": {
+    "description": "Label for priority field"
+  },
+  "todoListSelectAll": "Select all",
+  "@todoListSelectAll": {
+    "description": "Label for select all action"
+  },
+  "todoListClearSelection": "Clear selection",
+  "@todoListClearSelection": {
+    "description": "Label for clear selection action"
+  },
+  "todoListBatchDelete": "Delete selected",
+  "@todoListBatchDelete": {
+    "description": "Label for batch delete action"
+  },
+  "todoListBatchDeleteDialogTitle": "Delete selected todos?",
+  "@todoListBatchDeleteDialogTitle": {
+    "description": "Title for the batch delete confirmation dialog"
+  },
+  "todoListBatchDeleteDialogMessage": "Delete {count, plural, =1 {1 todo} other {{count} todos}}? This cannot be undone.",
+  "@todoListBatchDeleteDialogMessage": {
+    "description": "Confirmation message for batch deleting todos",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "todoListBatchComplete": "Complete selected",
+  "@todoListBatchComplete": {
+    "description": "Label for batch complete action"
+  },
+  "todoListBatchUncomplete": "Uncomplete selected",
+  "@todoListBatchUncomplete": {
+    "description": "Label for batch uncomplete action"
+  },
+  "todoListItemsSelected": "{count} selected",
+  "@todoListItemsSelected": {
+    "description": "Label showing number of selected items",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "todoListAddDialogTitle": "New todo",
+  "@todoListAddDialogTitle": {
+    "description": "Title for the add todo dialog"
+  },
+  "todoListEditDialogTitle": "Edit todo",
+  "@todoListEditDialogTitle": {
+    "description": "Title for the edit todo dialog"
+  },
+  "todoListTitlePlaceholder": "Title",
+  "@todoListTitlePlaceholder": {
+    "description": "Placeholder for the todo title field"
+  },
+  "todoListDescriptionPlaceholder": "Description (optional)",
+  "@todoListDescriptionPlaceholder": {
+    "description": "Placeholder for the todo description field"
+  },
+  "todoListEmptyTitle": "No todos yet",
+  "@todoListEmptyTitle": {
+    "description": "Title shown when the todo list is empty"
+  },
+  "todoListEmptyMessage": "Add your first task to get started.",
+  "@todoListEmptyMessage": {
+    "description": "Message shown when the todo list is empty"
+  },
+  "todoListFilterAll": "All",
+  "@todoListFilterAll": {
+    "description": "Filter label for all todos"
+  },
+  "todoListFilterActive": "Active",
+  "@todoListFilterActive": {
+    "description": "Filter label for active todos"
+  },
+  "todoListFilterCompleted": "Completed",
+  "@todoListFilterCompleted": {
+    "description": "Filter label for completed todos"
+  },
+  "todoListClearCompletedAction": "Clear completed",
+  "@todoListClearCompletedAction": {
+    "description": "Label for clear completed action"
+  },
+  "todoListClearCompletedDialogTitle": "Clear completed todos?",
+  "@todoListClearCompletedDialogTitle": {
+    "description": "Title for the clear completed confirmation dialog"
+  },
+  "todoListClearCompletedDialogMessage": "Delete {count, plural, =1 {1 completed todo} other {{count} completed todos}}? This cannot be undone.",
+  "@todoListClearCompletedDialogMessage": {
+    "description": "Confirmation message for clearing completed todos",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "exampleScapesButton": "Scapes Demo",
+  "@exampleScapesButton": {
+    "description": "Button label for opening the scapes demo"
+  },
+  "exampleWalletconnectAuthButton": "WalletConnect Auth (Demo)",
+  "@exampleWalletconnectAuthButton": {
+    "description": "Button label for opening the WalletConnect Auth demo from the example page"
+  },
+  "exampleCameraGalleryButton": "Camera & Gallery Demo",
+  "@exampleCameraGalleryButton": {
+    "description": "Button label for opening the Camera & Gallery demo from the example page"
+  },
+  "cameraGalleryPageTitle": "Camera & Gallery",
+  "@cameraGalleryPageTitle": {
+    "description": "Title of the Camera & Gallery demo page"
+  },
+  "cameraGalleryTakePhoto": "Take photo",
+  "@cameraGalleryTakePhoto": {
+    "description": "Button label to capture a photo with the camera"
+  },
+  "cameraGalleryPickFromGallery": "Pick from gallery",
+  "@cameraGalleryPickFromGallery": {
+    "description": "Button label to select an image from the photo library"
+  },
+  "cameraGalleryNoImage": "No image selected",
+  "@cameraGalleryNoImage": {
+    "description": "Placeholder text when no image has been picked yet"
+  },
+  "cameraGalleryPermissionDenied": "Camera or photo library access was denied.",
+  "@cameraGalleryPermissionDenied": {
+    "description": "Error message when the user denies camera or gallery permission"
+  },
+  "cameraGalleryCancelled": "Selection was cancelled.",
+  "@cameraGalleryCancelled": {
+    "description": "Message when the user cancels the camera or gallery picker"
+  },
+  "cameraGalleryGenericError": "Something went wrong. Please try again.",
+  "@cameraGalleryGenericError": {
+    "description": "Generic error message for camera or gallery failures"
+  },
+  "cameraGalleryFileTooLarge": "This file is too large. Choose a smaller image.",
+  "@cameraGalleryFileTooLarge": {
+    "description": "Shown when a web gallery pick exceeds the size limit"
+  },
+  "cameraGalleryCameraUnavailable": "Camera is not available. Use a real device or pick from gallery.",
+  "@cameraGalleryCameraUnavailable": {
+    "description": "Shown when camera cannot be used (e.g. iOS Simulator has no camera)"
+  },
+  "cameraGalleryProcessingLabel": "On-device processing",
+  "@cameraGalleryProcessingLabel": {
+    "description": "Label for on-device image processing section in camera/gallery demo"
+  },
+  "cameraGalleryFilterOriginal": "Original",
+  "@cameraGalleryFilterOriginal": {
+    "description": "Camera/gallery filter chip: original"
+  },
+  "cameraGalleryFilterGrayscale": "Grayscale",
+  "@cameraGalleryFilterGrayscale": {
+    "description": "Camera/gallery filter chip: grayscale"
+  },
+  "cameraGalleryFilterSepia": "Sepia",
+  "@cameraGalleryFilterSepia": {
+    "description": "Camera/gallery filter chip: sepia"
+  },
+  "cameraGalleryFilterInvert": "Invert",
+  "@cameraGalleryFilterInvert": {
+    "description": "Camera/gallery filter chip: invert"
+  },
+  "scapesPageTitle": "Library / Scapes",
+  "@scapesPageTitle": {
+    "description": "Title for the scapes page"
+  },
+  "scapeNameLabel": "Scape Name",
+  "@scapeNameLabel": {
+    "description": "Label for scape name"
+  },
+  "scapeMetadataFormat": "{duration} • {assetCount, plural, =1 {1 ASSET} other {{assetCount} ASSETS}}",
+  "@scapeMetadataFormat": {
+    "description": "Format for scape metadata showing duration and asset count",
+    "placeholders": {
+      "duration": {
+        "type": "String"
+      },
+      "assetCount": {
+        "type": "int"
+      }
+    }
+  },
+  "scapeFavoriteAddTooltip": "Add favorite",
+  "@scapeFavoriteAddTooltip": {
+    "description": "Tooltip for adding a scape to favorites"
+  },
+  "scapeFavoriteRemoveTooltip": "Remove favorite",
+  "@scapeFavoriteRemoveTooltip": {
+    "description": "Tooltip for removing a scape from favorites"
+  },
+  "scapeMoreOptionsTooltip": "More options",
+  "@scapeMoreOptionsTooltip": {
+    "description": "Tooltip for scape item more options button"
+  },
+  "scapesGridViewTooltip": "Grid view",
+  "@scapesGridViewTooltip": {
+    "description": "Tooltip for grid view icon"
+  },
+  "scapesListViewTooltip": "List view",
+  "@scapesListViewTooltip": {
+    "description": "Tooltip for list view icon"
+  },
+  "noWalletConnected": "No wallet connected. Please connect a wallet first.",
+  "@noWalletConnected": {
+    "description": "Error when user tries to link wallet without being connected"
+  },
+  "noWalletLinked": "No wallet linked. Connect and link first.",
+  "@noWalletLinked": {
+    "description": "Error when user tries to relink without a linked wallet"
+  },
+  "couldNotPlayAudio": "Could not play audio",
+  "@couldNotPlayAudio": {
+    "description": "Error when audio playback fails in Playlearn"
+  },
+  "scapesErrorOccurred": "An error occurred",
+  "@scapesErrorOccurred": {
+    "description": "Generic error message on Scapes page"
+  },
+  "noScapesAvailable": "No scapes available",
+  "@noScapesAvailable": {
+    "description": "Empty state when Scapes list is empty"
+  },
+  "genuiDemoPageTitle": "GenUI Demo",
+  "@genuiDemoPageTitle": {
+    "description": "Title for the GenUI demo page"
+  },
+  "genuiDemoHintText": "Enter a message to generate UI...",
+  "@genuiDemoHintText": {
+    "description": "Placeholder text shown in the GenUI demo input field"
+  },
+  "genuiDemoSendButton": "Send",
+  "@genuiDemoSendButton": {
+    "description": "Label for the button that sends a message to generate UI"
+  },
+  "genuiDemoErrorTitle": "Error",
+  "@genuiDemoErrorTitle": {
+    "description": "Title displayed when an error occurs in the GenUI demo"
+  },
+  "genuiDemoNoApiKey": "GEMINI_API_KEY not configured. Please add it to secrets.json or use --dart-define=GEMINI_API_KEY=...",
+  "@genuiDemoNoApiKey": {
+    "description": "Error message shown when the Gemini API key is not configured"
+  },
+  "walletconnectAuthTitle": "Connect Wallet",
+  "@walletconnectAuthTitle": {
+    "description": "Title for the WalletConnect authentication page"
+  },
+  "connectWalletButton": "Connect Wallet",
+  "@connectWalletButton": {
+    "description": "Label for the button that initiates wallet connection"
+  },
+  "walletAddress": "Wallet Address",
+  "@walletAddress": {
+    "description": "Label for displaying the wallet address"
+  },
+  "linkToFirebase": "Link to Account",
+  "@linkToFirebase": {
+    "description": "Label for the button that links wallet to Firebase Auth account"
+  },
+  "relinkToAccount": "Re-link to Account",
+  "@relinkToAccount": {
+    "description": "Label for the button that re-links the already linked wallet (e.g. refresh profile)"
+  },
+  "disconnectWallet": "Disconnect",
+  "@disconnectWallet": {
+    "description": "Label for the button that disconnects the wallet"
+  },
+  "walletConnected": "Wallet Connected",
+  "@walletConnected": {
+    "description": "Message shown when wallet is successfully connected"
+  },
+  "walletLinked": "Wallet Linked to Account",
+  "@walletLinked": {
+    "description": "Message shown when wallet is successfully linked to Firebase Auth account"
+  },
+  "walletConnectError": "Failed to connect wallet",
+  "@walletConnectError": {
+    "description": "Error message shown when wallet connection fails"
+  },
+  "walletLinkError": "Failed to link wallet to account",
+  "@walletLinkError": {
+    "description": "Error message shown when linking wallet to account fails"
+  },
+  "walletProfileSection": "Profile",
+  "@walletProfileSection": {
+    "description": "Section title for wallet user profile on connect wallet screen"
+  },
+  "balanceOffChain": "Balance (off-chain)",
+  "@balanceOffChain": {
+    "description": "Label for off-chain balance in wallet profile"
+  },
+  "balanceOnChain": "Balance (on-chain)",
+  "@balanceOnChain": {
+    "description": "Label for on-chain balance in wallet profile"
+  },
+  "rewards": "Rewards",
+  "@rewards": {
+    "description": "Label for rewards in wallet profile"
+  },
+  "lastClaim": "Last claim",
+  "@lastClaim": {
+    "description": "Label for last claim date in wallet profile"
+  },
+  "lastClaimNever": "Never",
+  "@lastClaimNever": {
+    "description": "Shown when user has never claimed rewards"
+  },
+  "nfts": "NFTs",
+  "@nfts": {
+    "description": "Label for NFTs in wallet profile"
+  },
+  "nftsCount": "{count} NFT(s)",
+  "@nftsCount": {
+    "description": "Number of NFTs in wallet profile",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playlearnTitle": "Playlearn",
+  "@playlearnTitle": {
+    "description": "Title for the kids vocabulary playlearn feature"
+  },
+  "playlearnTopicAnimals": "Animals",
+  "@playlearnTopicAnimals": {
+    "description": "Topic name for animals vocabulary"
+  },
+  "playlearnListen": "Listen",
+  "@playlearnListen": {
+    "description": "Label for tap-to-hear button"
+  },
+  "playlearnTapToListen": "Tap to hear",
+  "@playlearnTapToListen": {
+    "description": "Accessibility hint for listen button"
+  },
+  "playlearnBack": "Back",
+  "@playlearnBack": {
+    "description": "Back button label for playlearn pages"
+  },
+  "openPlaylearnTooltip": "Open Playlearn",
+  "@openPlaylearnTooltip": {
+    "description": "Tooltip for Playlearn entry in app bar or menu"
+  },
+  "openIgamingDemoTooltip": "iGaming Demo",
+  "@openIgamingDemoTooltip": {
+    "description": "Tooltip for iGaming play-for-fun demo in app bar or menu"
+  },
+  "whiteboardChoosePenColor": "Choose pen color",
+  "@whiteboardChoosePenColor": {
+    "description": "Tooltip and dialog title for whiteboard pen color picker"
+  },
+  "whiteboardPickColor": "Pick a color",
+  "@whiteboardPickColor": {
+    "description": "Heading in whiteboard color picker dialog"
+  },
+  "whiteboardUndo": "Undo",
+  "@whiteboardUndo": {
+    "description": "Label for undo last stroke button"
+  },
+  "whiteboardUndoLastStroke": "Undo last stroke",
+  "@whiteboardUndoLastStroke": {
+    "description": "Tooltip for whiteboard undo button"
+  },
+  "whiteboardRedo": "Redo",
+  "@whiteboardRedo": {
+    "description": "Label for redo button"
+  },
+  "whiteboardRedoLastStroke": "Redo last undone stroke",
+  "@whiteboardRedoLastStroke": {
+    "description": "Tooltip for whiteboard redo button"
+  },
+  "whiteboardClear": "Clear",
+  "@whiteboardClear": {
+    "description": "Label for clear all strokes button"
+  },
+  "whiteboardClearAllStrokes": "Clear all strokes",
+  "@whiteboardClearAllStrokes": {
+    "description": "Tooltip for whiteboard clear button"
+  },
+  "whiteboardPenColor": "Pen color",
+  "@whiteboardPenColor": {
+    "description": "Label for pen color control"
+  },
+  "whiteboardStrokeWidth": "Stroke width",
+  "@whiteboardStrokeWidth": {
+    "description": "Label for stroke width control"
+  },
+  "whiteboardStrokeWidthThin": "Thin",
+  "@whiteboardStrokeWidthThin": {
+    "description": "Whiteboard stroke width preset label"
+  },
+  "whiteboardStrokeWidthMedium": "Medium",
+  "@whiteboardStrokeWidthMedium": {
+    "description": "Whiteboard stroke width preset label"
+  },
+  "whiteboardStrokeWidthThick": "Thick",
+  "@whiteboardStrokeWidthThick": {
+    "description": "Whiteboard stroke width preset label"
+  },
+  "whiteboardStrokeWidthExtra": "Extra",
+  "@whiteboardStrokeWidthExtra": {
+    "description": "Whiteboard stroke width preset label"
+  },
+  "errorUnknown": "An unknown error occurred",
+  "@errorUnknown": {
+    "description": "Generic unknown error message"
+  },
+  "errorNetwork": "Network connection error. Please check your internet connection.",
+  "@errorNetwork": {
+    "description": "Network/connection error message"
+  },
+  "errorTimeout": "Request timed out. Please try again.",
+  "@errorTimeout": {
+    "description": "Timeout error message"
+  },
+  "errorUnauthorized": "Authentication required. Please sign in again.",
+  "@errorUnauthorized": {
+    "description": "401 unauthorized error message"
+  },
+  "errorForbidden": "Access denied. You don't have permission for this action.",
+  "@errorForbidden": {
+    "description": "403 forbidden error message"
+  },
+  "errorNotFound": "The requested resource was not found.",
+  "@errorNotFound": {
+    "description": "404 not found error message"
+  },
+  "errorServer": "Server error. Please try again later.",
+  "@errorServer": {
+    "description": "5xx server error message"
+  },
+  "errorGeneric": "Something went wrong. Please try again.",
+  "@errorGeneric": {
+    "description": "Generic fallback error message"
+  },
+  "errorClient": "Client error. Please check your request and try again.",
+  "@errorClient": {
+    "description": "4xx client error message"
+  },
+  "errorTooManyRequests": "Too many requests. Please wait before trying again.",
+  "@errorTooManyRequests": {
+    "description": "429 rate limit error message"
+  },
+  "errorServiceUnavailable": "Service temporarily unavailable. Please try again in a minute.",
+  "@errorServiceUnavailable": {
+    "description": "503 service unavailable error message"
+  },
+  "igamingDemoLobbyTitle": "iGaming Demo",
+  "@igamingDemoLobbyTitle": {
+    "description": "Title for the play-for-fun iGaming demo lobby"
+  },
+  "igamingDemoBalanceLabel": "Virtual balance",
+  "@igamingDemoBalanceLabel": {
+    "description": "Label for the virtual balance display"
+  },
+  "igamingDemoPlayGame": "Play Lucky Spin",
+  "@igamingDemoPlayGame": {
+    "description": "Button to open the demo game"
+  },
+  "igamingDemoGameTitle": "Lucky Spin",
+  "@igamingDemoGameTitle": {
+    "description": "Title of the demo game screen"
+  },
+  "igamingDemoStakeLabel": "Stake",
+  "@igamingDemoStakeLabel": {
+    "description": "Label for stake amount"
+  },
+  "igamingDemoPlayButton": "Spin",
+  "@igamingDemoPlayButton": {
+    "description": "Button to play one round"
+  },
+  "igamingDemoResultWin": "You won!",
+  "@igamingDemoResultWin": {
+    "description": "Message when the player wins a round"
+  },
+  "igamingDemoResultLoss": "No win this time.",
+  "@igamingDemoResultLoss": {
+    "description": "Message when the player loses a round"
+  },
+  "igamingDemoPlayAgain": "Play again",
+  "@igamingDemoPlayAgain": {
+    "description": "Button to play another round"
+  },
+  "igamingDemoBackToLobby": "Back to lobby",
+  "@igamingDemoBackToLobby": {
+    "description": "Button to return to the demo lobby"
+  },
+  "igamingDemoErrorInsufficientBalance": "Insufficient balance",
+  "@igamingDemoErrorInsufficientBalance": {
+    "description": "Error when bet exceeds balance"
+  },
+  "igamingDemoErrorLoadBalance": "Failed to load balance",
+  "@igamingDemoErrorLoadBalance": {
+    "description": "Error when balance cannot be loaded"
+  },
+  "igamingDemoSymbolLegendTitle": "Symbols",
+  "@igamingDemoSymbolLegendTitle": {
+    "description": "Title for the reel symbols legend"
+  },
+  "igamingDemoSymbolWinHint": "Three matching symbols = Win. Different symbols = No win.",
+  "@igamingDemoSymbolWinHint": {
+    "description": "Clear rule: why the player won or lost based on the reels"
+  },
+  "igamingDemoSymbol7": "Seven",
+  "@igamingDemoSymbol7": {
+    "description": "Reel symbol name: seven"
+  },
+  "igamingDemoSymbolStar": "Star",
+  "@igamingDemoSymbolStar": {
+    "description": "Reel symbol name: star"
+  },
+  "igamingDemoSymbolDiamond": "Diamond",
+  "@igamingDemoSymbolDiamond": {
+    "description": "Reel symbol name: diamond"
+  },
+  "igamingDemoSymbolCircle": "Circle",
+  "@igamingDemoSymbolCircle": {
+    "description": "Reel symbol name: circle"
+  },
+  "igamingDemoSymbolTriangle": "Triangle",
+  "@igamingDemoSymbolTriangle": {
+    "description": "Reel symbol name: triangle"
+  },
+  "igamingDemoSymbolGem": "Gem",
+  "@igamingDemoSymbolGem": {
+    "description": "Reel symbol name: gem"
+  },
+  "exampleIgamingDemoButton": "iGaming Demo",
+  "@exampleIgamingDemoButton": {
+    "description": "Button label for opening the iGaming play-for-fun demo"
+  },
+  "exampleFcmDemoButton": "FCM Demo",
+  "@exampleFcmDemoButton": {
+    "description": "Button label for opening the Firebase Cloud Messaging demo"
+  },
+  "exampleFirebaseFunctionsButton": "Firebase Functions Test",
+  "@exampleFirebaseFunctionsButton": {
+    "description": "Button label for opening the Firebase Functions test page"
+  },
+  "firebaseFunctionsTestTitle": "Firebase Functions",
+  "@firebaseFunctionsTestTitle": {
+    "description": "Title for the Firebase Functions test page"
+  },
+  "firebaseFunctionsCallButton": "Call helloWorld",
+  "@firebaseFunctionsCallButton": {
+    "description": "Button label that calls the helloWorld callable Cloud Function"
+  },
+  "firebaseFunctionsTokenCallButton": "Call issueRenderChatDemoHfReadToken",
+  "@firebaseFunctionsTokenCallButton": {
+    "description": "Button to invoke the auth-gated HF read token callable"
+  },
+  "firebaseFunctionsAuthRequired": "Sign in to call the token function.",
+  "@firebaseFunctionsAuthRequired": {
+    "description": "Shown when Firebase is ready but user is signed out"
+  },
+  "firebaseFunctionsSafeError": "Callable failed (details hidden).",
+  "@firebaseFunctionsSafeError": {
+    "description": "Safe localized label paired with Functions error code"
+  },
+  "firebaseFunctionsGenericError": "Callable failed.",
+  "@firebaseFunctionsGenericError": {
+    "description": "Generic Functions failure without exception text"
+  },
+  "firebaseFunctionsMalformedResponse": "Callable returned an unexpected payload.",
+  "@firebaseFunctionsMalformedResponse": {
+    "description": "Token callable response missing hf_read_token/token"
+  },
+  "firebaseFunctionsResultLabel": "Result",
+  "@firebaseFunctionsResultLabel": {
+    "description": "Label for the result section on the Firebase Functions test page"
+  },
+  "firebaseUnavailableMessage": "Firebase is not initialized.",
+  "@firebaseUnavailableMessage": {
+    "description": "Shown when Firebase features are unavailable because initialization is incomplete"
+  },
+  "fcmDemoPageTitle": "FCM Demo",
+  "@fcmDemoPageTitle": {
+    "description": "Title for the Firebase Cloud Messaging demo page"
+  },
+  "fcmDemoPermissionLabel": "Permission",
+  "@fcmDemoPermissionLabel": {
+    "description": "Label for the notification permission status"
+  },
+  "fcmDemoPermissionNotDetermined": "Not determined",
+  "@fcmDemoPermissionNotDetermined": {
+    "description": "Permission status: not yet requested or determined"
+  },
+  "fcmDemoPermissionAuthorized": "Granted",
+  "@fcmDemoPermissionAuthorized": {
+    "description": "Permission status: user granted notifications"
+  },
+  "fcmDemoPermissionDenied": "Denied",
+  "@fcmDemoPermissionDenied": {
+    "description": "Permission status: user denied notifications"
+  },
+  "fcmDemoPermissionProvisional": "Provisional",
+  "@fcmDemoPermissionProvisional": {
+    "description": "Permission status: provisional (e.g. iOS quiet delivery)"
+  },
+  "fcmDemoFcmTokenLabel": "FCM token",
+  "@fcmDemoFcmTokenLabel": {
+    "description": "Label for the FCM device token field"
+  },
+  "fcmDemoApnsTokenLabel": "APNs token",
+  "@fcmDemoApnsTokenLabel": {
+    "description": "Label for the APNs device token field (iOS)"
+  },
+  "fcmDemoTokenNotAvailable": "Not available",
+  "@fcmDemoTokenNotAvailable": {
+    "description": "Shown when FCM or APNs token is not yet available"
+  },
+  "fcmDemoCopyToken": "Copy",
+  "@fcmDemoCopyToken": {
+    "description": "Button to copy token to clipboard"
+  },
+  "fcmDemoCopySuccess": "Copied to clipboard",
+  "@fcmDemoCopySuccess": {
+    "description": "Snackbar when token was copied successfully"
+  },
+  "fcmDemoCopyFailure": "Copy failed",
+  "@fcmDemoCopyFailure": {
+    "description": "Snackbar when copying token failed"
+  },
+  "fcmDemoLastMessageLabel": "Last message",
+  "@fcmDemoLastMessageLabel": {
+    "description": "Label for the last received message section"
+  },
+  "fcmDemoLastMessageNone": "None yet",
+  "@fcmDemoLastMessageNone": {
+    "description": "Shown when no message has been received yet"
+  },
+  "fcmDemoLastMessageReceived": "Message received",
+  "@fcmDemoLastMessageReceived": {
+    "description": "Header or status when a message was received"
+  },
+  "fcmDemoScopeNoteIos": "On iOS, background/terminated delivery requires APNs key in Firebase Console.",
+  "@fcmDemoScopeNoteIos": {
+    "description": "Note for iOS about APNs configuration for background FCM"
+  },
+  "fcmDemoScopeNoteSimulator": "On iOS Simulator use the .apns file (drag onto simulator or xcrun simctl push).",
+  "@fcmDemoScopeNoteSimulator": {
+    "description": "Note for testing FCM on iOS Simulator with .apns file"
+  },
+  "iotDemoPageTitle": "IoT Demo",
+  "@iotDemoPageTitle": {
+    "description": "Title for the IoT-connected devices demo page"
+  },
+  "iotDemoDeviceListEmpty": "No devices found",
+  "@iotDemoDeviceListEmpty": {
+    "description": "Shown when the device list is empty"
+  },
+  "iotDemoConnect": "Connect",
+  "@iotDemoConnect": {
+    "description": "Button to connect to a device"
+  },
+  "iotDemoDisconnect": "Disconnect",
+  "@iotDemoDisconnect": {
+    "description": "Button to disconnect from a device"
+  },
+  "iotDemoToggle": "Toggle",
+  "@iotDemoToggle": {
+    "description": "Button to send a toggle command"
+  },
+  "iotDemoSetValue": "Set value",
+  "@iotDemoSetValue": {
+    "description": "Button to set a numeric value"
+  },
+  "iotDemoSetValueHint": "Value",
+  "@iotDemoSetValueHint": {
+    "description": "Hint for the set-value input field"
+  },
+  "iotDemoStatusDisconnected": "Disconnected",
+  "@iotDemoStatusDisconnected": {
+    "description": "Device connection status"
+  },
+  "iotDemoStatusConnecting": "Connecting",
+  "@iotDemoStatusConnecting": {
+    "description": "Device connection status"
+  },
+  "iotDemoStatusConnected": "Connected",
+  "@iotDemoStatusConnected": {
+    "description": "Device connection status"
+  },
+  "iotDemoDeviceTypeLight": "Light",
+  "@iotDemoDeviceTypeLight": {
+    "description": "IoT device type label"
+  },
+  "iotDemoDeviceTypeThermostat": "Thermostat",
+  "@iotDemoDeviceTypeThermostat": {
+    "description": "IoT device type label"
+  },
+  "iotDemoDeviceTypePlug": "Plug",
+  "@iotDemoDeviceTypePlug": {
+    "description": "IoT device type label"
+  },
+  "iotDemoDeviceTypeSensor": "Sensor",
+  "@iotDemoDeviceTypeSensor": {
+    "description": "IoT device type label"
+  },
+  "iotDemoDeviceTypeSwitch": "Switch",
+  "@iotDemoDeviceTypeSwitch": {
+    "description": "IoT device type label"
+  },
+  "iotDemoErrorLoad": "Failed to load devices",
+  "@iotDemoErrorLoad": {
+    "description": "Error when loading the device list fails"
+  },
+  "iotDemoErrorConnect": "Failed to connect",
+  "@iotDemoErrorConnect": {
+    "description": "Error when connecting to a device fails"
+  },
+  "iotDemoErrorDisconnect": "Failed to disconnect",
+  "@iotDemoErrorDisconnect": {
+    "description": "Error when disconnecting fails"
+  },
+  "iotDemoErrorCommand": "Failed to send command",
+  "@iotDemoErrorCommand": {
+    "description": "Error when sending a command fails"
+  },
+  "iotDemoStateOn": "On",
+  "@iotDemoStateOn": {
+    "description": "Toggle state when device is on"
+  },
+  "iotDemoStateOff": "Off",
+  "@iotDemoStateOff": {
+    "description": "Toggle state when device is off"
+  },
+  "iotDemoCurrentValue": "Current value: {value}",
+  "@iotDemoCurrentValue": {
+    "description": "Label for device numeric value (thermostat/sensor)",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "iotDemoSetValueOutOfRange": "Value must be between {min} and {max}",
+  "@iotDemoSetValueOutOfRange": {
+    "description": "Shown when user enters a value outside the allowed range",
+    "placeholders": {
+      "min": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "iotDemoSetValueInvalidNumber": "Enter a valid number",
+  "@iotDemoSetValueInvalidNumber": {
+    "description": "Shown when the value field is not a valid number"
+  },
+  "iotDemoAddDevice": "Add device",
+  "@iotDemoAddDevice": {
+    "description": "Title for the add device dialog"
+  },
+  "iotDemoAddDeviceNameHint": "Device name",
+  "@iotDemoAddDeviceNameHint": {
+    "description": "Hint for the device name field"
+  },
+  "iotDemoAddDeviceNameRequired": "Name is required",
+  "@iotDemoAddDeviceNameRequired": {
+    "description": "Error when name is empty"
+  },
+  "iotDemoAddDeviceNameTooLong": "Name must be at most {max} characters",
+  "@iotDemoAddDeviceNameTooLong": {
+    "description": "Error when name exceeds max length",
+    "placeholders": {
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "iotDemoAddDeviceTypeHint": "Device type",
+  "@iotDemoAddDeviceTypeHint": {
+    "description": "Hint for the device type dropdown"
+  },
+  "iotDemoAddDeviceInitialValue": "Initial value: {value}",
+  "@iotDemoAddDeviceInitialValue": {
+    "description": "Label for thermostat/sensor initial value",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "iotDemoAddDeviceTooltip": "Add device",
+  "@iotDemoAddDeviceTooltip": {
+    "description": "Tooltip for the add device button"
+  },
+  "iotDemoErrorAdd": "Failed to add device",
+  "@iotDemoErrorAdd": {
+    "description": "Error when adding a device fails"
+  },
+  "iotDemoFilterAll": "All",
+  "@iotDemoFilterAll": {
+    "description": "Filter option to show all devices"
+  },
+  "iotDemoFilterOnOnly": "On only",
+  "@iotDemoFilterOnOnly": {
+    "description": "Filter option to show only devices with toggle on"
+  },
+  "iotDemoFilterOffOnly": "Off only",
+  "@iotDemoFilterOffOnly": {
+    "description": "Filter option to show only devices with toggle off"
+  },
+  "iotDemoHubTabCloud": "Cloud",
+  "@iotDemoHubTabCloud": {
+    "description": "IoT demo hub Cloud tab label"
+  },
+  "iotDemoHubTabBle": "BLE",
+  "@iotDemoHubTabBle": {
+    "description": "IoT demo hub BLE tab label"
+  },
+  "iotBleStatusTitle": "Bluetooth status",
+  "@iotBleStatusTitle": {
+    "description": "BLE status card title"
+  },
+  "iotBleMockModeLabel": "Mock",
+  "@iotBleMockModeLabel": {
+    "description": "BLE mock mode toggle label"
+  },
+  "iotBleRealModeLabel": "Real",
+  "@iotBleRealModeLabel": {
+    "description": "BLE real mode toggle label"
+  },
+  "iotBlePlatformMockOnly": "Real BLE is only available on Android and iOS. Mock mode is used on this platform.",
+  "@iotBlePlatformMockOnly": {
+    "description": "Banner when platform cannot use real BLE"
+  },
+  "iotBleAdapterUnknown": "Unknown",
+  "@iotBleAdapterUnknown": {
+    "description": "BLE adapter state unknown"
+  },
+  "iotBleScanTitle": "Scan",
+  "@iotBleScanTitle": {
+    "description": "BLE scan section title"
+  },
+  "iotBleScanTimeout10": "10 seconds",
+  "@iotBleScanTimeout10": {
+    "description": "BLE scan timeout option"
+  },
+  "iotBleScanTimeout30": "30 seconds",
+  "@iotBleScanTimeout30": {
+    "description": "BLE scan timeout option"
+  },
+  "iotBleScanTimeout60": "60 seconds",
+  "@iotBleScanTimeout60": {
+    "description": "BLE scan timeout option"
+  },
+  "iotBleStartScan": "Start scan",
+  "@iotBleStartScan": {
+    "description": "Start BLE scan button"
+  },
+  "iotBleStopScan": "Stop scan",
+  "@iotBleStopScan": {
+    "description": "Stop BLE scan button"
+  },
+  "iotBleNoDevices": "No devices found. Start a scan to discover mock peripherals.",
+  "@iotBleNoDevices": {
+    "description": "Empty BLE device list"
+  },
+  "iotBleDeviceListTitle": "Discovered devices",
+  "@iotBleDeviceListTitle": {
+    "description": "BLE device list title"
+  },
+  "iotBleConnectedTitle": "Connection",
+  "@iotBleConnectedTitle": {
+    "description": "BLE connected panel title"
+  },
+  "iotBleNoDeviceSelected": "No device selected",
+  "@iotBleNoDeviceSelected": {
+    "description": "When no BLE device is selected"
+  },
+  "iotBleConnect": "Connect",
+  "@iotBleConnect": {
+    "description": "Connect to BLE device"
+  },
+  "iotBleDisconnect": "Disconnect",
+  "@iotBleDisconnect": {
+    "description": "Disconnect BLE device"
+  },
+  "iotBleReconnect": "Reconnect",
+  "@iotBleReconnect": {
+    "description": "Reconnect BLE device"
+  },
+  "iotBleServicesTitle": "GATT services",
+  "@iotBleServicesTitle": {
+    "description": "BLE services explorer title"
+  },
+  "iotBleNoServices": "No services discovered yet",
+  "@iotBleNoServices": {
+    "description": "Empty services list"
+  },
+  "iotBleCharacteristicCount": "{count, plural, =0{No characteristics} =1{1 characteristic} other{{count} characteristics}}",
+  "@iotBleCharacteristicCount": {
+    "description": "Characteristic count subtitle",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "iotBleCharacteristicsTitle": "Characteristics",
+  "@iotBleCharacteristicsTitle": {
+    "description": "BLE characteristics explorer title"
+  },
+  "iotBleReadWriteTitle": "Read / write",
+  "@iotBleReadWriteTitle": {
+    "description": "BLE read write panel title"
+  },
+  "iotBleHexMode": "Hex mode",
+  "@iotBleHexMode": {
+    "description": "Toggle hex encoding for BLE writes"
+  },
+  "iotBleLastValue": "Last value",
+  "@iotBleLastValue": {
+    "description": "Last read BLE value label"
+  },
+  "iotBleWriteHint": "Value to write",
+  "@iotBleWriteHint": {
+    "description": "BLE write field hint"
+  },
+  "iotBleRead": "Read",
+  "@iotBleRead": {
+    "description": "Read characteristic button"
+  },
+  "iotBleWrite": "Write",
+  "@iotBleWrite": {
+    "description": "Write characteristic button"
+  },
+  "iotBleWriteNoResponse": "Write (no response)",
+  "@iotBleWriteNoResponse": {
+    "description": "Write without response button"
+  },
+  "iotBleSubscribe": "Subscribe",
+  "@iotBleSubscribe": {
+    "description": "Subscribe to notifications"
+  },
+  "iotBleEventLogTitle": "Event log",
+  "@iotBleEventLogTitle": {
+    "description": "BLE event log title"
+  },
+  "iotBleClearLog": "Clear",
+  "@iotBleClearLog": {
+    "description": "Clear BLE event log"
+  },
+  "iotBleLogEmpty": "No events yet",
+  "@iotBleLogEmpty": {
+    "description": "Empty BLE log"
+  },
+  "iotBleClassicTitle": "Bluetooth Classic (mock)",
+  "@iotBleClassicTitle": {
+    "description": "Classic Bluetooth section title"
+  },
+  "iotBleClassicLimitation": "Real RFCOMM is deferred. This section demonstrates a mock paired-device chat on all platforms.",
+  "@iotBleClassicLimitation": {
+    "description": "Classic BT limitation copy"
+  },
+  "iotBleClassicMessageHint": "Message",
+  "@iotBleClassicMessageHint": {
+    "description": "Classic BT message field"
+  },
+  "iotBleClassicSend": "Send",
+  "@iotBleClassicSend": {
+    "description": "Send classic BT message"
+  },
+  "iotBleErrorInitialize": "Failed to initialize BLE",
+  "@iotBleErrorInitialize": {
+    "description": "BLE initialize error"
+  },
+  "iotBleErrorPermissionDenied": "Bluetooth permission denied",
+  "@iotBleErrorPermissionDenied": {
+    "description": "BLE permission error"
+  },
+  "iotBleErrorBluetoothDisabled": "Bluetooth is disabled",
+  "@iotBleErrorBluetoothDisabled": {
+    "description": "BLE disabled error"
+  },
+  "iotBleErrorScan": "Scan failed",
+  "@iotBleErrorScan": {
+    "description": "BLE scan error"
+  },
+  "iotBleErrorConnect": "Connection failed",
+  "@iotBleErrorConnect": {
+    "description": "BLE connect error"
+  },
+  "iotBleErrorDisconnect": "Disconnect failed",
+  "@iotBleErrorDisconnect": {
+    "description": "BLE disconnect error"
+  },
+  "iotBleErrorDiscover": "Service discovery failed",
+  "@iotBleErrorDiscover": {
+    "description": "BLE discover error"
+  },
+  "iotBleErrorRead": "Read failed",
+  "@iotBleErrorRead": {
+    "description": "BLE read error"
+  },
+  "iotBleErrorWrite": "Write failed",
+  "@iotBleErrorWrite": {
+    "description": "BLE write error"
+  },
+  "iotBleErrorSubscribe": "Subscribe failed",
+  "@iotBleErrorSubscribe": {
+    "description": "BLE subscribe error"
+  },
+  "iotBleErrorUnsupportedPlatform": "BLE not supported on this platform",
+  "@iotBleErrorUnsupportedPlatform": {
+    "description": "BLE unsupported platform error"
+  },
+  "iotBleErrorCharacteristicNotFound": "Characteristic not found",
+  "@iotBleErrorCharacteristicNotFound": {
+    "description": "BLE characteristic not found error"
+  },
+  "openIotDemoTooltip": "Open IoT Demo",
+  "@openIotDemoTooltip": {
+    "description": "Tooltip for navigating to the IoT demo page"
+  },
+  "openRealtimeMarketTooltip": "Open realtime market demo",
+  "@openRealtimeMarketTooltip": {
+    "description": "Tooltip for navigating to the simulated realtime market demo"
+  },
+  "searchAllResultsSectionTitle": "ALL RESULTS",
+  "@searchAllResultsSectionTitle": {
+    "description": "Section title for all search results"
+  },
+  "searchErrorLoadingResults": "Error loading results",
+  "@searchErrorLoadingResults": {
+    "description": "Error message when search results fail to load"
+  },
+  "searchNoResultsFound": "No results found",
+  "@searchNoResultsFound": {
+    "description": "Message when search returns no results"
+  },
+  "profileSeeMore": "SEE MORE",
+  "@profileSeeMore": {
+    "description": "Button label to see more profile content"
+  },
+  "moreTooltip": "More",
+  "@moreTooltip": {
+    "description": "Tooltip for more options"
+  },
+  "whiteboardPageTitle": "Whiteboard",
+  "@whiteboardPageTitle": {
+    "description": "Title of the whiteboard page"
+  },
+  "playlearnNoWords": "No words",
+  "@playlearnNoWords": {
+    "description": "Empty state when a topic has no vocabulary words"
+  },
+  "playlearnNoTopics": "No topics",
+  "@playlearnNoTopics": {
+    "description": "Empty state when there are no playlearn topics"
+  },
+  "commonEmptyStateTryAgain": "Try Again",
+  "@commonEmptyStateTryAgain": {
+    "description": "Default label for retry button in empty state"
+  },
+  "profileNoCachedProfile": "No cached profile",
+  "@profileNoCachedProfile": {
+    "description": "Shown when there is no cached profile data"
+  },
+  "profileCachedProfileDetailsUnavailable": "Cached profile (details unavailable)",
+  "@profileCachedProfileDetailsUnavailable": {
+    "description": "Profile is cached but sync time and size cannot be shown (missing or invalid metadata)"
+  },
+  "loggedOutPhotoLabel": "photo",
+  "@loggedOutPhotoLabel": {
+    "description": "Label for photo in logged-out header"
+  },
+  "sessionExpiredMessage": "Session expired. Please sign in again.",
+  "@sessionExpiredMessage": {
+    "description": "Snackbar shown when Firebase session is invalidated after token refresh failure"
+  },
+  "supabaseAuthTitle": "Supabase Auth",
+  "@supabaseAuthTitle": {
+    "description": "Title for the Supabase authentication page"
+  },
+  "supabaseAuthSignIn": "Sign in",
+  "@supabaseAuthSignIn": {
+    "description": "Sign in button on Supabase auth page"
+  },
+  "supabaseAuthSignUp": "Sign up",
+  "@supabaseAuthSignUp": {
+    "description": "Sign up button on Supabase auth page"
+  },
+  "supabaseAuthSignOut": "Sign out",
+  "@supabaseAuthSignOut": {
+    "description": "Sign out button on Supabase auth page"
+  },
+  "supabaseAuthEmailLabel": "Email",
+  "@supabaseAuthEmailLabel": {
+    "description": "Email field label on Supabase auth page"
+  },
+  "supabaseAuthPasswordLabel": "Password",
+  "@supabaseAuthPasswordLabel": {
+    "description": "Password field label on Supabase auth page"
+  },
+  "supabaseAuthPasswordMinLength": "At least 6 characters",
+  "@supabaseAuthPasswordMinLength": {
+    "description": "Hint for minimum password length on Supabase auth page"
+  },
+  "supabaseAuthDisplayNameLabel": "Display name (optional)",
+  "@supabaseAuthDisplayNameLabel": {
+    "description": "Display name field label on Supabase sign up form"
+  },
+  "supabaseAuthNotConfigured": "Supabase is not configured. Add SUPABASE_URL and SUPABASE_ANON_KEY to secrets or environment.",
+  "@supabaseAuthNotConfigured": {
+    "description": "Message when Supabase URL or anon key is missing"
+  },
+  "supabaseAuthErrorInvalidCredentials": "Invalid email or password",
+  "@supabaseAuthErrorInvalidCredentials": {
+    "description": "Error when sign in fails due to invalid credentials"
+  },
+  "supabaseAuthErrorInvalidEmail": "Please enter a valid email address.",
+  "@supabaseAuthErrorInvalidEmail": {
+    "description": "Error when email format is invalid (e.g. sign up validation)"
+  },
+  "supabaseAuthErrorNetwork": "Network error. Check your connection.",
+  "@supabaseAuthErrorNetwork": {
+    "description": "Error when a network failure occurs during auth"
+  },
+  "supabaseAuthErrorWeakPassword": "Password must be at least 6 characters.",
+  "@supabaseAuthErrorWeakPassword": {
+    "description": "Error when sign up fails due to password too short"
+  },
+  "supabaseAuthErrorUserAlreadyExists": "An account with this email already exists. Try signing in.",
+  "@supabaseAuthErrorUserAlreadyExists": {
+    "description": "Error when sign up fails because email is already registered"
+  },
+  "supabaseAuthSignedInAs": "Signed in as {email}",
+  "@supabaseAuthSignedInAs": {
+    "description": "Shown when user is signed in with Supabase",
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsIntegrationsSection": "Integrations",
+  "@settingsIntegrationsSection": {
+    "description": "Settings section title for integrations (e.g. Supabase)"
+  },
+  "settingsSupabaseAuth": "Supabase Auth",
+  "@settingsSupabaseAuth": {
+    "description": "Settings link label to open Supabase auth page"
+  },
+  "commonYes": "Yes",
+  "@commonYes": {
+    "description": "Common affirmative label"
+  },
+  "commonNo": "No",
+  "@commonNo": {
+    "description": "Common negative label"
+  },
+  "exampleIapDemoButton": "In-app purchases (IAP) demo",
+  "@exampleIapDemoButton": {
+    "description": "Button label on Example page to open the IAP demo"
+  },
+  "iapDemoPageTitle": "In-App Purchases",
+  "@iapDemoPageTitle": {
+    "description": "Title for the IAP demo page"
+  },
+  "iapDemoDisclaimer": "Store IAP demo. Real purchases require App Store / Play sandbox testing. For emulator/simulator, use the simulated flow.",
+  "@iapDemoDisclaimer": {
+    "description": "Disclaimer text shown on the IAP demo page"
+  },
+  "iapDemoUseFakeRepoLabel": "Use simulated purchases",
+  "@iapDemoUseFakeRepoLabel": {
+    "description": "Label for toggling between fake and real store repositories"
+  },
+  "iapDemoForceOutcomeLabel": "Force outcome",
+  "@iapDemoForceOutcomeLabel": {
+    "description": "Label for the forced outcome demo control"
+  },
+  "iapDemoEntitlementsTitle": "Entitlements",
+  "@iapDemoEntitlementsTitle": {
+    "description": "Section title for entitlements summary"
+  },
+  "iapDemoCreditsLabel": "Credits",
+  "@iapDemoCreditsLabel": {
+    "description": "Label for consumable credits balance"
+  },
+  "iapDemoPremiumLabel": "Premium owned",
+  "@iapDemoPremiumLabel": {
+    "description": "Label for non-consumable entitlement"
+  },
+  "iapDemoSubscriptionLabel": "Subscription active",
+  "@iapDemoSubscriptionLabel": {
+    "description": "Label for subscription entitlement"
+  },
+  "iapDemoSubscriptionExpiryLabel": "Subscription expiry",
+  "@iapDemoSubscriptionExpiryLabel": {
+    "description": "Label for subscription expiry value"
+  },
+  "iapDemoRestoreButton": "Restore purchases",
+  "@iapDemoRestoreButton": {
+    "description": "Button label to restore purchases"
+  },
+  "iapDemoProductsTitle": "Products",
+  "@iapDemoProductsTitle": {
+    "description": "Section title for the product list"
+  },
+  "iapDemoConsumablesTitle": "Consumables",
+  "@iapDemoConsumablesTitle": {
+    "description": "Title for consumable products section"
+  },
+  "iapDemoNonConsumablesTitle": "Non-consumables",
+  "@iapDemoNonConsumablesTitle": {
+    "description": "Title for non-consumable products section"
+  },
+  "iapDemoSubscriptionsTitle": "Subscriptions",
+  "@iapDemoSubscriptionsTitle": {
+    "description": "Title for subscription products section"
+  },
+  "iapDemoLastResultLabel": "Last result",
+  "@iapDemoLastResultLabel": {
+    "description": "Label for displaying the last purchase result"
+  },
+  "iapDemoBuyButton": "Buy",
+  "@iapDemoBuyButton": {
+    "description": "Buy button label prefix"
+  },
+  "iapDemoNoProductsFound": "No products found.",
+  "@iapDemoNoProductsFound": {
+    "description": "Shown when no products are available"
+  },
+  "exampleCaseStudyDemoButton": "Case study demo (dentist)",
+  "@exampleCaseStudyDemoButton": {
+    "description": "Example page entry to the dentist case study demo"
+  },
+  "caseStudyDemoTitle": "Case study demo",
+  "caseStudyDemoNewCase": "New case",
+  "caseStudyDemoHistory": "History",
+  "caseStudyDemoSettings": "Settings",
+  "caseStudyDemoMetadataTitle": "Case details",
+  "caseStudyDoctorNameLabel": "Doctor name",
+  "caseStudyCaseTypeLabel": "Case type",
+  "caseStudyNotesLabel": "Notes (optional)",
+  "caseStudyContinue": "Continue",
+  "caseStudyCaseTypeImplant": "Implant",
+  "caseStudyCaseTypeOrtho": "Orthodontics",
+  "caseStudyCaseTypeCosmetic": "Cosmetic",
+  "caseStudyCaseTypeGeneral": "General",
+  "caseStudyRecordTitle": "Record responses",
+  "caseStudyQuestionProgress": "Question {current} of {total}",
+  "@caseStudyQuestionProgress": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "caseStudyPickVideoCamera": "Record video",
+  "caseStudyPickVideoGallery": "Choose from gallery",
+  "caseStudyNext": "Next",
+  "caseStudyGoToReview": "Continue to review",
+  "caseStudyBack": "Back",
+  "caseStudyReviewTitle": "Review & submit",
+  "caseStudySubmit": "Sent",
+  "caseStudyAbandon": "Abandon case",
+  "caseStudyAbandonConfirmBody": "Discard this case and delete any recorded clips for it?",
+  "caseStudyDeleteDialogTitle": "Delete case?",
+  "caseStudyDeleteDialogBody": "Delete this case permanently? This cannot be undone.",
+  "caseStudyUploading": "Uploading…",
+  "caseStudyDataModeLocalOnly": "Local only",
+  "caseStudyDataModeSupabase": "Supabase",
+  "caseStudyHistoryTitle": "Submitted cases",
+  "caseStudyHistoryEmpty": "No submitted cases yet.",
+  "caseStudyHistoryDetailTitle": "Case detail",
+  "caseStudySubmittedAt": "Submitted",
+  "caseStudyVideoMissing": "Video file missing",
+  "caseStudyErrorGeneric": "Something went wrong. Try again.",
+  "caseStudyHistoryDetailNotFound": "This case was not found. It may have been removed or you may not have access.",
+  "caseStudyHistoryDetailUnavailable": "Could not load this case. Check your connection and try again.",
+  "caseStudySubmitLocalHistoryFailed": "Your case was saved in the cloud, but this device could not update local history. Use “Retry saving on this device” below, or open History to see cloud submissions.",
+  "caseStudyRetryLocalSave": "Retry saving on this device",
+  "caseStudyRefreshDetailTooltip": "Refresh",
+  "caseStudySignedUrlsRefreshHint": "Clip playback uses temporary links (about 24 hours). Pull down or tap refresh if a video stops working.",
+  "caseStudyQuestion1": "Introduce the patient and chief complaint.",
+  "caseStudyQuestion2": "Describe relevant medical history.",
+  "caseStudyQuestion3": "Show extra-oral examination findings.",
+  "caseStudyQuestion4": "Show intra-oral examination findings.",
+  "caseStudyQuestion5": "Explain radiographic findings.",
+  "caseStudyQuestion6": "Walk through diagnosis and problem list.",
+  "caseStudyQuestion7": "Describe treatment options discussed.",
+  "caseStudyQuestion8": "Detail the chosen treatment plan.",
+  "caseStudyQuestion9": "Show immediate post-operative status.",
+  "caseStudyQuestion10": "Summarize follow-up and prognosis.",
+  "staffDemoAdminFlagged": "Flagged ({count})",
+  "@staffDemoAdminFlagged": {
+    "description": "Staff demo admin section title for flagged entries count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "staffDemoAdminNoFlagged": "No flagged entries found.",
+  "@staffDemoAdminNoFlagged": {
+    "description": "Staff demo admin when no flagged time entries exist"
+  },
+  "staffDemoAdminRecentEntries": "Recent time entries ({count})",
+  "@staffDemoAdminRecentEntries": {
+    "description": "Staff demo admin heading for recent time entries list",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "staffDemoAdminSeedingReminder": "Seeding reminders: create staffDemoProfiles (user uid), staffDemoSites (site id), and staffDemoShifts (shift id) documents in Firestore for full demo coverage.",
+  "@staffDemoAdminSeedingReminder": {
+    "description": "Staff demo admin helper text for Firestore seed documents"
+  },
+  "staffDemoAdminTitle": "Admin",
+  "@staffDemoAdminTitle": {
+    "description": "Title for the staff app demo admin page"
+  },
+  "staffDemoAssignToStaffLabel": "Assign to staff",
+  "@staffDemoAssignToStaffLabel": {
+    "description": "Label for selecting assignable staff in staff demo messaging"
+  },
+  "staffDemoComposeDefaultShiftBody": "Your shift starts at 10:00. Please meet at the warehouse.",
+  "@staffDemoComposeDefaultShiftBody": {
+    "description": "Default body text for composing a shift assignment message in staff demo"
+  },
+  "staffDemoComposeRecipientUserId": "Recipient userId",
+  "@staffDemoComposeRecipientUserId": {
+    "description": "Label for manual recipient user id field in staff demo compose dialog"
+  },
+  "staffDemoComposeSendShiftAssignment": "Send shift assignment",
+  "@staffDemoComposeSendShiftAssignment": {
+    "description": "Primary action to open compose flow for shift assignment in staff demo"
+  },
+  "staffDemoComposeStaffListFailed": "Failed to load staff list.",
+  "@staffDemoComposeStaffListFailed": {
+    "description": "Error when staff assignee list fails to load in staff demo compose dialog"
+  },
+  "staffDemoComposeStaffListFailedWithDetails": "Failed to load staff list.\n{details}",
+  "@staffDemoComposeStaffListFailedWithDetails": {
+    "description": "Error when staff list fails with exception details in staff demo compose dialog",
+    "placeholders": {
+      "details": {
+        "type": "String"
+      }
+    }
+  },
+  "staffDemoComposeTitle": "Send shift assignment",
+  "@staffDemoComposeTitle": {
+    "description": "Title of the staff demo shift assignment compose dialog"
+  },
+  "staffDemoContentCouldNotLoadUrl": "Could not load file URL.",
+  "@staffDemoContentCouldNotLoadUrl": {
+    "description": "Snack bar when staff demo content download URL cannot be resolved"
+  },
+  "staffDemoContentEmpty": "No content yet.",
+  "@staffDemoContentEmpty": {
+    "description": "Empty state for staff demo published content list"
+  },
+  "staffDemoContentFailedToOpenItem": "Failed to load content.",
+  "@staffDemoContentFailedToOpenItem": {
+    "description": "Error text when staff demo content list fails to load"
+  },
+  "staffDemoContentTitle": "Content",
+  "@staffDemoContentTitle": {
+    "description": "Title for the staff app demo content page"
+  },
+  "staffDemoDashboardHello": "Hello, {name}",
+  "@staffDemoDashboardHello": {
+    "description": "Greeting on staff demo dashboard with display name",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "staffDemoDashboardInactiveProfile": "This staff demo profile is inactive.",
+  "@staffDemoDashboardInactiveProfile": {
+    "description": "Message when staff demo profile exists but is inactive"
+  },
+  "staffDemoDashboardIntro": "Use the bottom tabs to navigate the demo. Accounting flow starts with Timeclock.",
+  "@staffDemoDashboardIntro": {
+    "description": "Intro copy on staff demo home tab"
+  },
+  "staffDemoDashboardLoading": "Loading…",
+  "@staffDemoDashboardLoading": {
+    "description": "Placeholder while staff demo profile is loading"
+  },
+  "staffDemoDashboardNoProfile": "No staff demo profile found for this user. Seed a staffDemoProfiles document keyed by this user's Firebase Auth uid in Firestore.",
+  "@staffDemoDashboardNoProfile": {
+    "description": "Message when no staff demo profile document exists for the signed-in user"
+  },
+  "staffDemoDashboardTitle": "Staff demo",
+  "@staffDemoDashboardTitle": {
+    "description": "Title for the staff app demo dashboard (home) tab"
+  },
+  "staffDemoFormsErrorSiteRequired": "Site ID is required.",
+  "@staffDemoFormsErrorSiteRequired": {
+    "description": "Validation error when site is missing on staff demo manager report form"
+  },
+  "staffDemoFormsManagerReport": "Manager report",
+  "@staffDemoFormsManagerReport": {
+    "description": "Section title for manager report form in staff demo"
+  },
+  "staffDemoFormsNotesLabel": "Notes",
+  "@staffDemoFormsNotesLabel": {
+    "description": "Label for notes field on staff demo manager report form"
+  },
+  "staffDemoFormsSubmitAvailability": "Submit availability",
+  "@staffDemoFormsSubmitAvailability": {
+    "description": "Button to submit weekly availability in staff demo forms"
+  },
+  "staffDemoFormsSubmitReport": "Submit report",
+  "@staffDemoFormsSubmitReport": {
+    "description": "Button to submit manager report in staff demo forms"
+  },
+  "staffDemoFormsSubmitted": "Submitted.",
+  "@staffDemoFormsSubmitted": {
+    "description": "Generic success banner after staff demo form submit when kind is unknown"
+  },
+  "staffDemoFormsSuccessAvailability": "Availability submitted",
+  "@staffDemoFormsSuccessAvailability": {
+    "description": "Success banner after availability submit in staff demo forms"
+  },
+  "staffDemoFormsSuccessManagerReport": "Manager report submitted",
+  "@staffDemoFormsSuccessManagerReport": {
+    "description": "Success banner after manager report submit in staff demo forms"
+  },
+  "staffDemoFormsTitle": "Forms",
+  "@staffDemoFormsTitle": {
+    "description": "Title for the staff app demo forms page"
+  },
+  "staffDemoFormsWeeklyAvailability": "Weekly availability",
+  "@staffDemoFormsWeeklyAvailability": {
+    "description": "Section title for weekly availability in staff demo forms"
+  },
+  "staffDemoMessagesEmpty": "No messages yet.",
+  "@staffDemoMessagesEmpty": {
+    "description": "Empty inbox state in staff demo messages tab"
+  },
+  "staffDemoMessagesErrorInboxLoadFailed": "Failed to load inbox updates.",
+  "@staffDemoMessagesErrorInboxLoadFailed": {
+    "description": "Error when Firestore inbox subscription fails in staff demo messages"
+  },
+  "staffDemoMessagesTitle": "Messages",
+  "@staffDemoMessagesTitle": {
+    "description": "Title for the staff app demo messages page"
+  },
+  "staffDemoNavAdmin": "Admin",
+  "@staffDemoNavAdmin": {
+    "description": "Bottom navigation label for staff demo admin tab"
+  },
+  "staffDemoNavContent": "Content",
+  "@staffDemoNavContent": {
+    "description": "Bottom navigation label for staff demo content tab"
+  },
+  "staffDemoNavForms": "Forms",
+  "@staffDemoNavForms": {
+    "description": "Bottom navigation label for staff demo forms tab"
+  },
+  "staffDemoNavHome": "Home",
+  "@staffDemoNavHome": {
+    "description": "Bottom navigation label for staff demo home tab"
+  },
+  "staffDemoNavMsgs": "Msgs",
+  "@staffDemoNavMsgs": {
+    "description": "Bottom navigation label for staff demo messages tab"
+  },
+  "staffDemoNavProof": "Proof",
+  "@staffDemoNavProof": {
+    "description": "Bottom navigation label for staff demo proof tab"
+  },
+  "staffDemoNavTime": "Time",
+  "@staffDemoNavTime": {
+    "description": "Bottom navigation label for staff demo timeclock tab"
+  },
+  "staffDemoNotSignedIn": "Not signed in.",
+  "@staffDemoNotSignedIn": {
+    "description": "Error when staff demo action requires auth but user id is missing"
+  },
+  "staffDemoProofFailed": "Failed.",
+  "@staffDemoProofFailed": {
+    "description": "Generic failure label in staff demo proof status banner"
+  },
+  "staffDemoProofOfflineQueued": "Offline: queued for sync when online.",
+  "@staffDemoProofOfflineQueued": {
+    "description": "Staff demo proof submitted while offline and queued for sync"
+  },
+  "staffDemoProofPhotos": "Photos",
+  "@staffDemoProofPhotos": {
+    "description": "Section title for photo attachments on staff demo proof page"
+  },
+  "staffDemoProofPickPhoto": "Pick",
+  "@staffDemoProofPickPhoto": {
+    "description": "Button to pick a photo from gallery on staff demo proof page"
+  },
+  "staffDemoProofShiftIdOptional": "Shift ID (optional)",
+  "@staffDemoProofShiftIdOptional": {
+    "description": "Label for optional shift id field on staff demo proof submit card"
+  },
+  "staffDemoProofSignatureClear": "Clear",
+  "@staffDemoProofSignatureClear": {
+    "description": "Button to clear signature pad in staff demo proof flow"
+  },
+  "staffDemoProofSignatureLabel": "Signature",
+  "@staffDemoProofSignatureLabel": {
+    "description": "Heading for signature section in staff demo proof flow"
+  },
+  "staffDemoProofSignatureNotSaved": "Not saved",
+  "@staffDemoProofSignatureNotSaved": {
+    "description": "Label when signature file has not been saved yet"
+  },
+  "staffDemoProofSignatureSave": "Save signature",
+  "@staffDemoProofSignatureSave": {
+    "description": "Button to persist signature PNG in staff demo proof flow"
+  },
+  "staffDemoProofSignatureSaved": "Saved",
+  "@staffDemoProofSignatureSaved": {
+    "description": "Label when signature file path is saved in staff demo proof flow"
+  },
+  "staffDemoProofSignatureSaveBefore": "Please sign before saving.",
+  "@staffDemoProofSignatureSaveBefore": {
+    "description": "Snack bar when user saves signature without drawing"
+  },
+  "staffDemoProofSignatureSaveSuccess": "Signature saved.",
+  "@staffDemoProofSignatureSaveSuccess": {
+    "description": "Snack bar when signature bytes are saved successfully"
+  },
+  "staffDemoProofSubmit": "Submit",
+  "@staffDemoProofSubmit": {
+    "description": "Button to submit proof bundle in staff demo"
+  },
+  "staffDemoProofSubmitProof": "Submit proof",
+  "@staffDemoProofSubmitProof": {
+    "description": "Section title for proof submission card in staff demo"
+  },
+  "staffDemoProofSubmittedEmpty": "Submitted proof",
+  "@staffDemoProofSubmittedEmpty": {
+    "description": "Success banner when proof id is not shown in staff demo"
+  },
+  "staffDemoProofSubmittedWithId": "Submitted proof {proofId}",
+  "@staffDemoProofSubmittedWithId": {
+    "description": "Success banner including proof document id in staff demo",
+    "placeholders": {
+      "proofId": {
+        "type": "String"
+      }
+    }
+  },
+  "staffDemoProofTakePhoto": "Take photo",
+  "@staffDemoProofTakePhoto": {
+    "description": "Button to capture a photo with camera on staff demo proof page"
+  },
+  "staffDemoProofTitle": "Proof",
+  "@staffDemoProofTitle": {
+    "description": "Title for the staff app demo proof page"
+  },
+  "staffDemoSitePickerEmpty": "No sites found in staffDemoSites.",
+  "@staffDemoSitePickerEmpty": {
+    "description": "Helper when staff demo site picker has no Firestore sites"
+  },
+  "staffDemoSitePickerFailed": "Failed to load sites.",
+  "@staffDemoSitePickerFailed": {
+    "description": "Helper when staff demo site list fails to load"
+  },
+  "staffDemoSitePickerLoading": "Loading sites...",
+  "@staffDemoSitePickerLoading": {
+    "description": "Helper while staff demo site list is loading"
+  },
+  "staffDemoSitePickerLabel": "Site",
+  "@staffDemoSitePickerLabel": {
+    "description": "Label for site dropdown in staff demo forms and proof"
+  },
+  "staffDemoSubmitting": "Submitting…",
+  "@staffDemoSubmitting": {
+    "description": "Generic submitting status used in staff demo proof and forms banners"
+  },
+  "staffDemoTimeclockClockIn": "Clock in",
+  "@staffDemoTimeclockClockIn": {
+    "description": "Button to clock in on staff demo timeclock page"
+  },
+  "staffDemoTimeclockClockOut": "Clock out",
+  "@staffDemoTimeclockClockOut": {
+    "description": "Button to clock out on staff demo timeclock page"
+  },
+  "staffDemoTimeclockClockedInStatus": "Status: clocked in ({entryId})",
+  "@staffDemoTimeclockClockedInStatus": {
+    "description": "Status line when user is clocked in with open entry id",
+    "placeholders": {
+      "entryId": {
+        "type": "String"
+      }
+    }
+  },
+  "staffDemoTimeclockClockedOutStatus": "Status: clocked out",
+  "@staffDemoTimeclockClockedOutStatus": {
+    "description": "Status line when user is not clocked in"
+  },
+  "staffDemoTimeclockDistanceMeters": "Distance: {distanceM}m (radius {radiusM}m)",
+  "@staffDemoTimeclockDistanceMeters": {
+    "description": "Geofence distance readout on staff demo timeclock page",
+    "placeholders": {
+      "distanceM": {
+        "type": "String"
+      },
+      "radiusM": {
+        "type": "String"
+      }
+    }
+  },
+  "staffDemoTimeclockLastResultFlags": "Last result flags:",
+  "@staffDemoTimeclockLastResultFlags": {
+    "description": "Label before JSON flags from last clock action in staff demo timeclock"
+  },
+  "staffDemoTimeclockTitle": "Timeclock",
+  "@staffDemoTimeclockTitle": {
+    "description": "Title for the staff app demo timeclock page"
+  },
+  "staffDemoVideoPlayerError": "Could not load this video.",
+  "@staffDemoVideoPlayerError": {
+    "description": "Error body when staff demo content video fails to initialize"
+  },
+  "staffDemoActionSend": "Send",
+  "@staffDemoActionSend": {
+    "description": "Primary send action in staff demo dialogs (e.g. shift assignment)"
+  },
+  "staffDemoComposeMessageBodyLabel": "Message body",
+  "@staffDemoComposeMessageBodyLabel": {
+    "description": "Label for shift assignment message body field in staff demo"
+  },
+  "staffDemoComposeRecipientUserIdHelper": "Enter a Firebase Auth uid.",
+  "@staffDemoComposeRecipientUserIdHelper": {
+    "description": "Helper text for manual recipient user id in staff demo compose dialog"
+  },
+  "staffDemoInboxMessageFallback": "Message",
+  "@staffDemoInboxMessageFallback": {
+    "description": "Inbox list title when message type is empty in staff demo"
+  },
+  "staffDemoShiftConfirmAction": "Confirm",
+  "@staffDemoShiftConfirmAction": {
+    "description": "Button to confirm a shift assignment from inbox in staff demo"
+  },
+  "staffDemoShiftConfirmed": "Confirmed",
+  "@staffDemoShiftConfirmed": {
+    "description": "Label when shift assignment is already confirmed in staff demo inbox"
+  },
+  "exampleRealtimeMarketButton": "Realtime market demo",
+  "@exampleRealtimeMarketButton": {
+    "description": "Example hub entry that opens the simulated realtime market demo"
+  },
+  "realtimeMarketTitle": "Realtime market demo",
+  "@realtimeMarketTitle": {
+    "description": "App bar title for the simulated realtime market demo page"
+  },
+  "realtimeMarketRetryButton": "Retry",
+  "@realtimeMarketRetryButton": {
+    "description": "Button to reconnect the simulated market feed after an error"
+  },
+  "realtimeMarketStaleDataLabel": "Showing cached data",
+  "@realtimeMarketStaleDataLabel": {
+    "description": "Banner when the UI displays a snapshot loaded from Hive before live updates"
+  },
+  "realtimeMarketConnectionLive": "Live",
+  "@realtimeMarketConnectionLive": {
+    "description": "Connection pill when the simulated feed is streaming"
+  },
+  "realtimeMarketConnectionReconnecting": "Reconnecting",
+  "@realtimeMarketConnectionReconnecting": {
+    "description": "Connection pill while reconnecting the simulated feed"
+  },
+  "realtimeMarketConnectionOffline": "Offline",
+  "@realtimeMarketConnectionOffline": {
+    "description": "Connection pill when the feed is offline or errored"
+  },
+  "realtimeMarketSideBuy": "Buy",
+  "@realtimeMarketSideBuy": {
+    "description": "Demo-only buy side tab label (no trading)"
+  },
+  "realtimeMarketSideSell": "Sell",
+  "@realtimeMarketSideSell": {
+    "description": "Demo-only sell side tab label (no trading)"
+  },
+  "realtimeMarketOrderBookTitle": "Order book",
+  "@realtimeMarketOrderBookTitle": {
+    "description": "Section title for bid/ask depth in the realtime market demo"
+  },
+  "realtimeMarketTradesTitle": "Recent trades",
+  "@realtimeMarketTradesTitle": {
+    "description": "Section title for recent trades list in the realtime market demo"
+  },
+  "realtimeMarketLastPrice": "Last price",
+  "@realtimeMarketLastPrice": {
+    "description": "Label before last traded price in the realtime market demo"
+  },
+  "realtimeMarketChartTitle": "Price",
+  "@realtimeMarketChartTitle": {
+    "description": "Section title for the mini price chart in the realtime market demo"
+  },
+  "realtimeMarketStatsTitle": "24h stats",
+  "@realtimeMarketStatsTitle": {
+    "description": "Section title for high/low/volume strip in the realtime market demo"
+  },
+  "realtimeMarketStatsHigh24h": "24h high",
+  "@realtimeMarketStatsHigh24h": {
+    "description": "Label for the 24 hour high price in the realtime market stats strip"
+  },
+  "realtimeMarketStatsLow24h": "24h low",
+  "@realtimeMarketStatsLow24h": {
+    "description": "Label for the 24 hour low price in the realtime market stats strip"
+  },
+  "realtimeMarketStatsVolume": "Volume",
+  "@realtimeMarketStatsVolume": {
+    "description": "Label for the 24 hour volume in the realtime market stats strip"
+  },
+  "realtimeMarketLoadError": "Could not load market data.",
+  "@realtimeMarketLoadError": {
+    "description": "Error message when the realtime market demo fails to initialize"
+  },
+  "realtimeMarketOrderBookColumnPrice": "Price",
+  "@realtimeMarketOrderBookColumnPrice": {
+    "description": "Column header for order book price column"
+  },
+  "realtimeMarketOrderBookColumnAmount": "Amount",
+  "@realtimeMarketOrderBookColumnAmount": {
+    "description": "Column header for order book size/quantity column"
+  },
+  "realtimeMarketTradesEmpty": "No trades yet",
+  "@realtimeMarketTradesEmpty": {
+    "description": "Placeholder when the simulated feed has not produced trades"
+  },
+  "realtimeMarketPullToRefreshHint": "Pull down to refresh the feed",
+  "@realtimeMarketPullToRefreshHint": {
+    "description": "Hint under error or empty state for RefreshIndicator affordance"
+  },
+  "realtimeMarketDisclaimer": "Simulated data for UI demo only — not a real exchange.",
+  "@realtimeMarketDisclaimer": {
+    "description": "Short disclaimer under the market header"
+  },
+  "certificatePinningDemoTitle": "Certificate pinning demo",
+  "@certificatePinningDemoTitle": {
+    "description": "App bar title for the certificate pinning developer demo"
+  },
+  "certificatePinningDemoModeLabel": "Active mode: {mode}",
+  "@certificatePinningDemoModeLabel": {
+    "description": "Shows the configured certificate pinning mode",
+    "placeholders": {
+      "mode": {
+        "type": "String"
+      }
+    }
+  },
+  "certificatePinningDemoDisabledHint": "Pinning is disabled by default. Demo probes use a local mock validator and do not change Dio TLS. Enable globally with --dart-define=CERT_PINNING_MODE=mockSuccess|mockFailure|real.",
+  "@certificatePinningDemoDisabledHint": {
+    "description": "Explains default-disabled pinning and how to enable modes"
+  },
+  "certificatePinningDemoScenarioLabel": "Mock scenario",
+  "@certificatePinningDemoScenarioLabel": {
+    "description": "Label above mock scenario dropdown"
+  },
+  "certificatePinningDemoProbeButton": "Trigger secure probe",
+  "@certificatePinningDemoProbeButton": {
+    "description": "Button to run a certificate pin validation probe"
+  },
+  "certificatePinningDemoResetButton": "Reset scenario",
+  "@certificatePinningDemoResetButton": {
+    "description": "Button to reset mock scenario to validPrimaryPin"
+  },
+  "certificatePinningDemoClearLogsButton": "Clear logs",
+  "@certificatePinningDemoClearLogsButton": {
+    "description": "Button to clear developer pinning logs"
+  },
+  "certificatePinningDemoStatusInitial": "Ready. Select a scenario and run a probe.",
+  "@certificatePinningDemoStatusInitial": {
+    "description": "Initial status before any probe"
+  },
+  "certificatePinningDemoStatusValidating": "Validating pin…",
+  "@certificatePinningDemoStatusValidating": {
+    "description": "Status while pin validation is in progress"
+  },
+  "certificatePinningDemoStatusSuccess": "Validation succeeded ({matchKind}).",
+  "@certificatePinningDemoStatusSuccess": {
+    "description": "Success status including primary or backup match",
+    "placeholders": {
+      "matchKind": {
+        "type": "String"
+      }
+    }
+  },
+  "certificatePinningDemoLogsTitle": "Developer logs",
+  "@certificatePinningDemoLogsTitle": {
+    "description": "Section title for pinning log lines"
+  },
+  "certificatePinningDemoLogsEmpty": "No log entries yet.",
+  "@certificatePinningDemoLogsEmpty": {
+    "description": "Empty state for pinning logs"
+  },
+  "certificatePinningDemoFailurePinMismatch": "Certificate pin did not match. Connection blocked.",
+  "@certificatePinningDemoFailurePinMismatch": {
+    "description": "Safe user message for pin mismatch"
+  },
+  "certificatePinningDemoFailureMissingPin": "No pin configured for this host.",
+  "@certificatePinningDemoFailureMissingPin": {
+    "description": "Safe user message for missing pin"
+  },
+  "certificatePinningDemoFailureUnsupportedHost": "Host is not allowed for pinning.",
+  "@certificatePinningDemoFailureUnsupportedHost": {
+    "description": "Safe user message for unsupported host"
+  },
+  "certificatePinningDemoFailureExpired": "Certificate appears expired.",
+  "@certificatePinningDemoFailureExpired": {
+    "description": "Safe user message for expired certificate scenario"
+  },
+  "certificatePinningDemoFailureTimeout": "Certificate validation timed out.",
+  "@certificatePinningDemoFailureTimeout": {
+    "description": "Safe user message for validation timeout"
+  },
+  "certificatePinningDemoFailureMalformed": "Certificate data was malformed.",
+  "@certificatePinningDemoFailureMalformed": {
+    "description": "Safe user message for malformed certificate"
+  },
+  "certificatePinningDemoFailureNetworkUnavailable": "Network unavailable during validation.",
+  "@certificatePinningDemoFailureNetworkUnavailable": {
+    "description": "Safe user message for network unavailable scenario"
+  },
+  "certificatePinningDemoFailureValidation": "Certificate validation failed.",
+  "@certificatePinningDemoFailureValidation": {
+    "description": "Safe generic validation failure message"
+  },
+  "certificatePinningDemoFailureUnknown": "Something went wrong during validation.",
+  "@certificatePinningDemoFailureUnknown": {
+    "description": "Safe unknown failure message"
+  },
+  "exampleCertificatePinningDemoButton": "Certificate pinning demo",
+  "@exampleCertificatePinningDemoButton": {
+    "description": "Example hub button for certificate pinning demo"
+  },
+  "openCertificatePinningDemoTooltip": "Open certificate pinning demo",
+  "@openCertificatePinningDemoTooltip": {
+    "description": "Counter overflow tooltip for certificate pinning demo"
+  },
+  "settingsAnalyticsConsentSectionTitle": "Privacy",
+  "@settingsAnalyticsConsentSectionTitle": {
+    "description": "Settings section title for analytics consent"
+  },
+  "settingsAnalyticsConsentTitle": "Product analytics",
+  "@settingsAnalyticsConsentTitle": {
+    "description": "Toggle title for analytics collection consent"
+  },
+  "settingsAnalyticsConsentExplanation": "When enabled, the app may send low-cardinality product events (mode, source, result, variant) after you opt in. Tokens, message content, and identifiers are never included. Default is off.",
+  "@settingsAnalyticsConsentExplanation": {
+    "description": "Explanation under analytics consent toggle"
+  },
+  "settingsAnalyticsUnavailable": "Analytics consent is temporarily unavailable. Product analytics stay off.",
+  "@settingsAnalyticsUnavailable": {
+    "description": "Shown in release builds when analytics DI failed to register"
+  },
+  "productionReadinessPageTitle": "Production readiness",
+  "@productionReadinessPageTitle": {
+    "description": "Title for production readiness demo page"
+  },
+  "exampleProductionReadinessButton": "Production readiness",
+  "@exampleProductionReadinessButton": {
+    "description": "Example hub button for production readiness"
+  },
+  "productionReadinessModeLabel": "Runtime mode",
+  "@productionReadinessModeLabel": {
+    "description": "Label for live vs simulated mode card"
+  },
+  "productionReadinessModeLive": "Live Firebase",
+  "@productionReadinessModeLive": {
+    "description": "Live mode badge"
+  },
+  "productionReadinessModeSimulated": "Simulated",
+  "@productionReadinessModeSimulated": {
+    "description": "Simulated mode badge"
+  },
+  "productionReadinessConsentLabel": "Analytics consent",
+  "@productionReadinessConsentLabel": {
+    "description": "Consent status card label"
+  },
+  "productionReadinessConsentOn": "Collection enabled",
+  "@productionReadinessConsentOn": {
+    "description": "Consent enabled status"
+  },
+  "productionReadinessConsentOff": "Collection disabled (default)",
+  "@productionReadinessConsentOff": {
+    "description": "Consent disabled status"
+  },
+  "productionReadinessEventCountLabel": "Local event count",
+  "@productionReadinessEventCountLabel": {
+    "description": "In-memory analytics event count label"
+  },
+  "productionReadinessReleaseFlagLabel": "Release flag",
+  "@productionReadinessReleaseFlagLabel": {
+    "description": "Remote Config kill-switch card label"
+  },
+  "productionReadinessReleaseFlagEnabled": "Enabled",
+  "@productionReadinessReleaseFlagEnabled": {
+    "description": "Release flag enabled"
+  },
+  "productionReadinessReleaseFlagDisabled": "Disabled (kill-switch)",
+  "@productionReadinessReleaseFlagDisabled": {
+    "description": "Release flag disabled"
+  },
+  "productionReadinessVariantLabel": "Variant",
+  "@productionReadinessVariantLabel": {
+    "description": "RC variant label"
+  },
+  "productionReadinessSourceLabel": "Config source",
+  "@productionReadinessSourceLabel": {
+    "description": "RC cache vs remote source label"
+  },
+  "productionReadinessCrashlyticsLabel": "Crashlytics",
+  "@productionReadinessCrashlyticsLabel": {
+    "description": "Crashlytics status card label"
+  },
+  "productionReadinessCrashlyticsActive": "Available (Firebase initialized)",
+  "@productionReadinessCrashlyticsActive": {
+    "description": "Crashlytics available when Firebase is live"
+  },
+  "productionReadinessCrashlyticsUnavailable": "Unavailable (simulated / no Firebase)",
+  "@productionReadinessCrashlyticsUnavailable": {
+    "description": "Crashlytics unavailable status"
+  },
+  "productionReadinessCrashlyticsEmitNonFatalButton": "Emit test non-fatal",
+  "@productionReadinessCrashlyticsEmitNonFatalButton": {
+    "description": "Button to emit a sanitized Crashlytics non-fatal test event"
+  },
+  "productionReadinessCrashlyticsNonFatalStatusLabel": "Test non-fatal status",
+  "@productionReadinessCrashlyticsNonFatalStatusLabel": {
+    "description": "Label for Crashlytics test non-fatal status"
+  },
+  "productionReadinessCrashlyticsNonFatalIdle": "Idle",
+  "@productionReadinessCrashlyticsNonFatalIdle": {
+    "description": "No test non-fatal emitted yet"
+  },
+  "productionReadinessCrashlyticsNonFatalRecording": "Recording…",
+  "@productionReadinessCrashlyticsNonFatalRecording": {
+    "description": "Test non-fatal in progress"
+  },
+  "productionReadinessCrashlyticsNonFatalRecordedLocal": "Recorded locally (simulated)",
+  "@productionReadinessCrashlyticsNonFatalRecordedLocal": {
+    "description": "Simulated mode recorded non-fatal locally"
+  },
+  "productionReadinessCrashlyticsNonFatalRecordedFirebase": "Recorded to Crashlytics",
+  "@productionReadinessCrashlyticsNonFatalRecordedFirebase": {
+    "description": "Live mode recorded non-fatal to Crashlytics"
+  },
+  "productionReadinessCrashlyticsNonFatalFailed": "Recording failed",
+  "@productionReadinessCrashlyticsNonFatalFailed": {
+    "description": "Test non-fatal recording failed"
+  },
+  "productionReadinessFcmLabel": "Push notifications (FCM)",
+  "@productionReadinessFcmLabel": {
+    "description": "FCM diagnostics card title"
+  },
+  "productionReadinessFcmModeLabel": "FCM mode",
+  "@productionReadinessFcmModeLabel": {
+    "description": "Live vs simulated FCM mode label"
+  },
+  "productionReadinessFcmModeLive": "Live",
+  "@productionReadinessFcmModeLive": {
+    "description": "Live FCM mode badge"
+  },
+  "productionReadinessFcmModeSimulated": "Simulated",
+  "@productionReadinessFcmModeSimulated": {
+    "description": "Simulated FCM mode badge"
+  },
+  "productionReadinessFcmPermissionLabel": "Permission",
+  "@productionReadinessFcmPermissionLabel": {
+    "description": "FCM permission status label"
+  },
+  "productionReadinessFcmLastSource": "Last source",
+  "@productionReadinessFcmLastSource": {
+    "description": "Redacted last message source label"
+  },
+  "productionReadinessFcmHasTitle": "Has title",
+  "@productionReadinessFcmHasTitle": {
+    "description": "Whether last message had a title (redacted)"
+  },
+  "productionReadinessFcmHasBody": "Has body",
+  "@productionReadinessFcmHasBody": {
+    "description": "Whether last message had a body (redacted)"
+  },
+  "productionReadinessFcmDataKeys": "Data keys",
+  "@productionReadinessFcmDataKeys": {
+    "description": "Count of data keys on last message"
+  },
+  "productionReadinessFcmNoMessage": "No message received yet",
+  "@productionReadinessFcmNoMessage": {
+    "description": "FCM summary when no message yet"
+  },
+  "productionReadinessEmitSimulatedButton": "Emit simulated notification",
+  "@productionReadinessEmitSimulatedButton": {
+    "description": "Button to emit simulated FCM payload"
+  },
+  "productionReadinessFrameTimingLabel": "Frame timing",
+  "@productionReadinessFrameTimingLabel": {
+    "description": "Frame timing diagnostics card title"
+  },
+  "productionReadinessFrameSampleCount": "Samples",
+  "@productionReadinessFrameSampleCount": {
+    "description": "Frame timing sample count label"
+  },
+  "productionReadinessFrameP90": "P90",
+  "@productionReadinessFrameP90": {
+    "description": "90th percentile frame time label"
+  },
+  "productionReadinessFrameP99": "P99",
+  "@productionReadinessFrameP99": {
+    "description": "99th percentile frame time label"
+  },
+  "productionReadinessFrameMissed": "Missed >16.7ms",
+  "@productionReadinessFrameMissed": {
+    "description": "Frames slower than one 60fps frame"
+  },
+  "productionReadinessKillSwitchBanner": "Release kill-switch is disabled. Demo features may be off in production.",
+  "@productionReadinessKillSwitchBanner": {
+    "description": "Banner when remote config kill-switch is off"
+  },
+  "productionReadinessSettingsLink": "Open Settings",
+  "@productionReadinessSettingsLink": {
+    "description": "Link to settings for sync diagnostics"
+  },
+  "productionReadinessNativeShowcaseLink": "Native platform showcase",
+  "@productionReadinessNativeShowcaseLink": {
+    "description": "Link to native platform showcase demo"
+  },
+  "exampleSocialFeedDemoButton": "Social feed demo",
+  "@exampleSocialFeedDemoButton": {
+    "description": "Example hub button for social feed Flutter judgment guidance demo"
+  },
+  "socialFeedDemoTitle": "Social feed demo",
+  "@socialFeedDemoTitle": {
+    "description": "Social feed demo page title"
+  },
+  "socialFeedDemoEmpty": "No posts yet",
+  "socialFeedDemoOffline": "Simulated offline — no cache",
+  "socialFeedDemoMalformed": "Malformed feed payload",
+  "socialFeedDemoPageError": "Could not load more posts",
+  "socialFeedDemoRetry": "Retry",
+  "socialFeedDemoUnknownError": "Something went wrong",
+  "socialFeedDemoLiked": "Liked",
+  "socialFeedDemoNotLiked": "Not liked",
+  "socialFeedDemoComment": "Comment",
+  "socialFeedDemoSubmitComment": "Submit comment",
+  "socialFeedDemoCommentsHeading": "Comments",
+  "socialFeedDemoNoComments": "No comments yet",
+  "socialFeedDemoPending": "Pending",
+  "socialFeedDemoMutationRejected": "Action rejected",
+  "socialFeedDemoSimulatedOffline": "Simulated offline",
+  "socialFeedDemoSimulatedOnline": "Simulated online",
+  "socialFeedDemoStaleCache": "Cached data ({minutes} min old)",
+  "@socialFeedDemoStaleCache": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "socialFeedDemoPendingCount": "{count, plural, =1{1 pending action} other{{count} pending actions}}",
+  "@socialFeedDemoPendingCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "socialFeedDemoNeedsAttentionCount": "{count, plural, =1{1 needs attention} other{{count} need attention}}",
+  "@socialFeedDemoNeedsAttentionCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "socialFeedDemoReconnecting": "Reconnecting realtime…",
+  "socialFeedDemoNewPosts": "{count, plural, =1{1 new post} other{{count} new posts}}",
+  "@socialFeedDemoNewPosts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "socialFeedDemoScenarioTitle": "Scenario controls (simulated)",
+  "socialFeedDemoEmitNewPosts": "Emit 3 new posts",
+  "socialFeedDemoReset": "Reset current viewer demo",
+  "socialFeedDemoResetTitle": "Reset viewer demo?",
+  "socialFeedDemoResetBody": "Clears cache and queue for {viewer} only.",
+  "@socialFeedDemoResetBody": {
+    "placeholders": {
+      "viewer": {
+        "type": "String"
+      }
+    }
+  },
+  "socialFeedDemoCancel": "Cancel",
+  "socialFeedDemoConfirm": "Reset",
+  "exampleSecureMessagingDemoButton": "Secure messaging demo",
+  "@exampleSecureMessagingDemoButton": {
+    "description": "Example hub button for secure messaging Rust FFI demo"
+  },
+  "secureMessagingDemoTitle": "Secure messaging demo",
+  "@secureMessagingDemoTitle": {
+    "description": "Secure messaging demo page title"
+  },
+  "secureMessagingDemoSecurityWarning": "Demo only: AES key is process-ephemeral. Ciphertext cannot be decrypted after restart. Not production messaging security.",
+  "@secureMessagingDemoSecurityWarning": {
+    "description": "Security limitation banner for secure messaging demo"
+  },
+  "secureMessagingDemoUnavailable": "Native core unavailable on this platform",
+  "@secureMessagingDemoUnavailable": {
+    "description": "Shown when Rust secure core cannot load (e.g. web)"
+  },
+  "secureMessagingDemoVersionLabel": "Core version: {version}",
+  "@secureMessagingDemoVersionLabel": {
+    "description": "Shows native core version string",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "secureMessagingDemoPlaintextLabel": "Message",
+  "@secureMessagingDemoPlaintextLabel": {
+    "description": "Plaintext input label"
+  },
+  "secureMessagingDemoEncryptButton": "Encrypt",
+  "@secureMessagingDemoEncryptButton": {
+    "description": "Encrypt action"
+  },
+  "secureMessagingDemoDecryptButton": "Decrypt",
+  "@secureMessagingDemoDecryptButton": {
+    "description": "Decrypt action"
+  },
+  "secureMessagingDemoResetButton": "Reset",
+  "@secureMessagingDemoResetButton": {
+    "description": "Reset demo form"
+  },
+  "secureMessagingDemoSuccessLabel": "Round trip matched",
+  "@secureMessagingDemoSuccessLabel": {
+    "description": "Shown when decrypt recovers exact plaintext"
+  },
+  "secureMessagingDemoErrorInvalidInput": "Enter a non-empty message",
+  "@secureMessagingDemoErrorInvalidInput": {
+    "description": "Invalid plaintext error"
+  },
+  "secureMessagingDemoErrorMalformed": "Ciphertext is malformed",
+  "@secureMessagingDemoErrorMalformed": {
+    "description": "Malformed envelope error"
+  },
+  "secureMessagingDemoErrorAuthFailed": "Authentication failed",
+  "@secureMessagingDemoErrorAuthFailed": {
+    "description": "GCM auth failure"
+  },
+  "secureMessagingDemoErrorUnsupportedVersion": "Unsupported envelope version",
+  "@secureMessagingDemoErrorUnsupportedVersion": {
+    "description": "Unsupported format version"
+  },
+  "secureMessagingDemoErrorInternal": "Native core error",
+  "@secureMessagingDemoErrorInternal": {
+    "description": "Internal native failure"
+  },
+  "secureMessagingDemoErrorMismatch": "Recovered plaintext did not match",
+  "@secureMessagingDemoErrorMismatch": {
+    "description": "Round-trip mismatch"
+  },
+  "exampleWeatherDemoButton": "Weather Demo",
+  "exampleNotesDemoButton": "Notes Demo",
+  "weatherDemoTitle": "Weather",
+  "weatherDemoCityLabel": "City",
+  "weatherDemoCityHint": "e.g. Berlin",
+  "weatherDemoSearchButton": "Search",
+  "weatherDemoIdleHint": "Search for a city to see live weather.",
+  "weatherDemoRetryButton": "Retry",
+  "weatherDemoWindLabel": "Wind: {speed} km/h",
+  "@weatherDemoWindLabel": {
+    "placeholders": {
+      "speed": {
+        "type": "String"
+      }
+    }
+  },
+  "weatherDemoHourlyTitle": "Next hours",
+  "weatherDemoAttribution": "Weather data by Open-Meteo.com",
+  "notesDemoTitle": "Notes",
+  "notesDemoEmpty": "No notes yet.",
+  "notesDemoCreateButton": "Create note",
+  "notesDemoCreateTitle": "New note",
+  "notesDemoEditTitle": "Edit note",
+  "notesDemoTitleLabel": "Title",
+  "notesDemoBodyLabel": "Body",
+  "notesDemoCancelButton": "Cancel",
+  "notesDemoSaveButton": "Save",
+  "notesDemoNoBody": "(No body)"
+}

@@ -1,0 +1,3470 @@
+[
+  {
+    "title": "الصفحة غير موجودة — DevAtlas",
+    "path": "404.html",
+    "section": "home",
+    "content": "الصفحة غير موجودة — DevAtlas DevAtlas خريطة الهندسة الحديثة 🔎 ابحث… Ctrl K 🌙 404 الصفحة غير موجودة الرابط الذي تبحث عنه غير صحيح، أو تم نقل الصفحة، أو أنها لم تُنشأ بعد. جرّب البحث أو تصفّح الأقسام أدناه. 🏠 الرئيسية 🔎 ابحث في الخريطة روابط قد تفيدك: 🌱 التأسيس 🏛️ التصميم 🔨 البناء 🧪 الاختبار 🚀 الإطلاق 📊 المراقبة ⚡ التحسين 🛡️ الحماية 🔎 Esc"
+  },
+  {
+    "title": "حول DevAtlas — DevAtlas",
+    "path": "about.html",
+    "section": "home",
+    "content": "حول DevAtlas — DevAtlas ☰ DevAtlas خريطة الهندسة الحديثة البداية التصميم البناء الاختبار الإطلاق المزيد ▾ 📊 المراقبة ⚡ التحسين 🛡️ الحماية 🔧 المرجع 🎓 دراسات حالة 🧭 مسارات التعلم 👨‍🍳 Cookbook ⚠️ Anti-patterns 🔎 ابحث… Ctrl K 🌐 🌙 المعلومات حول DevAtlas DevAtlas هو مشروع توثيق هندسي شخصي — خريطة طريق شاملة لبناء تطبيقات Flutter بمعايير احترافية، من التأسيس إلى الحماية. 🎯 الرؤية الهدف من DevAtlas ليس تكرار التوثيق الرسمي، بل تسجيل تجارب عملية ، أنماط مجرّبة ، و قرارات معمارية موثّقة يمكن الرجوع إليها لاحقًا. الموقع يقدّم رحلة كاملة في 8 مراحل تمثّل دورة حياة أي تطبيق حقيقي: من التأسيس، مرورًا بالتصميم والبناء والاختبار، حتى الإطلاق والمراقبة والتحسين والحماية. 8 مراحل 200+ صفحة 60+ ميزة ∞ قابل للتوسّع 📚 ماذا يوثّق الموقع؟ التأسيس: الأدوات، التثبيت، وبنية المشروع. التصميم: Clean Architecture، BLoC، حقن الاعتماديات، والتنقل. البناء: 60+ ميزة، طبقة البيانات، طبقة العرض، والتكاملات. الاختبار: Unit, Widget, Golden, Integration، والتغطية. الإطلاق: Build Flavors، Android، iOS، Web، وEdge Functions. المراقبة: Analytics، Crashlytics، وPerformance Profiler. التحسين: الذاكرة، Bundle Size، Startup Time، وLazy Loading. الحماية: الأسرار، Certificate Pinning، وقواعد Firestore/RLS. 🛠️ التقنيات المستخدمة"
+  },
+  {
+    "title": "Anti-patterns — DevAtlas",
+    "path": "anti-patterns/index.html",
+    "section": "anti-patterns",
+    "content": "Anti-patterns — DevAtlas DA DevAtlas الرئيسية حول GitHub ◐ Anti-patterns Anti-patterns أنماط شائعة ترفع التعقيد والمخاطر بلا داعٍ. بوابة القسم هذه الصفحة نقطة دخول مختصرة إلى محتوى القسم. استخدم الرابط التالي لقراءة المادة المرجعية المرتبطة. Clean Architecture ↗ ← العودة إلى DevAtlas DevAtlas Anti-patterns"
+  },
+  {
+    "title": "03 · البناء — DevAtlas",
+    "path": "build/index.html",
+    "section": "build",
+    "content": "03 · البناء — DevAtlas DA DevAtlas الرئيسية حول GitHub ◐ 03 · البناء البناء حوّل الحدود المعمارية إلى ميزات قابلة للتوسع. بوابة القسم هذه الصفحة نقطة دخول مختصرة إلى محتوى القسم. استخدم الرابط التالي لقراءة المادة المرجعية المرتبطة. دليل الميزات ↗ ← العودة إلى DevAtlas DevAtlas 03 · البناء"
+  },
+  {
+    "title": "دراسات حالة — DevAtlas",
+    "path": "case-studies/index.html",
+    "section": "case-studies",
+    "content": "دراسات حالة — DevAtlas DA DevAtlas الرئيسية حول GitHub ◐ دراسات حالة دراسات حالة أمثلة عملية تربط الكود بالقرارات الهندسية. بوابة القسم هذه الصفحة نقطة دخول مختصرة إلى محتوى القسم. استخدم الرابط التالي لقراءة المادة المرجعية المرتبطة. Flutter BLoC App ↗ ← العودة إلى DevAtlas DevAtlas دراسات حالة"
+  },
+  {
+    "title": "Cookbook — DevAtlas",
+    "path": "cookbook/index.html",
+    "section": "cookbook",
+    "content": "Cookbook — DevAtlas DA DevAtlas الرئيسية حول GitHub ◐ Cookbook Cookbook وصفات قصيرة قابلة لإعادة الاستخدام في مشاريع Flutter. بوابة القسم هذه الصفحة نقطة دخول مختصرة إلى محتوى القسم. استخدم الرابط التالي لقراءة المادة المرجعية المرتبطة. معايير BLoC ↗ ← العودة إلى DevAtlas DevAtlas Cookbook"
+  },
+  {
+    "title": "05 · الإطلاق — DevAtlas",
+    "path": "deploy/index.html",
+    "section": "deploy",
+    "content": "05 · الإطلاق — DevAtlas DA DevAtlas الرئيسية حول GitHub ◐ 05 · الإطلاق الإطلاق جهّز Android وiOS وWeb لدورة إصدار موثوقة. بوابة القسم هذه الصفحة نقطة دخول مختصرة إلى محتوى القسم. استخدم الرابط التالي لقراءة المادة المرجعية المرتبطة. النشر ↗ ← العودة إلى DevAtlas DevAtlas 05 · الإطلاق"
+  },
+  {
+    "title": "02 · التصميم — DevAtlas",
+    "path": "design/index.html",
+    "section": "design",
+    "content": "02 · التصميم — DevAtlas DA DevAtlas الرئيسية حول GitHub ◐ 02 · التصميم التصميم قرارات المعمارية، Clean Architecture، وBLoC. بوابة القسم هذه الصفحة نقطة دخول مختصرة إلى محتوى القسم. استخدم الرابط التالي لقراءة المادة المرجعية المرتبطة. المعمارية ↗ ← العودة إلى DevAtlas DevAtlas 02 · التصميم"
+  },
+  {
+    "title": "docs/CODE_QUALITY.html",
+    "path": "docs/CODE_QUALITY.html",
+    "section": "docs",
+    "content": "docs/CODE_QUALITY.html docs/CODE_QUALITY.html"
+  },
+  {
+    "title": "docs/README.html",
+    "path": "docs/README.html",
+    "section": "docs",
+    "content": "docs/README.html docs/README.html"
+  },
+  {
+    "title": "docs/SECURITY.html",
+    "path": "docs/SECURITY.html",
+    "section": "docs",
+    "content": "docs/SECURITY.html docs/SECURITY.html"
+  },
+  {
+    "title": "docs/adr/0001-architecture-and-layering.html",
+    "path": "docs/adr/0001-architecture-and-layering.html",
+    "section": "docs",
+    "content": "docs/adr/0001-architecture-and-layering.html docs/adr/0001-architecture-and-layering.html"
+  },
+  {
+    "title": "docs/adr/0002-offline-first-data.html",
+    "path": "docs/adr/0002-offline-first-data.html",
+    "section": "docs",
+    "content": "docs/adr/0002-offline-first-data.html docs/adr/0002-offline-first-data.html"
+  },
+  {
+    "title": "docs/adr/0003-deferred-feature-loading.html",
+    "path": "docs/adr/0003-deferred-feature-loading.html",
+    "section": "docs",
+    "content": "docs/adr/0003-deferred-feature-loading.html docs/adr/0003-deferred-feature-loading.html"
+  },
+  {
+    "title": "docs/adr/0004-type-safe-cubit-access.html",
+    "path": "docs/adr/0004-type-safe-cubit-access.html",
+    "section": "docs",
+    "content": "docs/adr/0004-type-safe-cubit-access.html docs/adr/0004-type-safe-cubit-access.html"
+  },
+  {
+    "title": "docs/adr/0005-interview-showcase-scope.html",
+    "path": "docs/adr/0005-interview-showcase-scope.html",
+    "section": "docs",
+    "content": "docs/adr/0005-interview-showcase-scope.html docs/adr/0005-interview-showcase-scope.html"
+  },
+  {
+    "title": "docs/adr/0006-production-readiness-demo.html",
+    "path": "docs/adr/0006-production-readiness-demo.html",
+    "section": "docs",
+    "content": "docs/adr/0006-production-readiness-demo.html docs/adr/0006-production-readiness-demo.html"
+  },
+  {
+    "title": "docs/adr/0007-blocsignal-evaluation.html",
+    "path": "docs/adr/0007-blocsignal-evaluation.html",
+    "section": "docs",
+    "content": "docs/adr/0007-blocsignal-evaluation.html docs/adr/0007-blocsignal-evaluation.html"
+  },
+  {
+    "title": "docs/adr/README.html",
+    "path": "docs/adr/README.html",
+    "section": "docs",
+    "content": "docs/adr/README.html docs/adr/README.html"
+  },
+  {
+    "title": "docs/agent_environment_setup.html",
+    "path": "docs/agent_environment_setup.html",
+    "section": "docs",
+    "content": "docs/agent_environment_setup.html docs/agent_environment_setup.html"
+  },
+  {
+    "title": "docs/agent_host_notes.html",
+    "path": "docs/agent_host_notes.html",
+    "section": "docs",
+    "content": "docs/agent_host_notes.html docs/agent_host_notes.html"
+  },
+  {
+    "title": "docs/agent_kb/adaptive_execution.html",
+    "path": "docs/agent_kb/adaptive_execution.html",
+    "section": "docs",
+    "content": "docs/agent_kb/adaptive_execution.html docs/agent_kb/adaptive_execution.html"
+  },
+  {
+    "title": "docs/agent_kb/agent_safety_contracts.html",
+    "path": "docs/agent_kb/agent_safety_contracts.html",
+    "section": "docs",
+    "content": "docs/agent_kb/agent_safety_contracts.html docs/agent_kb/agent_safety_contracts.html"
+  },
+  {
+    "title": "docs/agent_kb/cursor_automation_keychain_skip.html",
+    "path": "docs/agent_kb/cursor_automation_keychain_skip.html",
+    "section": "docs",
+    "content": "docs/agent_kb/cursor_automation_keychain_skip.html docs/agent_kb/cursor_automation_keychain_skip.html"
+  },
+  {
+    "title": "docs/agent_kb/devtools_runtime_errors.html",
+    "path": "docs/agent_kb/devtools_runtime_errors.html",
+    "section": "docs",
+    "content": "docs/agent_kb/devtools_runtime_errors.html docs/agent_kb/devtools_runtime_errors.html"
+  },
+  {
+    "title": "docs/agent_kb/host_maintenance_automation.html",
+    "path": "docs/agent_kb/host_maintenance_automation.html",
+    "section": "docs",
+    "content": "docs/agent_kb/host_maintenance_automation.html docs/agent_kb/host_maintenance_automation.html"
+  },
+  {
+    "title": "docs/agent_kb/host_parity_and_enforcement.html",
+    "path": "docs/agent_kb/host_parity_and_enforcement.html",
+    "section": "docs",
+    "content": "docs/agent_kb/host_parity_and_enforcement.html docs/agent_kb/host_parity_and_enforcement.html"
+  },
+  {
+    "title": "docs/agent_kb/legibility_and_finish_gate.html",
+    "path": "docs/agent_kb/legibility_and_finish_gate.html",
+    "section": "docs",
+    "content": "docs/agent_kb/legibility_and_finish_gate.html docs/agent_kb/legibility_and_finish_gate.html"
+  },
+  {
+    "title": "docs/agent_kb/memory_and_context_ladder.html",
+    "path": "docs/agent_kb/memory_and_context_ladder.html",
+    "section": "docs",
+    "content": "docs/agent_kb/memory_and_context_ladder.html docs/agent_kb/memory_and_context_ladder.html"
+  },
+  {
+    "title": "docs/agent_kb/multi_agent_hub.html",
+    "path": "docs/agent_kb/multi_agent_hub.html",
+    "section": "docs",
+    "content": "docs/agent_kb/multi_agent_hub.html docs/agent_kb/multi_agent_hub.html"
+  },
+  {
+    "title": "docs/agent_kb/operator_preferences_durable.html",
+    "path": "docs/agent_kb/operator_preferences_durable.html",
+    "section": "docs",
+    "content": "docs/agent_kb/operator_preferences_durable.html docs/agent_kb/operator_preferences_durable.html"
+  },
+  {
+    "title": "docs/agent_kb/package_docs_mcp.html",
+    "path": "docs/agent_kb/package_docs_mcp.html",
+    "section": "docs",
+    "content": "docs/agent_kb/package_docs_mcp.html docs/agent_kb/package_docs_mcp.html"
+  },
+  {
+    "title": "docs/agent_kb/self_improvement.html",
+    "path": "docs/agent_kb/self_improvement.html",
+    "section": "docs",
+    "content": "docs/agent_kb/self_improvement.html docs/agent_kb/self_improvement.html"
+  },
+  {
+    "title": "docs/agent_kb/specialist_tool_routes.html",
+    "path": "docs/agent_kb/specialist_tool_routes.html",
+    "section": "docs",
+    "content": "docs/agent_kb/specialist_tool_routes.html docs/agent_kb/specialist_tool_routes.html"
+  },
+  {
+    "title": "docs/agent_kb/tool_orchestration.html",
+    "path": "docs/agent_kb/tool_orchestration.html",
+    "section": "docs",
+    "content": "docs/agent_kb/tool_orchestration.html docs/agent_kb/tool_orchestration.html"
+  },
+  {
+    "title": "docs/agent_knowledge_base.html",
+    "path": "docs/agent_knowledge_base.html",
+    "section": "docs",
+    "content": "docs/agent_knowledge_base.html docs/agent_knowledge_base.html"
+  },
+  {
+    "title": "docs/agent_knowledge_base_details.html",
+    "path": "docs/agent_knowledge_base_details.html",
+    "section": "docs",
+    "content": "docs/agent_knowledge_base_details.html docs/agent_knowledge_base_details.html"
+  },
+  {
+    "title": "docs/agent_project_context.html",
+    "path": "docs/agent_project_context.html",
+    "section": "docs",
+    "content": "docs/agent_project_context.html docs/agent_project_context.html"
+  },
+  {
+    "title": "docs/agents_quick_reference.html",
+    "path": "docs/agents_quick_reference.html",
+    "section": "docs",
+    "content": "docs/agents_quick_reference.html docs/agents_quick_reference.html"
+  },
+  {
+    "title": "docs/ai/README.html",
+    "path": "docs/ai/README.html",
+    "section": "docs",
+    "content": "docs/ai/README.html docs/ai/README.html"
+  },
+  {
+    "title": "docs/ai/agent_operating_manual.html",
+    "path": "docs/ai/agent_operating_manual.html",
+    "section": "docs",
+    "content": "docs/ai/agent_operating_manual.html docs/ai/agent_operating_manual.html"
+  },
+  {
+    "title": "docs/ai/agents_appendix.html",
+    "path": "docs/ai/agents_appendix.html",
+    "section": "docs",
+    "content": "docs/ai/agents_appendix.html docs/ai/agents_appendix.html"
+  },
+  {
+    "title": "docs/ai/ai_failure_risks.html",
+    "path": "docs/ai/ai_failure_risks.html",
+    "section": "docs",
+    "content": "docs/ai/ai_failure_risks.html docs/ai/ai_failure_risks.html"
+  },
+  {
+    "title": "docs/ai/aidlc_workflow.html",
+    "path": "docs/ai/aidlc_workflow.html",
+    "section": "docs",
+    "content": "docs/ai/aidlc_workflow.html docs/ai/aidlc_workflow.html"
+  },
+  {
+    "title": "docs/ai/best_areas_for_ai_agents.html",
+    "path": "docs/ai/best_areas_for_ai_agents.html",
+    "section": "docs",
+    "content": "docs/ai/best_areas_for_ai_agents.html docs/ai/best_areas_for_ai_agents.html"
+  },
+  {
+    "title": "docs/ai/code_review_graph.html",
+    "path": "docs/ai/code_review_graph.html",
+    "section": "docs",
+    "content": "docs/ai/code_review_graph.html docs/ai/code_review_graph.html"
+  },
+  {
+    "title": "docs/ai/context_loading.html",
+    "path": "docs/ai/context_loading.html",
+    "section": "docs",
+    "content": "docs/ai/context_loading.html docs/ai/context_loading.html"
+  },
+  {
+    "title": "docs/ai/contracts.html",
+    "path": "docs/ai/contracts.html",
+    "section": "docs",
+    "content": "docs/ai/contracts.html docs/ai/contracts.html"
+  },
+  {
+    "title": "docs/ai/decision_log.html",
+    "path": "docs/ai/decision_log.html",
+    "section": "docs",
+    "content": "docs/ai/decision_log.html docs/ai/decision_log.html"
+  },
+  {
+    "title": "docs/ai/github_mcp_guide.html",
+    "path": "docs/ai/github_mcp_guide.html",
+    "section": "docs",
+    "content": "docs/ai/github_mcp_guide.html docs/ai/github_mcp_guide.html"
+  },
+  {
+    "title": "docs/ai/governance.html",
+    "path": "docs/ai/governance.html",
+    "section": "docs",
+    "content": "docs/ai/governance.html docs/ai/governance.html"
+  },
+  {
+    "title": "docs/ai/gstack_integration.html",
+    "path": "docs/ai/gstack_integration.html",
+    "section": "docs",
+    "content": "docs/ai/gstack_integration.html docs/ai/gstack_integration.html"
+  },
+  {
+    "title": "docs/ai/harness_auto_maintenance.html",
+    "path": "docs/ai/harness_auto_maintenance.html",
+    "section": "docs",
+    "content": "docs/ai/harness_auto_maintenance.html docs/ai/harness_auto_maintenance.html"
+  },
+  {
+    "title": "docs/ai/harness_scorecard.html",
+    "path": "docs/ai/harness_scorecard.html",
+    "section": "docs",
+    "content": "docs/ai/harness_scorecard.html docs/ai/harness_scorecard.html"
+  },
+  {
+    "title": "docs/ai/prompt_patterns.html",
+    "path": "docs/ai/prompt_patterns.html",
+    "section": "docs",
+    "content": "docs/ai/prompt_patterns.html docs/ai/prompt_patterns.html"
+  },
+  {
+    "title": "docs/ai/repo_map.html",
+    "path": "docs/ai/repo_map.html",
+    "section": "docs",
+    "content": "docs/ai/repo_map.html docs/ai/repo_map.html"
+  },
+  {
+    "title": "docs/ai/repomix_profiles.html",
+    "path": "docs/ai/repomix_profiles.html",
+    "section": "docs",
+    "content": "docs/ai/repomix_profiles.html docs/ai/repomix_profiles.html"
+  },
+  {
+    "title": "docs/ai/skill_routing.html",
+    "path": "docs/ai/skill_routing.html",
+    "section": "docs",
+    "content": "docs/ai/skill_routing.html docs/ai/skill_routing.html"
+  },
+  {
+    "title": "docs/ai/supabase_mcp_verification.html",
+    "path": "docs/ai/supabase_mcp_verification.html",
+    "section": "docs",
+    "content": "docs/ai/supabase_mcp_verification.html docs/ai/supabase_mcp_verification.html"
+  },
+  {
+    "title": "docs/ai-workflow.html",
+    "path": "docs/ai-workflow.html",
+    "section": "docs",
+    "content": "docs/ai-workflow.html docs/ai-workflow.html"
+  },
+  {
+    "title": "docs/ai_code_review_protocol.html",
+    "path": "docs/ai_code_review_protocol.html",
+    "section": "docs",
+    "content": "docs/ai_code_review_protocol.html docs/ai_code_review_protocol.html"
+  },
+  {
+    "title": "docs/architecture/MOBILE_BACKEND_BOUNDARIES.html",
+    "path": "docs/architecture/MOBILE_BACKEND_BOUNDARIES.html",
+    "section": "docs",
+    "content": "docs/architecture/MOBILE_BACKEND_BOUNDARIES.html docs/architecture/MOBILE_BACKEND_BOUNDARIES.html"
+  },
+  {
+    "title": "docs/architecture/README.html",
+    "path": "docs/architecture/README.html",
+    "section": "docs",
+    "content": "docs/architecture/README.html docs/architecture/README.html"
+  },
+  {
+    "title": "docs/architecture/app_initialization_and_feature_control.html",
+    "path": "docs/architecture/app_initialization_and_feature_control.html",
+    "section": "docs",
+    "content": "docs/architecture/app_initialization_and_feature_control.html docs/architecture/app_initialization_and_feature_control.html"
+  },
+  {
+    "title": "docs/architecture/architecture_lazy_loading_and_flow.html",
+    "path": "docs/architecture/architecture_lazy_loading_and_flow.html",
+    "section": "docs",
+    "content": "docs/architecture/architecture_lazy_loading_and_flow.html docs/architecture/architecture_lazy_loading_and_flow.html"
+  },
+  {
+    "title": "docs/architecture/compile_time_safety.html",
+    "path": "docs/architecture/compile_time_safety.html",
+    "section": "docs",
+    "content": "docs/architecture/compile_time_safety.html docs/architecture/compile_time_safety.html"
+  },
+  {
+    "title": "docs/architecture/complex_feature_readme_template.html",
+    "path": "docs/architecture/complex_feature_readme_template.html",
+    "section": "docs",
+    "content": "docs/architecture/complex_feature_readme_template.html docs/architecture/complex_feature_readme_template.html"
+  },
+  {
+    "title": "docs/architecture/custom_painter_and_render_object.html",
+    "path": "docs/architecture/custom_painter_and_render_object.html",
+    "section": "docs",
+    "content": "docs/architecture/custom_painter_and_render_object.html docs/architecture/custom_painter_and_render_object.html"
+  },
+  {
+    "title": "docs/architecture/dry_principles.html",
+    "path": "docs/architecture/dry_principles.html",
+    "section": "docs",
+    "content": "docs/architecture/dry_principles.html docs/architecture/dry_principles.html"
+  },
+  {
+    "title": "docs/architecture/feature_brief_scaffold_example.html",
+    "path": "docs/architecture/feature_brief_scaffold_example.html",
+    "section": "docs",
+    "content": "docs/architecture/feature_brief_scaffold_example.html docs/architecture/feature_brief_scaffold_example.html"
+  },
+  {
+    "title": "docs/architecture/feature_structure_contract.html",
+    "path": "docs/architecture/feature_structure_contract.html",
+    "section": "docs",
+    "content": "docs/architecture/feature_structure_contract.html docs/architecture/feature_structure_contract.html"
+  },
+  {
+    "title": "docs/architecture/flutter_layout_constraints.html",
+    "path": "docs/architecture/flutter_layout_constraints.html",
+    "section": "docs",
+    "content": "docs/architecture/flutter_layout_constraints.html docs/architecture/flutter_layout_constraints.html"
+  },
+  {
+    "title": "docs/architecture/freezed_usage_analysis.html",
+    "path": "docs/architecture/freezed_usage_analysis.html",
+    "section": "docs",
+    "content": "docs/architecture/freezed_usage_analysis.html docs/architecture/freezed_usage_analysis.html"
+  },
+  {
+    "title": "docs/architecture/reduce_surprise_patterns.html",
+    "path": "docs/architecture/reduce_surprise_patterns.html",
+    "section": "docs",
+    "content": "docs/architecture/reduce_surprise_patterns.html docs/architecture/reduce_surprise_patterns.html"
+  },
+  {
+    "title": "docs/architecture/reference_features.html",
+    "path": "docs/architecture/reference_features.html",
+    "section": "docs",
+    "content": "docs/architecture/reference_features.html docs/architecture/reference_features.html"
+  },
+  {
+    "title": "docs/architecture/rust_ffi_secure_core_bridge.html",
+    "path": "docs/architecture/rust_ffi_secure_core_bridge.html",
+    "section": "docs",
+    "content": "docs/architecture/rust_ffi_secure_core_bridge.html docs/architecture/rust_ffi_secure_core_bridge.html"
+  },
+  {
+    "title": "docs/architecture/separation_of_concerns.html",
+    "path": "docs/architecture/separation_of_concerns.html",
+    "section": "docs",
+    "content": "docs/architecture/separation_of_concerns.html docs/architecture/separation_of_concerns.html"
+  },
+  {
+    "title": "docs/architecture/solid_principles.html",
+    "path": "docs/architecture/solid_principles.html",
+    "section": "docs",
+    "content": "docs/architecture/solid_principles.html docs/architecture/solid_principles.html"
+  },
+  {
+    "title": "docs/architecture/state_management_choice.html",
+    "path": "docs/architecture/state_management_choice.html",
+    "section": "docs",
+    "content": "docs/architecture/state_management_choice.html docs/architecture/state_management_choice.html"
+  },
+  {
+    "title": "docs/architecture/tradeoffs_and_future.html",
+    "path": "docs/architecture/tradeoffs_and_future.html",
+    "section": "docs",
+    "content": "docs/architecture/tradeoffs_and_future.html docs/architecture/tradeoffs_and_future.html"
+  },
+  {
+    "title": "docs/architecture/use_case_dto_policy.html",
+    "path": "docs/architecture/use_case_dto_policy.html",
+    "section": "docs",
+    "content": "docs/architecture/use_case_dto_policy.html docs/architecture/use_case_dto_policy.html"
+  },
+  {
+    "title": "docs/architecture.html",
+    "path": "docs/architecture.html",
+    "section": "docs",
+    "content": "docs/architecture.html docs/architecture.html"
+  },
+  {
+    "title": "docs/architecture_details.html",
+    "path": "docs/architecture_details.html",
+    "section": "docs",
+    "content": "docs/architecture_details.html docs/architecture_details.html"
+  },
+  {
+    "title": "docs/audits/README.html",
+    "path": "docs/audits/README.html",
+    "section": "docs",
+    "content": "docs/audits/README.html docs/audits/README.html"
+  },
+  {
+    "title": "docs/audits/architecture_review_2026-06.html",
+    "path": "docs/audits/architecture_review_2026-06.html",
+    "section": "docs",
+    "content": "docs/audits/architecture_review_2026-06.html docs/audits/architecture_review_2026-06.html"
+  },
+  {
+    "title": "docs/audits/auth_sync_lifecycle_reliability_remeasure_review_2026-08-10.html",
+    "path": "docs/audits/auth_sync_lifecycle_reliability_remeasure_review_2026-08-10.html",
+    "section": "docs",
+    "content": "docs/audits/auth_sync_lifecycle_reliability_remeasure_review_2026-08-10.html docs/audits/auth_sync_lifecycle_reliability_remeasure_review_2026-08-10.html"
+  },
+  {
+    "title": "docs/audits/clean_code_debt_closeout_review_2026-08-05.html",
+    "path": "docs/audits/clean_code_debt_closeout_review_2026-08-05.html",
+    "section": "docs",
+    "content": "docs/audits/clean_code_debt_closeout_review_2026-08-05.html docs/audits/clean_code_debt_closeout_review_2026-08-05.html"
+  },
+  {
+    "title": "docs/audits/code_quality_baseline_2026-06-03.html",
+    "path": "docs/audits/code_quality_baseline_2026-06-03.html",
+    "section": "docs",
+    "content": "docs/audits/code_quality_baseline_2026-06-03.html docs/audits/code_quality_baseline_2026-06-03.html"
+  },
+  {
+    "title": "docs/audits/code_quality_baseline_spikes_2026-06-03.html",
+    "path": "docs/audits/code_quality_baseline_spikes_2026-06-03.html",
+    "section": "docs",
+    "content": "docs/audits/code_quality_baseline_spikes_2026-06-03.html docs/audits/code_quality_baseline_spikes_2026-06-03.html"
+  },
+  {
+    "title": "docs/audits/dedup_matrix_2026-05-22.html",
+    "path": "docs/audits/dedup_matrix_2026-05-22.html",
+    "section": "docs",
+    "content": "docs/audits/dedup_matrix_2026-05-22.html docs/audits/dedup_matrix_2026-05-22.html"
+  },
+  {
+    "title": "docs/audits/maintainability_baseline_review_2026-07-10.html",
+    "path": "docs/audits/maintainability_baseline_review_2026-07-10.html",
+    "section": "docs",
+    "content": "docs/audits/maintainability_baseline_review_2026-07-10.html docs/audits/maintainability_baseline_review_2026-07-10.html"
+  },
+  {
+    "title": "docs/audits/memory_quality_wave_a_review_2026-07-17.html",
+    "path": "docs/audits/memory_quality_wave_a_review_2026-07-17.html",
+    "section": "docs",
+    "content": "docs/audits/memory_quality_wave_a_review_2026-07-17.html docs/audits/memory_quality_wave_a_review_2026-07-17.html"
+  },
+  {
+    "title": "docs/audits/memory_quality_wave_b0_review_2026-07-17.html",
+    "path": "docs/audits/memory_quality_wave_b0_review_2026-07-17.html",
+    "section": "docs",
+    "content": "docs/audits/memory_quality_wave_b0_review_2026-07-17.html docs/audits/memory_quality_wave_b0_review_2026-07-17.html"
+  },
+  {
+    "title": "docs/audits/memory_quality_wave_b1_review_2026-07-17.html",
+    "path": "docs/audits/memory_quality_wave_b1_review_2026-07-17.html",
+    "section": "docs",
+    "content": "docs/audits/memory_quality_wave_b1_review_2026-07-17.html docs/audits/memory_quality_wave_b1_review_2026-07-17.html"
+  },
+  {
+    "title": "docs/audits/mobile_backend_integration_hardening_baseline_2026-07-16.html",
+    "path": "docs/audits/mobile_backend_integration_hardening_baseline_2026-07-16.html",
+    "section": "docs",
+    "content": "docs/audits/mobile_backend_integration_hardening_baseline_2026-07-16.html docs/audits/mobile_backend_integration_hardening_baseline_2026-07-16.html"
+  },
+  {
+    "title": "docs/audits/mobile_backend_integration_hardening_final_2026-07-16.html",
+    "path": "docs/audits/mobile_backend_integration_hardening_final_2026-07-16.html",
+    "section": "docs",
+    "content": "docs/audits/mobile_backend_integration_hardening_final_2026-07-16.html docs/audits/mobile_backend_integration_hardening_final_2026-07-16.html"
+  },
+  {
+    "title": "docs/audits/portfolio_quality_review_2026-07-09.html",
+    "path": "docs/audits/portfolio_quality_review_2026-07-09.html",
+    "section": "docs",
+    "content": "docs/audits/portfolio_quality_review_2026-07-09.html docs/audits/portfolio_quality_review_2026-07-09.html"
+  },
+  {
+    "title": "docs/audits/quality_remeasure_review_2026-08-04.html",
+    "path": "docs/audits/quality_remeasure_review_2026-08-04.html",
+    "section": "docs",
+    "content": "docs/audits/quality_remeasure_review_2026-08-04.html docs/audits/quality_remeasure_review_2026-08-04.html"
+  },
+  {
+    "title": "docs/audits/senior_engineering_judgment_guidance_review_2026-09.html",
+    "path": "docs/audits/senior_engineering_judgment_guidance_review_2026-09.html",
+    "section": "docs",
+    "content": "docs/audits/senior_engineering_judgment_guidance_review_2026-09.html docs/audits/senior_engineering_judgment_guidance_review_2026-09.html"
+  },
+  {
+    "title": "docs/audits/senior_patterns_review_2026-06.html",
+    "path": "docs/audits/senior_patterns_review_2026-06.html",
+    "section": "docs",
+    "content": "docs/audits/senior_patterns_review_2026-06.html docs/audits/senior_patterns_review_2026-06.html"
+  },
+  {
+    "title": "docs/audits/staff_production_review_2026-06-15.html",
+    "path": "docs/audits/staff_production_review_2026-06-15.html",
+    "section": "docs",
+    "content": "docs/audits/staff_production_review_2026-06-15.html docs/audits/staff_production_review_2026-06-15.html"
+  },
+  {
+    "title": "docs/authentication.html",
+    "path": "docs/authentication.html",
+    "section": "docs",
+    "content": "docs/authentication.html docs/authentication.html"
+  },
+  {
+    "title": "docs/backend/API_CONTRACT_GUIDE.html",
+    "path": "docs/backend/API_CONTRACT_GUIDE.html",
+    "section": "docs",
+    "content": "docs/backend/API_CONTRACT_GUIDE.html docs/backend/API_CONTRACT_GUIDE.html"
+  },
+  {
+    "title": "docs/backend/MOBILE_BACKEND_DEFERRED_WORK.html",
+    "path": "docs/backend/MOBILE_BACKEND_DEFERRED_WORK.html",
+    "section": "docs",
+    "content": "docs/backend/MOBILE_BACKEND_DEFERRED_WORK.html docs/backend/MOBILE_BACKEND_DEFERRED_WORK.html"
+  },
+  {
+    "title": "docs/bloc/cubit_file_template.html",
+    "path": "docs/bloc/cubit_file_template.html",
+    "section": "docs",
+    "content": "docs/bloc/cubit_file_template.html docs/bloc/cubit_file_template.html"
+  },
+  {
+    "title": "docs/bloc_standards.html",
+    "path": "docs/bloc_standards.html",
+    "section": "docs",
+    "content": "docs/bloc_standards.html docs/bloc_standards.html"
+  },
+  {
+    "title": "docs/case_studies/README.html",
+    "path": "docs/case_studies/README.html",
+    "section": "docs",
+    "content": "docs/case_studies/README.html docs/case_studies/README.html"
+  },
+  {
+    "title": "docs/case_studies/dentists.html",
+    "path": "docs/case_studies/dentists.html",
+    "section": "docs",
+    "content": "docs/case_studies/dentists.html docs/case_studies/dentists.html"
+  },
+  {
+    "title": "docs/case_studies/engineering/macos_dependency_compatibility.html",
+    "path": "docs/case_studies/engineering/macos_dependency_compatibility.html",
+    "section": "docs",
+    "content": "docs/case_studies/engineering/macos_dependency_compatibility.html docs/case_studies/engineering/macos_dependency_compatibility.html"
+  },
+  {
+    "title": "docs/case_studies/engineering/mobile_release_secret_boundary.html",
+    "path": "docs/case_studies/engineering/mobile_release_secret_boundary.html",
+    "section": "docs",
+    "content": "docs/case_studies/engineering/mobile_release_secret_boundary.html docs/case_studies/engineering/mobile_release_secret_boundary.html"
+  },
+  {
+    "title": "docs/case_studies/engineering/social_feed_offline_ownership.html",
+    "path": "docs/case_studies/engineering/social_feed_offline_ownership.html",
+    "section": "docs",
+    "content": "docs/case_studies/engineering/social_feed_offline_ownership.html docs/case_studies/engineering/social_feed_offline_ownership.html"
+  },
+  {
+    "title": "docs/case_studies/engineering/todo_measurement_gated_performance.html",
+    "path": "docs/case_studies/engineering/todo_measurement_gated_performance.html",
+    "section": "docs",
+    "content": "docs/case_studies/engineering/todo_measurement_gated_performance.html docs/case_studies/engineering/todo_measurement_gated_performance.html"
+  },
+  {
+    "title": "docs/changes/2026-02-23_code_improvements.html",
+    "path": "docs/changes/2026-02-23_code_improvements.html",
+    "section": "docs",
+    "content": "docs/changes/2026-02-23_code_improvements.html docs/changes/2026-02-23_code_improvements.html"
+  },
+  {
+    "title": "docs/changes/2026-02-23_code_quality_plan.html",
+    "path": "docs/changes/2026-02-23_code_quality_plan.html",
+    "section": "docs",
+    "content": "docs/changes/2026-02-23_code_quality_plan.html docs/changes/2026-02-23_code_quality_plan.html"
+  },
+  {
+    "title": "docs/changes/2026-03-24_agent_output_optimization_purpose.html",
+    "path": "docs/changes/2026-03-24_agent_output_optimization_purpose.html",
+    "section": "docs",
+    "content": "docs/changes/2026-03-24_agent_output_optimization_purpose.html docs/changes/2026-03-24_agent_output_optimization_purpose.html"
+  },
+  {
+    "title": "docs/changes/2026-04-01_dentist_case_study_demo_plan.html",
+    "path": "docs/changes/2026-04-01_dentist_case_study_demo_plan.html",
+    "section": "docs",
+    "content": "docs/changes/2026-04-01_dentist_case_study_demo_plan.html docs/changes/2026-04-01_dentist_case_study_demo_plan.html"
+  },
+  {
+    "title": "docs/changes/2026-05-04_hive_schema_migrations_full_migrate_todo_counter.html",
+    "path": "docs/changes/2026-05-04_hive_schema_migrations_full_migrate_todo_counter.html",
+    "section": "docs",
+    "content": "docs/changes/2026-05-04_hive_schema_migrations_full_migrate_todo_counter.html docs/changes/2026-05-04_hive_schema_migrations_full_migrate_todo_counter.html"
+  },
+  {
+    "title": "docs/changes/2026-05-05_codex_context_navigation_ladder.html",
+    "path": "docs/changes/2026-05-05_codex_context_navigation_ladder.html",
+    "section": "docs",
+    "content": "docs/changes/2026-05-05_codex_context_navigation_ladder.html docs/changes/2026-05-05_codex_context_navigation_ladder.html"
+  },
+  {
+    "title": "docs/changes/2026-05-12_cursor_context_baseline_and_trim.html",
+    "path": "docs/changes/2026-05-12_cursor_context_baseline_and_trim.html",
+    "section": "docs",
+    "content": "docs/changes/2026-05-12_cursor_context_baseline_and_trim.html docs/changes/2026-05-12_cursor_context_baseline_and_trim.html"
+  },
+  {
+    "title": "docs/changes/2026-05-12_modular_architecture_plan_implementation.html",
+    "path": "docs/changes/2026-05-12_modular_architecture_plan_implementation.html",
+    "section": "docs",
+    "content": "docs/changes/2026-05-12_modular_architecture_plan_implementation.html docs/changes/2026-05-12_modular_architecture_plan_implementation.html"
+  },
+  {
+    "title": "docs/changes/2026-05-12_senior_quality_hotspots_audit.html",
+    "path": "docs/changes/2026-05-12_senior_quality_hotspots_audit.html",
+    "section": "docs",
+    "content": "docs/changes/2026-05-12_senior_quality_hotspots_audit.html docs/changes/2026-05-12_senior_quality_hotspots_audit.html"
+  },
+  {
+    "title": "docs/changes/2026-05-14_json_utf8_bytes_decode_and_hf_bytes.html",
+    "path": "docs/changes/2026-05-14_json_utf8_bytes_decode_and_hf_bytes.html",
+    "section": "docs",
+    "content": "docs/changes/2026-05-14_json_utf8_bytes_decode_and_hf_bytes.html docs/changes/2026-05-14_json_utf8_bytes_decode_and_hf_bytes.html"
+  },
+  {
+    "title": "docs/changes/2026-05-17_cursor_agent_memory_dedupe.html",
+    "path": "docs/changes/2026-05-17_cursor_agent_memory_dedupe.html",
+    "section": "docs",
+    "content": "docs/changes/2026-05-17_cursor_agent_memory_dedupe.html docs/changes/2026-05-17_cursor_agent_memory_dedupe.html"
+  },
+  {
+    "title": "docs/changes/2026-05-17_global_agent_skills_install_trim.html",
+    "path": "docs/changes/2026-05-17_global_agent_skills_install_trim.html",
+    "section": "docs",
+    "content": "docs/changes/2026-05-17_global_agent_skills_install_trim.html docs/changes/2026-05-17_global_agent_skills_install_trim.html"
+  },
+  {
+    "title": "docs/changes/2026-05-20_checklist_quality_gates.html",
+    "path": "docs/changes/2026-05-20_checklist_quality_gates.html",
+    "section": "docs",
+    "content": "docs/changes/2026-05-20_checklist_quality_gates.html docs/changes/2026-05-20_checklist_quality_gates.html"
+  },
+  {
+    "title": "docs/changes/2026-05-21_agent_automated_delivery_loop.html",
+    "path": "docs/changes/2026-05-21_agent_automated_delivery_loop.html",
+    "section": "docs",
+    "content": "docs/changes/2026-05-21_agent_automated_delivery_loop.html docs/changes/2026-05-21_agent_automated_delivery_loop.html"
+  },
+  {
+    "title": "docs/changes/2026-05-21_arch_001_002_case_study_decouple.html",
+    "path": "docs/changes/2026-05-21_arch_001_002_case_study_decouple.html",
+    "section": "docs",
+    "content": "docs/changes/2026-05-21_arch_001_002_case_study_decouple.html docs/changes/2026-05-21_arch_001_002_case_study_decouple.html"
+  },
+  {
+    "title": "docs/changes/2026-05-21_firebase_secret_history_scrub.html",
+    "path": "docs/changes/2026-05-21_firebase_secret_history_scrub.html",
+    "section": "docs",
+    "content": "docs/changes/2026-05-21_firebase_secret_history_scrub.html docs/changes/2026-05-21_firebase_secret_history_scrub.html"
+  },
+  {
+    "title": "docs/changes/2026-05-22_agent-context-baseline.html",
+    "path": "docs/changes/2026-05-22_agent-context-baseline.html",
+    "section": "docs",
+    "content": "docs/changes/2026-05-22_agent-context-baseline.html docs/changes/2026-05-22_agent-context-baseline.html"
+  },
+  {
+    "title": "docs/changes/2026-05-22_agent-context-optimization.html",
+    "path": "docs/changes/2026-05-22_agent-context-optimization.html",
+    "section": "docs",
+    "content": "docs/changes/2026-05-22_agent-context-optimization.html docs/changes/2026-05-22_agent-context-optimization.html"
+  },
+  {
+    "title": "docs/changes/2026-05-22_agent-memory-auto-maintain.html",
+    "path": "docs/changes/2026-05-22_agent-memory-auto-maintain.html",
+    "section": "docs",
+    "content": "docs/changes/2026-05-22_agent-memory-auto-maintain.html docs/changes/2026-05-22_agent-memory-auto-maintain.html"
+  },
+  {
+    "title": "docs/changes/2026-05-22_agent-memory-ladder-dedupe.html",
+    "path": "docs/changes/2026-05-22_agent-memory-ladder-dedupe.html",
+    "section": "docs",
+    "content": "docs/changes/2026-05-22_agent-memory-ladder-dedupe.html docs/changes/2026-05-22_agent-memory-ladder-dedupe.html"
+  },
+  {
+    "title": "docs/changes/2026-05-22_codeql-advanced-setup.html",
+    "path": "docs/changes/2026-05-22_codeql-advanced-setup.html",
+    "section": "docs",
+    "content": "docs/changes/2026-05-22_codeql-advanced-setup.html docs/changes/2026-05-22_codeql-advanced-setup.html"
+  },
+  {
+    "title": "docs/changes/2026-05-22_renovate-dashboard-issue-2.html",
+    "path": "docs/changes/2026-05-22_renovate-dashboard-issue-2.html",
+    "section": "docs",
+    "content": "docs/changes/2026-05-22_renovate-dashboard-issue-2.html docs/changes/2026-05-22_renovate-dashboard-issue-2.html"
+  },
+  {
+    "title": "docs/changes/2026-05-22_tests-as-feature-definition.html",
+    "path": "docs/changes/2026-05-22_tests-as-feature-definition.html",
+    "section": "docs",
+    "content": "docs/changes/2026-05-22_tests-as-feature-definition.html docs/changes/2026-05-22_tests-as-feature-definition.html"
+  },
+  {
+    "title": "docs/changes/2026-06-02_agent_doc_line_budget.html",
+    "path": "docs/changes/2026-06-02_agent_doc_line_budget.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-02_agent_doc_line_budget.html docs/changes/2026-06-02_agent_doc_line_budget.html"
+  },
+  {
+    "title": "docs/changes/2026-06-02_agent_self_improvement_stack.html",
+    "path": "docs/changes/2026-06-02_agent_self_improvement_stack.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-02_agent_self_improvement_stack.html docs/changes/2026-06-02_agent_self_improvement_stack.html"
+  },
+  {
+    "title": "docs/changes/2026-06-03_checklist_warn_gates_promoted.html",
+    "path": "docs/changes/2026-06-03_checklist_warn_gates_promoted.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-03_checklist_warn_gates_promoted.html docs/changes/2026-06-03_checklist_warn_gates_promoted.html"
+  },
+  {
+    "title": "docs/changes/2026-06-03_code-quality-baseline-gates-graphql-app-error.html",
+    "path": "docs/changes/2026-06-03_code-quality-baseline-gates-graphql-app-error.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-03_code-quality-baseline-gates-graphql-app-error.html docs/changes/2026-06-03_code-quality-baseline-gates-graphql-app-error.html"
+  },
+  {
+    "title": "docs/changes/2026-06-03_map-sample-load-guard.html",
+    "path": "docs/changes/2026-06-03_map-sample-load-guard.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-03_map-sample-load-guard.html docs/changes/2026-06-03_map-sample-load-guard.html"
+  },
+  {
+    "title": "docs/changes/2026-06-03_quality-phase2-gates-fail-maps-apperror.html",
+    "path": "docs/changes/2026-06-03_quality-phase2-gates-fail-maps-apperror.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-03_quality-phase2-gates-fail-maps-apperror.html docs/changes/2026-06-03_quality-phase2-gates-fail-maps-apperror.html"
+  },
+  {
+    "title": "docs/changes/2026-06-03_quality-program-waves-1-2-closeout.html",
+    "path": "docs/changes/2026-06-03_quality-program-waves-1-2-closeout.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-03_quality-program-waves-1-2-closeout.html docs/changes/2026-06-03_quality-program-waves-1-2-closeout.html"
+  },
+  {
+    "title": "docs/changes/2026-06-03_renovate-config-issue-277.html",
+    "path": "docs/changes/2026-06-03_renovate-config-issue-277.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-03_renovate-config-issue-277.html docs/changes/2026-06-03_renovate-config-issue-277.html"
+  },
+  {
+    "title": "docs/changes/2026-06-03_renovate-dashboard-issue-2.html",
+    "path": "docs/changes/2026-06-03_renovate-dashboard-issue-2.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-03_renovate-dashboard-issue-2.html docs/changes/2026-06-03_renovate-dashboard-issue-2.html"
+  },
+  {
+    "title": "docs/changes/2026-06-03_swiftpm-google-maps-sdk10.html",
+    "path": "docs/changes/2026-06-03_swiftpm-google-maps-sdk10.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-03_swiftpm-google-maps-sdk10.html docs/changes/2026-06-03_swiftpm-google-maps-sdk10.html"
+  },
+  {
+    "title": "docs/changes/2026-06-04_agent_docs_token_compression.html",
+    "path": "docs/changes/2026-06-04_agent_docs_token_compression.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-04_agent_docs_token_compression.html docs/changes/2026-06-04_agent_docs_token_compression.html"
+  },
+  {
+    "title": "docs/changes/2026-06-04_agent_host_maintain_automation.html",
+    "path": "docs/changes/2026-06-04_agent_host_maintain_automation.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-04_agent_host_maintain_automation.html docs/changes/2026-06-04_agent_host_maintain_automation.html"
+  },
+  {
+    "title": "docs/changes/2026-06-04_event-bus-demo-from-example.html",
+    "path": "docs/changes/2026-06-04_event-bus-demo-from-example.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-04_event-bus-demo-from-example.html docs/changes/2026-06-04_event-bus-demo-from-example.html"
+  },
+  {
+    "title": "docs/changes/2026-06-04_realtime-market-watch-on-cache-failure.html",
+    "path": "docs/changes/2026-06-04_realtime-market-watch-on-cache-failure.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-04_realtime-market-watch-on-cache-failure.html docs/changes/2026-06-04_realtime-market-watch-on-cache-failure.html"
+  },
+  {
+    "title": "docs/changes/2026-06-04_review_protocol_compression.html",
+    "path": "docs/changes/2026-06-04_review_protocol_compression.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-04_review_protocol_compression.html docs/changes/2026-06-04_review_protocol_compression.html"
+  },
+  {
+    "title": "docs/changes/2026-06-04_skill_budget_refresh.html",
+    "path": "docs/changes/2026-06-04_skill_budget_refresh.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-04_skill_budget_refresh.html docs/changes/2026-06-04_skill_budget_refresh.html"
+  },
+  {
+    "title": "docs/changes/2026-06-04_vendor_plugin_inventory_split.html",
+    "path": "docs/changes/2026-06-04_vendor_plugin_inventory_split.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-04_vendor_plugin_inventory_split.html docs/changes/2026-06-04_vendor_plugin_inventory_split.html"
+  },
+  {
+    "title": "docs/changes/2026-06-05_apple-debug-hive-storage.html",
+    "path": "docs/changes/2026-06-05_apple-debug-hive-storage.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-05_apple-debug-hive-storage.html docs/changes/2026-06-05_apple-debug-hive-storage.html"
+  },
+  {
+    "title": "docs/changes/2026-06-05_skill_routing.html",
+    "path": "docs/changes/2026-06-05_skill_routing.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-05_skill_routing.html docs/changes/2026-06-05_skill_routing.html"
+  },
+  {
+    "title": "docs/changes/2026-06-06_auth-repository-presentation-seams.html",
+    "path": "docs/changes/2026-06-06_auth-repository-presentation-seams.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-06_auth-repository-presentation-seams.html docs/changes/2026-06-06_auth-repository-presentation-seams.html"
+  },
+  {
+    "title": "docs/changes/2026-06-06_common-page-layout-appbar-widening.html",
+    "path": "docs/changes/2026-06-06_common-page-layout-appbar-widening.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-06_common-page-layout-appbar-widening.html docs/changes/2026-06-06_common-page-layout-appbar-widening.html"
+  },
+  {
+    "title": "docs/changes/2026-06-06_guest-sign-in-ios-simulator.html",
+    "path": "docs/changes/2026-06-06_guest-sign-in-ios-simulator.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-06_guest-sign-in-ios-simulator.html docs/changes/2026-06-06_guest-sign-in-ios-simulator.html"
+  },
+  {
+    "title": "docs/changes/2026-06-07_layering-optimization.html",
+    "path": "docs/changes/2026-06-07_layering-optimization.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-07_layering-optimization.html docs/changes/2026-06-07_layering-optimization.html"
+  },
+  {
+    "title": "docs/changes/2026-06-07_todo-sync-banner-not-on-page.html",
+    "path": "docs/changes/2026-06-07_todo-sync-banner-not-on-page.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-07_todo-sync-banner-not-on-page.html docs/changes/2026-06-07_todo-sync-banner-not-on-page.html"
+  },
+  {
+    "title": "docs/changes/2026-06-08_agent_doc_dedup.html",
+    "path": "docs/changes/2026-06-08_agent_doc_dedup.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-08_agent_doc_dedup.html docs/changes/2026-06-08_agent_doc_dedup.html"
+  },
+  {
+    "title": "docs/changes/2026-06-08_ai_failure_risk_minimization.html",
+    "path": "docs/changes/2026-06-08_ai_failure_risk_minimization.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-08_ai_failure_risk_minimization.html docs/changes/2026-06-08_ai_failure_risk_minimization.html"
+  },
+  {
+    "title": "docs/changes/2026-06-08_ca_mvvm_runtime_package_docs_harness.html",
+    "path": "docs/changes/2026-06-08_ca_mvvm_runtime_package_docs_harness.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-08_ca_mvvm_runtime_package_docs_harness.html docs/changes/2026-06-08_ca_mvvm_runtime_package_docs_harness.html"
+  },
+  {
+    "title": "docs/changes/2026-06-08_cursor_codex_harness_max_score.html",
+    "path": "docs/changes/2026-06-08_cursor_codex_harness_max_score.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-08_cursor_codex_harness_max_score.html docs/changes/2026-06-08_cursor_codex_harness_max_score.html"
+  },
+  {
+    "title": "docs/changes/2026-06-08_file_length_lint_qg-d02.html",
+    "path": "docs/changes/2026-06-08_file_length_lint_qg-d02.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-08_file_length_lint_qg-d02.html docs/changes/2026-06-08_file_length_lint_qg-d02.html"
+  },
+  {
+    "title": "docs/changes/2026-06-08_harness_auto_maintenance.html",
+    "path": "docs/changes/2026-06-08_harness_auto_maintenance.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-08_harness_auto_maintenance.html docs/changes/2026-06-08_harness_auto_maintenance.html"
+  },
+  {
+    "title": "docs/changes/2026-06-08_harness_fill_gaps.html",
+    "path": "docs/changes/2026-06-08_harness_fill_gaps.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-08_harness_fill_gaps.html docs/changes/2026-06-08_harness_fill_gaps.html"
+  },
+  {
+    "title": "docs/changes/2026-06-08_harness_quick_wins.html",
+    "path": "docs/changes/2026-06-08_harness_quick_wins.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-08_harness_quick_wins.html docs/changes/2026-06-08_harness_quick_wins.html"
+  },
+  {
+    "title": "docs/changes/2026-06-08_native_platform_showcase_feature_brief.html",
+    "path": "docs/changes/2026-06-08_native_platform_showcase_feature_brief.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-08_native_platform_showcase_feature_brief.html docs/changes/2026-06-08_native_platform_showcase_feature_brief.html"
+  },
+  {
+    "title": "docs/changes/2026-06-11_counter-stale-remote-reject.html",
+    "path": "docs/changes/2026-06-11_counter-stale-remote-reject.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-11_counter-stale-remote-reject.html docs/changes/2026-06-11_counter-stale-remote-reject.html"
+  },
+  {
+    "title": "docs/changes/2026-06-11_therapy-cubit-guards-hive-watch-restart.html",
+    "path": "docs/changes/2026-06-11_therapy-cubit-guards-hive-watch-restart.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-11_therapy-cubit-guards-hive-watch-restart.html docs/changes/2026-06-11_therapy-cubit-guards-hive-watch-restart.html"
+  },
+  {
+    "title": "docs/changes/2026-06-12_mutation-success-and-counter-watch-toc.html",
+    "path": "docs/changes/2026-06-12_mutation-success-and-counter-watch-toc.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-12_mutation-success-and-counter-watch-toc.html docs/changes/2026-06-12_mutation-success-and-counter-watch-toc.html"
+  },
+  {
+    "title": "docs/changes/2026-06-15_agent_harness_structure.html",
+    "path": "docs/changes/2026-06-15_agent_harness_structure.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-15_agent_harness_structure.html docs/changes/2026-06-15_agent_harness_structure.html"
+  },
+  {
+    "title": "docs/changes/2026-06-15_mutation-success-guard.html",
+    "path": "docs/changes/2026-06-15_mutation-success-guard.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-15_mutation-success-guard.html docs/changes/2026-06-15_mutation-success-guard.html"
+  },
+  {
+    "title": "docs/changes/2026-06-15_staff-production-review.html",
+    "path": "docs/changes/2026-06-15_staff-production-review.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-15_staff-production-review.html docs/changes/2026-06-15_staff-production-review.html"
+  },
+  {
+    "title": "docs/changes/2026-06-15_system-design-showcase.html",
+    "path": "docs/changes/2026-06-15_system-design-showcase.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-15_system-design-showcase.html docs/changes/2026-06-15_system-design-showcase.html"
+  },
+  {
+    "title": "docs/changes/2026-06-15_therapy-booking-reload-supersession.html",
+    "path": "docs/changes/2026-06-15_therapy-booking-reload-supersession.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-15_therapy-booking-reload-supersession.html docs/changes/2026-06-15_therapy-booking-reload-supersession.html"
+  },
+  {
+    "title": "docs/changes/2026-06-15_web-parity-staff-case-study.html",
+    "path": "docs/changes/2026-06-15_web-parity-staff-case-study.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-15_web-parity-staff-case-study.html docs/changes/2026-06-15_web-parity-staff-case-study.html"
+  },
+  {
+    "title": "docs/changes/2026-06-16_chat-send-supersession-loading.html",
+    "path": "docs/changes/2026-06-16_chat-send-supersession-loading.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-16_chat-send-supersession-loading.html docs/changes/2026-06-16_chat-send-supersession-loading.html"
+  },
+  {
+    "title": "docs/changes/2026-06-16_staff-demo-plugin-hardening.html",
+    "path": "docs/changes/2026-06-16_staff-demo-plugin-hardening.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-16_staff-demo-plugin-hardening.html docs/changes/2026-06-16_staff-demo-plugin-hardening.html"
+  },
+  {
+    "title": "docs/changes/2026-06-16_widget-list-stable-keys.html",
+    "path": "docs/changes/2026-06-16_widget-list-stable-keys.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-16_widget-list-stable-keys.html docs/changes/2026-06-16_widget-list-stable-keys.html"
+  },
+  {
+    "title": "docs/changes/2026-06-17_counter-stale-pending-push-reject.html",
+    "path": "docs/changes/2026-06-17_counter-stale-pending-push-reject.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-17_counter-stale-pending-push-reject.html docs/changes/2026-06-17_counter-stale-pending-push-reject.html"
+  },
+  {
+    "title": "docs/changes/2026-06-17_web-no-backend-mode.html",
+    "path": "docs/changes/2026-06-17_web-no-backend-mode.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-17_web-no-backend-mode.html docs/changes/2026-06-17_web-no-backend-mode.html"
+  },
+  {
+    "title": "docs/changes/2026-06-18_iot-ble-feature.html",
+    "path": "docs/changes/2026-06-18_iot-ble-feature.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-18_iot-ble-feature.html docs/changes/2026-06-18_iot-ble-feature.html"
+  },
+  {
+    "title": "docs/changes/2026-06-18_iot-ble-review.html",
+    "path": "docs/changes/2026-06-18_iot-ble-review.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-18_iot-ble-review.html docs/changes/2026-06-18_iot-ble-review.html"
+  },
+  {
+    "title": "docs/changes/2026-06-19_senior-patterns-reduce-surprise.html",
+    "path": "docs/changes/2026-06-19_senior-patterns-reduce-surprise.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-19_senior-patterns-reduce-surprise.html docs/changes/2026-06-19_senior-patterns-reduce-surprise.html"
+  },
+  {
+    "title": "docs/changes/2026-06-19_todo-stale-pending-push-reject.html",
+    "path": "docs/changes/2026-06-19_todo-stale-pending-push-reject.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-19_todo-stale-pending-push-reject.html docs/changes/2026-06-19_todo-stale-pending-push-reject.html"
+  },
+  {
+    "title": "docs/changes/2026-06-20_iot-ble-tab-lifecycle.html",
+    "path": "docs/changes/2026-06-20_iot-ble-tab-lifecycle.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-20_iot-ble-tab-lifecycle.html docs/changes/2026-06-20_iot-ble-tab-lifecycle.html"
+  },
+  {
+    "title": "docs/changes/2026-06-20_realtime-market-cache-resume.html",
+    "path": "docs/changes/2026-06-20_realtime-market-cache-resume.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-20_realtime-market-cache-resume.html docs/changes/2026-06-20_realtime-market-cache-resume.html"
+  },
+  {
+    "title": "docs/changes/2026-06-22_batch-b-stream-error-hardening.html",
+    "path": "docs/changes/2026-06-22_batch-b-stream-error-hardening.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-22_batch-b-stream-error-hardening.html docs/changes/2026-06-22_batch-b-stream-error-hardening.html"
+  },
+  {
+    "title": "docs/changes/2026-06-22_batch-c-therapy-initstate-call-guard.html",
+    "path": "docs/changes/2026-06-22_batch-c-therapy-initstate-call-guard.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-22_batch-c-therapy-initstate-call-guard.html docs/changes/2026-06-22_batch-c-therapy-initstate-call-guard.html"
+  },
+  {
+    "title": "docs/changes/2026-06-22_batch-d-data-chat-profile-graphql.html",
+    "path": "docs/changes/2026-06-22_batch-d-data-chat-profile-graphql.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-22_batch-d-data-chat-profile-graphql.html docs/changes/2026-06-22_batch-d-data-chat-profile-graphql.html"
+  },
+  {
+    "title": "docs/changes/2026-06-22_batch-e-feature-audit-closeout.html",
+    "path": "docs/changes/2026-06-22_batch-e-feature-audit-closeout.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-22_batch-e-feature-audit-closeout.html docs/changes/2026-06-22_batch-e-feature-audit-closeout.html"
+  },
+  {
+    "title": "docs/changes/2026-06-22_batch-f-ship-proof.html",
+    "path": "docs/changes/2026-06-22_batch-f-ship-proof.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-22_batch-f-ship-proof.html docs/changes/2026-06-22_batch-f-ship-proof.html"
+  },
+  {
+    "title": "docs/changes/2026-06-22_bug-hunt-inventory.html",
+    "path": "docs/changes/2026-06-22_bug-hunt-inventory.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-22_bug-hunt-inventory.html docs/changes/2026-06-22_bug-hunt-inventory.html"
+  },
+  {
+    "title": "docs/changes/2026-06-22_todo-remote-merge-toctou.html",
+    "path": "docs/changes/2026-06-22_todo-remote-merge-toctou.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-22_todo-remote-merge-toctou.html docs/changes/2026-06-22_todo-remote-merge-toctou.html"
+  },
+  {
+    "title": "docs/changes/2026-06-23_business-logic-ui-separation.html",
+    "path": "docs/changes/2026-06-23_business-logic-ui-separation.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-23_business-logic-ui-separation.html docs/changes/2026-06-23_business-logic-ui-separation.html"
+  },
+  {
+    "title": "docs/changes/2026-06-23_chat-persist-epoch.html",
+    "path": "docs/changes/2026-06-23_chat-persist-epoch.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-23_chat-persist-epoch.html docs/changes/2026-06-23_chat-persist-epoch.html"
+  },
+  {
+    "title": "docs/changes/2026-06-24_agents-regression-capture-skill.html",
+    "path": "docs/changes/2026-06-24_agents-regression-capture-skill.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-24_agents-regression-capture-skill.html docs/changes/2026-06-24_agents-regression-capture-skill.html"
+  },
+  {
+    "title": "docs/changes/2026-06-24_cursor-agent-memory-dedupe.html",
+    "path": "docs/changes/2026-06-24_cursor-agent-memory-dedupe.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-24_cursor-agent-memory-dedupe.html docs/changes/2026-06-24_cursor-agent-memory-dedupe.html"
+  },
+  {
+    "title": "docs/changes/2026-06-24_remote-fetch-failure-guards.html",
+    "path": "docs/changes/2026-06-24_remote-fetch-failure-guards.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-24_remote-fetch-failure-guards.html docs/changes/2026-06-24_remote-fetch-failure-guards.html"
+  },
+  {
+    "title": "docs/changes/2026-06-25_agent_operating_manual.html",
+    "path": "docs/changes/2026-06-25_agent_operating_manual.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-25_agent_operating_manual.html docs/changes/2026-06-25_agent_operating_manual.html"
+  },
+  {
+    "title": "docs/changes/2026-06-25_auth-credential-hardening.html",
+    "path": "docs/changes/2026-06-25_auth-credential-hardening.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-25_auth-credential-hardening.html docs/changes/2026-06-25_auth-credential-hardening.html"
+  },
+  {
+    "title": "docs/changes/2026-06-25_flutter-sdk-mutation-guard.html",
+    "path": "docs/changes/2026-06-25_flutter-sdk-mutation-guard.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-25_flutter-sdk-mutation-guard.html docs/changes/2026-06-25_flutter-sdk-mutation-guard.html"
+  },
+  {
+    "title": "docs/changes/2026-06-25_iot-debounced-setvalue-pull-guard.html",
+    "path": "docs/changes/2026-06-25_iot-debounced-setvalue-pull-guard.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-25_iot-debounced-setvalue-pull-guard.html docs/changes/2026-06-25_iot-debounced-setvalue-pull-guard.html"
+  },
+  {
+    "title": "docs/changes/2026-06-27_iot-setvalue-enqueue-flush-guard.html",
+    "path": "docs/changes/2026-06-27_iot-setvalue-enqueue-flush-guard.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-27_iot-setvalue-enqueue-flush-guard.html docs/changes/2026-06-27_iot-setvalue-enqueue-flush-guard.html"
+  },
+  {
+    "title": "docs/changes/2026-06-27_legacy-cubit-folder-migration.html",
+    "path": "docs/changes/2026-06-27_legacy-cubit-folder-migration.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-27_legacy-cubit-folder-migration.html docs/changes/2026-06-27_legacy-cubit-folder-migration.html"
+  },
+  {
+    "title": "docs/changes/2026-06-28_auth-security-hardening-pr-a.html",
+    "path": "docs/changes/2026-06-28_auth-security-hardening-pr-a.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-28_auth-security-hardening-pr-a.html docs/changes/2026-06-28_auth-security-hardening-pr-a.html"
+  },
+  {
+    "title": "docs/changes/2026-06-28_auth-security-hardening-pr-b.html",
+    "path": "docs/changes/2026-06-28_auth-security-hardening-pr-b.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-28_auth-security-hardening-pr-b.html docs/changes/2026-06-28_auth-security-hardening-pr-b.html"
+  },
+  {
+    "title": "docs/changes/2026-06-28_auth-security-hardening-pr-c.html",
+    "path": "docs/changes/2026-06-28_auth-security-hardening-pr-c.html",
+    "section": "docs",
+    "content": "docs/changes/2026-06-28_auth-security-hardening-pr-c.html docs/changes/2026-06-28_auth-security-hardening-pr-c.html"
+  },
+  {
+    "title": "docs/changes/2026-07-02_auth-session-lifecycle-regression-guards.html",
+    "path": "docs/changes/2026-07-02_auth-session-lifecycle-regression-guards.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-02_auth-session-lifecycle-regression-guards.html docs/changes/2026-07-02_auth-session-lifecycle-regression-guards.html"
+  },
+  {
+    "title": "docs/changes/2026-07-02_native_showcase_event_channel_telemetry.html",
+    "path": "docs/changes/2026-07-02_native_showcase_event_channel_telemetry.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-02_native_showcase_event_channel_telemetry.html docs/changes/2026-07-02_native_showcase_event_channel_telemetry.html"
+  },
+  {
+    "title": "docs/changes/2026-07-02_token-repository-memory-auth-state.html",
+    "path": "docs/changes/2026-07-02_token-repository-memory-auth-state.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-02_token-repository-memory-auth-state.html docs/changes/2026-07-02_token-repository-memory-auth-state.html"
+  },
+  {
+    "title": "docs/changes/2026-07-03_melos-monorepo-migration-closeout.html",
+    "path": "docs/changes/2026-07-03_melos-monorepo-migration-closeout.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-03_melos-monorepo-migration-closeout.html docs/changes/2026-07-03_melos-monorepo-migration-closeout.html"
+  },
+  {
+    "title": "docs/changes/2026-07-03_melos-monorepo-pr-e-wave-2c.html",
+    "path": "docs/changes/2026-07-03_melos-monorepo-pr-e-wave-2c.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-03_melos-monorepo-pr-e-wave-2c.html docs/changes/2026-07-03_melos-monorepo-pr-e-wave-2c.html"
+  },
+  {
+    "title": "docs/changes/2026-07-03_melos-monorepo-pr-f-through-i.html",
+    "path": "docs/changes/2026-07-03_melos-monorepo-pr-f-through-i.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-03_melos-monorepo-pr-f-through-i.html docs/changes/2026-07-03_melos-monorepo-pr-f-through-i.html"
+  },
+  {
+    "title": "docs/changes/2026-07-06_folder-structure-codex-followups.html",
+    "path": "docs/changes/2026-07-06_folder-structure-codex-followups.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-06_folder-structure-codex-followups.html docs/changes/2026-07-06_folder-structure-codex-followups.html"
+  },
+  {
+    "title": "docs/changes/2026-07-08_extract_core_shared_plan_note.html",
+    "path": "docs/changes/2026-07-08_extract_core_shared_plan_note.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-08_extract_core_shared_plan_note.html docs/changes/2026-07-08_extract_core_shared_plan_note.html"
+  },
+  {
+    "title": "docs/changes/2026-07-09_context_read_watch_qg-d04.html",
+    "path": "docs/changes/2026-07-09_context_read_watch_qg-d04.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-09_context_read_watch_qg-d04.html docs/changes/2026-07-09_context_read_watch_qg-d04.html"
+  },
+  {
+    "title": "docs/changes/2026-07-09_engineering_quality_scorecard_wave0.html",
+    "path": "docs/changes/2026-07-09_engineering_quality_scorecard_wave0.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-09_engineering_quality_scorecard_wave0.html docs/changes/2026-07-09_engineering_quality_scorecard_wave0.html"
+  },
+  {
+    "title": "docs/changes/2026-07-09_portfolio_quality_waves_3_4.html",
+    "path": "docs/changes/2026-07-09_portfolio_quality_waves_3_4.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-09_portfolio_quality_waves_3_4.html docs/changes/2026-07-09_portfolio_quality_waves_3_4.html"
+  },
+  {
+    "title": "docs/changes/2026-07-10_adr_quality_hardening.html",
+    "path": "docs/changes/2026-07-10_adr_quality_hardening.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-10_adr_quality_hardening.html docs/changes/2026-07-10_adr_quality_hardening.html"
+  },
+  {
+    "title": "docs/changes/2026-07-10_agent_context_loading_dedup.html",
+    "path": "docs/changes/2026-07-10_agent_context_loading_dedup.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-10_agent_context_loading_dedup.html docs/changes/2026-07-10_agent_context_loading_dedup.html"
+  },
+  {
+    "title": "docs/changes/2026-07-10_architecture_docs_dedup.html",
+    "path": "docs/changes/2026-07-10_architecture_docs_dedup.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-10_architecture_docs_dedup.html docs/changes/2026-07-10_architecture_docs_dedup.html"
+  },
+  {
+    "title": "docs/changes/2026-07-10_camera_gallery_image_processing.html",
+    "path": "docs/changes/2026-07-10_camera_gallery_image_processing.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-10_camera_gallery_image_processing.html docs/changes/2026-07-10_camera_gallery_image_processing.html"
+  },
+  {
+    "title": "docs/changes/2026-07-10_coverage_core75_filtered85.html",
+    "path": "docs/changes/2026-07-10_coverage_core75_filtered85.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-10_coverage_core75_filtered85.html docs/changes/2026-07-10_coverage_core75_filtered85.html"
+  },
+  {
+    "title": "docs/changes/2026-07-10_long_agent_docs_compression.html",
+    "path": "docs/changes/2026-07-10_long_agent_docs_compression.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-10_long_agent_docs_compression.html docs/changes/2026-07-10_long_agent_docs_compression.html"
+  },
+  {
+    "title": "docs/changes/2026-07-10_maintainability_followup_a_backend_banner_bool.html",
+    "path": "docs/changes/2026-07-10_maintainability_followup_a_backend_banner_bool.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-10_maintainability_followup_a_backend_banner_bool.html docs/changes/2026-07-10_maintainability_followup_a_backend_banner_bool.html"
+  },
+  {
+    "title": "docs/changes/2026-07-10_maintainability_followup_b_scapes_toggle_favorite.html",
+    "path": "docs/changes/2026-07-10_maintainability_followup_b_scapes_toggle_favorite.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-10_maintainability_followup_b_scapes_toggle_favorite.html docs/changes/2026-07-10_maintainability_followup_b_scapes_toggle_favorite.html"
+  },
+  {
+    "title": "docs/changes/2026-07-10_maintainability_followup_c_ai_decision_failure.html",
+    "path": "docs/changes/2026-07-10_maintainability_followup_c_ai_decision_failure.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-10_maintainability_followup_c_ai_decision_failure.html docs/changes/2026-07-10_maintainability_followup_c_ai_decision_failure.html"
+  },
+  {
+    "title": "docs/changes/2026-07-10_maintainability_followup_d_scapes_sealed_state.html",
+    "path": "docs/changes/2026-07-10_maintainability_followup_d_scapes_sealed_state.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-10_maintainability_followup_d_scapes_sealed_state.html docs/changes/2026-07-10_maintainability_followup_d_scapes_sealed_state.html"
+  },
+  {
+    "title": "docs/changes/2026-07-10_maintainability_followup_e_chat_failure.html",
+    "path": "docs/changes/2026-07-10_maintainability_followup_e_chat_failure.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-10_maintainability_followup_e_chat_failure.html docs/changes/2026-07-10_maintainability_followup_e_chat_failure.html"
+  },
+  {
+    "title": "docs/changes/2026-07-10_maintainability_followup_f_chat_conversation_history.html",
+    "path": "docs/changes/2026-07-10_maintainability_followup_f_chat_conversation_history.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-10_maintainability_followup_f_chat_conversation_history.html docs/changes/2026-07-10_maintainability_followup_f_chat_conversation_history.html"
+  },
+  {
+    "title": "docs/changes/2026-07-10_maintainability_followup_g_ai_decision_typed_maps.html",
+    "path": "docs/changes/2026-07-10_maintainability_followup_g_ai_decision_typed_maps.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-10_maintainability_followup_g_ai_decision_typed_maps.html docs/changes/2026-07-10_maintainability_followup_g_ai_decision_typed_maps.html"
+  },
+  {
+    "title": "docs/changes/2026-07-10_maintainability_followup_h_counter_sealed_state.html",
+    "path": "docs/changes/2026-07-10_maintainability_followup_h_counter_sealed_state.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-10_maintainability_followup_h_counter_sealed_state.html docs/changes/2026-07-10_maintainability_followup_h_counter_sealed_state.html"
+  },
+  {
+    "title": "docs/changes/2026-07-10_maintainability_followup_wave_closeout.html",
+    "path": "docs/changes/2026-07-10_maintainability_followup_wave_closeout.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-10_maintainability_followup_wave_closeout.html docs/changes/2026-07-10_maintainability_followup_wave_closeout.html"
+  },
+  {
+    "title": "docs/changes/2026-07-10_maintainability_followups_router_validate_diagnostics.html",
+    "path": "docs/changes/2026-07-10_maintainability_followups_router_validate_diagnostics.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-10_maintainability_followups_router_validate_diagnostics.html docs/changes/2026-07-10_maintainability_followups_router_validate_diagnostics.html"
+  },
+  {
+    "title": "docs/changes/2026-07-10_maintainability_slice1_backend_availability_injection.html",
+    "path": "docs/changes/2026-07-10_maintainability_slice1_backend_availability_injection.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-10_maintainability_slice1_backend_availability_injection.html docs/changes/2026-07-10_maintainability_slice1_backend_availability_injection.html"
+  },
+  {
+    "title": "docs/changes/2026-07-10_maintainability_slice2_secret_config_injection.html",
+    "path": "docs/changes/2026-07-10_maintainability_slice2_secret_config_injection.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-10_maintainability_slice2_secret_config_injection.html docs/changes/2026-07-10_maintainability_slice2_secret_config_injection.html"
+  },
+  {
+    "title": "docs/changes/2026-07-10_maintainability_slice3_app_config_injection.html",
+    "path": "docs/changes/2026-07-10_maintainability_slice3_app_config_injection.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-10_maintainability_slice3_app_config_injection.html docs/changes/2026-07-10_maintainability_slice3_app_config_injection.html"
+  },
+  {
+    "title": "docs/changes/2026-07-10_native_platform_showcase_native_integration_demos.html",
+    "path": "docs/changes/2026-07-10_native_platform_showcase_native_integration_demos.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-10_native_platform_showcase_native_integration_demos.html docs/changes/2026-07-10_native_platform_showcase_native_integration_demos.html"
+  },
+  {
+    "title": "docs/changes/2026-07-10_portfolio_quality_wave5_closeout.html",
+    "path": "docs/changes/2026-07-10_portfolio_quality_wave5_closeout.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-10_portfolio_quality_wave5_closeout.html docs/changes/2026-07-10_portfolio_quality_wave5_closeout.html"
+  },
+  {
+    "title": "docs/changes/2026-07-12_agent_docs_and_host_sync_conflict_repair.html",
+    "path": "docs/changes/2026-07-12_agent_docs_and_host_sync_conflict_repair.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-12_agent_docs_and_host_sync_conflict_repair.html docs/changes/2026-07-12_agent_docs_and_host_sync_conflict_repair.html"
+  },
+  {
+    "title": "docs/changes/2026-07-12_agent_tool_auto_routing.html",
+    "path": "docs/changes/2026-07-12_agent_tool_auto_routing.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-12_agent_tool_auto_routing.html docs/changes/2026-07-12_agent_tool_auto_routing.html"
+  },
+  {
+    "title": "docs/changes/2026-07-13_certificate_pinning_demo.html",
+    "path": "docs/changes/2026-07-13_certificate_pinning_demo.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-13_certificate_pinning_demo.html docs/changes/2026-07-13_certificate_pinning_demo.html"
+  },
+  {
+    "title": "docs/changes/2026-07-13_web_first_load_splash.html",
+    "path": "docs/changes/2026-07-13_web_first_load_splash.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-13_web_first_load_splash.html docs/changes/2026-07-13_web_first_load_splash.html"
+  },
+  {
+    "title": "docs/changes/2026-07-15_agent-safety-contracts.html",
+    "path": "docs/changes/2026-07-15_agent-safety-contracts.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-15_agent-safety-contracts.html docs/changes/2026-07-15_agent-safety-contracts.html"
+  },
+  {
+    "title": "docs/changes/2026-07-15_native_security_showcase.html",
+    "path": "docs/changes/2026-07-15_native_security_showcase.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-15_native_security_showcase.html docs/changes/2026-07-15_native_security_showcase.html"
+  },
+  {
+    "title": "docs/changes/2026-07-16_mobile_backend_integration_hardening.html",
+    "path": "docs/changes/2026-07-16_mobile_backend_integration_hardening.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-16_mobile_backend_integration_hardening.html docs/changes/2026-07-16_mobile_backend_integration_hardening.html"
+  },
+  {
+    "title": "docs/changes/2026-07-17_di_composition_simplify.html",
+    "path": "docs/changes/2026-07-17_di_composition_simplify.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-17_di_composition_simplify.html docs/changes/2026-07-17_di_composition_simplify.html"
+  },
+  {
+    "title": "docs/changes/2026-07-17_docs_aggressive_prune.html",
+    "path": "docs/changes/2026-07-17_docs_aggressive_prune.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-17_docs_aggressive_prune.html docs/changes/2026-07-17_docs_aggressive_prune.html"
+  },
+  {
+    "title": "docs/changes/2026-07-17_domain_purity_chat_counter_todo.html",
+    "path": "docs/changes/2026-07-17_domain_purity_chat_counter_todo.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-17_domain_purity_chat_counter_todo.html docs/changes/2026-07-17_domain_purity_chat_counter_todo.html"
+  },
+  {
+    "title": "docs/changes/2026-07-17_domain_purity_remaining_demos.html",
+    "path": "docs/changes/2026-07-17_domain_purity_remaining_demos.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-17_domain_purity_remaining_demos.html docs/changes/2026-07-17_domain_purity_remaining_demos.html"
+  },
+  {
+    "title": "docs/changes/2026-07-17_memory_quality_deferred.html",
+    "path": "docs/changes/2026-07-17_memory_quality_deferred.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-17_memory_quality_deferred.html docs/changes/2026-07-17_memory_quality_deferred.html"
+  },
+  {
+    "title": "docs/changes/2026-07-17_memory_quality_wave_a.html",
+    "path": "docs/changes/2026-07-17_memory_quality_wave_a.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-17_memory_quality_wave_a.html docs/changes/2026-07-17_memory_quality_wave_a.html"
+  },
+  {
+    "title": "docs/changes/2026-07-17_memory_quality_wave_b0.html",
+    "path": "docs/changes/2026-07-17_memory_quality_wave_b0.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-17_memory_quality_wave_b0.html docs/changes/2026-07-17_memory_quality_wave_b0.html"
+  },
+  {
+    "title": "docs/changes/2026-07-17_memory_quality_wave_b1.html",
+    "path": "docs/changes/2026-07-17_memory_quality_wave_b1.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-17_memory_quality_wave_b1.html docs/changes/2026-07-17_memory_quality_wave_b1.html"
+  },
+  {
+    "title": "docs/changes/2026-07-17_safe_agent_autonomy.html",
+    "path": "docs/changes/2026-07-17_safe_agent_autonomy.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-17_safe_agent_autonomy.html docs/changes/2026-07-17_safe_agent_autonomy.html"
+  },
+  {
+    "title": "docs/changes/2026-07-20_hybrid_async_utils_public_package.html",
+    "path": "docs/changes/2026-07-20_hybrid_async_utils_public_package.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-20_hybrid_async_utils_public_package.html docs/changes/2026-07-20_hybrid_async_utils_public_package.html"
+  },
+  {
+    "title": "docs/changes/2026-07-20_low_risk_package_extraction_task1.html",
+    "path": "docs/changes/2026-07-20_low_risk_package_extraction_task1.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-20_low_risk_package_extraction_task1.html docs/changes/2026-07-20_low_risk_package_extraction_task1.html"
+  },
+  {
+    "title": "docs/changes/2026-07-20_low_risk_package_extraction_tasks_2_4.html",
+    "path": "docs/changes/2026-07-20_low_risk_package_extraction_tasks_2_4.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-20_low_risk_package_extraction_tasks_2_4.html docs/changes/2026-07-20_low_risk_package_extraction_tasks_2_4.html"
+  },
+  {
+    "title": "docs/changes/2026-07-21_type_safe_bloc_public_package.html",
+    "path": "docs/changes/2026-07-21_type_safe_bloc_public_package.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-21_type_safe_bloc_public_package.html docs/changes/2026-07-21_type_safe_bloc_public_package.html"
+  },
+  {
+    "title": "docs/changes/2026-07-22_agent_engineering_judgment.html",
+    "path": "docs/changes/2026-07-22_agent_engineering_judgment.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-22_agent_engineering_judgment.html docs/changes/2026-07-22_agent_engineering_judgment.html"
+  },
+  {
+    "title": "docs/changes/2026-07-22_agent_worktree_automation.html",
+    "path": "docs/changes/2026-07-22_agent_worktree_automation.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-22_agent_worktree_automation.html docs/changes/2026-07-22_agent_worktree_automation.html"
+  },
+  {
+    "title": "docs/changes/2026-07-22_async_lifecycle_public_package.html",
+    "path": "docs/changes/2026-07-22_async_lifecycle_public_package.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-22_async_lifecycle_public_package.html docs/changes/2026-07-22_async_lifecycle_public_package.html"
+  },
+  {
+    "title": "docs/changes/2026-07-22_bump_ilkersevim_disposables_0.1.1.html",
+    "path": "docs/changes/2026-07-22_bump_ilkersevim_disposables_0.1.1.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-22_bump_ilkersevim_disposables_0.1.1.html docs/changes/2026-07-22_bump_ilkersevim_disposables_0.1.1.html"
+  },
+  {
+    "title": "docs/changes/2026-07-22_bump_ilkersevim_relative_time_0.1.1.html",
+    "path": "docs/changes/2026-07-22_bump_ilkersevim_relative_time_0.1.1.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-22_bump_ilkersevim_relative_time_0.1.1.html docs/changes/2026-07-22_bump_ilkersevim_relative_time_0.1.1.html"
+  },
+  {
+    "title": "docs/changes/2026-07-22_bump_ilkersevim_retry_0.1.1.html",
+    "path": "docs/changes/2026-07-22_bump_ilkersevim_retry_0.1.1.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-22_bump_ilkersevim_retry_0.1.1.html docs/changes/2026-07-22_bump_ilkersevim_retry_0.1.1.html"
+  },
+  {
+    "title": "docs/changes/2026-07-22_bump_ilkersevim_safe_parse_0.1.1.html",
+    "path": "docs/changes/2026-07-22_bump_ilkersevim_safe_parse_0.1.1.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-22_bump_ilkersevim_safe_parse_0.1.1.html docs/changes/2026-07-22_bump_ilkersevim_safe_parse_0.1.1.html"
+  },
+  {
+    "title": "docs/changes/2026-07-22_disposables_public_package.html",
+    "path": "docs/changes/2026-07-22_disposables_public_package.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-22_disposables_public_package.html docs/changes/2026-07-22_disposables_public_package.html"
+  },
+  {
+    "title": "docs/changes/2026-07-22_json_isolate_public_package.html",
+    "path": "docs/changes/2026-07-22_json_isolate_public_package.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-22_json_isolate_public_package.html docs/changes/2026-07-22_json_isolate_public_package.html"
+  },
+  {
+    "title": "docs/changes/2026-07-22_npm_body_parser_brace_expansion.html",
+    "path": "docs/changes/2026-07-22_npm_body_parser_brace_expansion.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-22_npm_body_parser_brace_expansion.html docs/changes/2026-07-22_npm_body_parser_brace_expansion.html"
+  },
+  {
+    "title": "docs/changes/2026-07-22_relative_time_public_package.html",
+    "path": "docs/changes/2026-07-22_relative_time_public_package.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-22_relative_time_public_package.html docs/changes/2026-07-22_relative_time_public_package.html"
+  },
+  {
+    "title": "docs/changes/2026-07-22_retire_json_isolate_shim.html",
+    "path": "docs/changes/2026-07-22_retire_json_isolate_shim.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-22_retire_json_isolate_shim.html docs/changes/2026-07-22_retire_json_isolate_shim.html"
+  },
+  {
+    "title": "docs/changes/2026-07-22_retire_type_safe_bloc_shims.html",
+    "path": "docs/changes/2026-07-22_retire_type_safe_bloc_shims.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-22_retire_type_safe_bloc_shims.html docs/changes/2026-07-22_retire_type_safe_bloc_shims.html"
+  },
+  {
+    "title": "docs/changes/2026-07-22_retry_policy_retry_delay_decouple.html",
+    "path": "docs/changes/2026-07-22_retry_policy_retry_delay_decouple.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-22_retry_policy_retry_delay_decouple.html docs/changes/2026-07-22_retry_policy_retry_delay_decouple.html"
+  },
+  {
+    "title": "docs/changes/2026-07-22_retry_public_package.html",
+    "path": "docs/changes/2026-07-22_retry_public_package.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-22_retry_public_package.html docs/changes/2026-07-22_retry_public_package.html"
+  },
+  {
+    "title": "docs/changes/2026-07-22_safe_parse_public_package.html",
+    "path": "docs/changes/2026-07-22_safe_parse_public_package.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-22_safe_parse_public_package.html docs/changes/2026-07-22_safe_parse_public_package.html"
+  },
+  {
+    "title": "docs/changes/2026-07-23_android_integration_test_fixes.html",
+    "path": "docs/changes/2026-07-23_android_integration_test_fixes.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-23_android_integration_test_fixes.html docs/changes/2026-07-23_android_integration_test_fixes.html"
+  },
+  {
+    "title": "docs/changes/2026-07-23_android_it_supabase_gate_play_readiness.html",
+    "path": "docs/changes/2026-07-23_android_it_supabase_gate_play_readiness.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-23_android_it_supabase_gate_play_readiness.html docs/changes/2026-07-23_android_it_supabase_gate_play_readiness.html"
+  },
+  {
+    "title": "docs/changes/2026-07-23_bump_silent_prod_pub_packages.html",
+    "path": "docs/changes/2026-07-23_bump_silent_prod_pub_packages.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-23_bump_silent_prod_pub_packages.html docs/changes/2026-07-23_bump_silent_prod_pub_packages.html"
+  },
+  {
+    "title": "docs/changes/2026-07-23_meterless_context_layer_guidance.html",
+    "path": "docs/changes/2026-07-23_meterless_context_layer_guidance.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-23_meterless_context_layer_guidance.html docs/changes/2026-07-23_meterless_context_layer_guidance.html"
+  },
+  {
+    "title": "docs/changes/2026-07-23_silent_prod_failure_audit.html",
+    "path": "docs/changes/2026-07-23_silent_prod_failure_audit.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-23_silent_prod_failure_audit.html docs/changes/2026-07-23_silent_prod_failure_audit.html"
+  },
+  {
+    "title": "docs/changes/2026-07-24_agent_runtime_memory_candidate_v1_keep_legacy.html",
+    "path": "docs/changes/2026-07-24_agent_runtime_memory_candidate_v1_keep_legacy.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-24_agent_runtime_memory_candidate_v1_keep_legacy.html docs/changes/2026-07-24_agent_runtime_memory_candidate_v1_keep_legacy.html"
+  },
+  {
+    "title": "docs/changes/2026-07-24_agent_scorecard_summary_rounding_and_count.html",
+    "path": "docs/changes/2026-07-24_agent_scorecard_summary_rounding_and_count.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-24_agent_scorecard_summary_rounding_and_count.html docs/changes/2026-07-24_agent_scorecard_summary_rounding_and_count.html"
+  },
+  {
+    "title": "docs/changes/2026-07-24_auth_session_ready_identity.html",
+    "path": "docs/changes/2026-07-24_auth_session_ready_identity.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-24_auth_session_ready_identity.html docs/changes/2026-07-24_auth_session_ready_identity.html"
+  },
+  {
+    "title": "docs/changes/2026-07-24_flutter_3_44_8_pin.html",
+    "path": "docs/changes/2026-07-24_flutter_3_44_8_pin.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-24_flutter_3_44_8_pin.html docs/changes/2026-07-24_flutter_3_44_8_pin.html"
+  },
+  {
+    "title": "docs/changes/2026-07-26_integration_dart_define_argv_split.html",
+    "path": "docs/changes/2026-07-26_integration_dart_define_argv_split.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-26_integration_dart_define_argv_split.html docs/changes/2026-07-26_integration_dart_define_argv_split.html"
+  },
+  {
+    "title": "docs/changes/2026-07-26_session_cleanup_profile_and_sync_ordering.html",
+    "path": "docs/changes/2026-07-26_session_cleanup_profile_and_sync_ordering.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-26_session_cleanup_profile_and_sync_ordering.html docs/changes/2026-07-26_session_cleanup_profile_and_sync_ordering.html"
+  },
+  {
+    "title": "docs/changes/2026-07-27_obvious_arch_fixes_sync_lifecycle_native_security_composition.html",
+    "path": "docs/changes/2026-07-27_obvious_arch_fixes_sync_lifecycle_native_security_composition.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-27_obvious_arch_fixes_sync_lifecycle_native_security_composition.html docs/changes/2026-07-27_obvious_arch_fixes_sync_lifecycle_native_security_composition.html"
+  },
+  {
+    "title": "docs/changes/2026-07-27_secure_logging_hardening.html",
+    "path": "docs/changes/2026-07-27_secure_logging_hardening.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-27_secure_logging_hardening.html docs/changes/2026-07-27_secure_logging_hardening.html"
+  },
+  {
+    "title": "docs/changes/2026-07-29_native_event_channel_telemetry_schema_v1.html",
+    "path": "docs/changes/2026-07-29_native_event_channel_telemetry_schema_v1.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-29_native_event_channel_telemetry_schema_v1.html docs/changes/2026-07-29_native_event_channel_telemetry_schema_v1.html"
+  },
+  {
+    "title": "docs/changes/2026-07-29_sync_auth_pin_and_remote_watch_pause.html",
+    "path": "docs/changes/2026-07-29_sync_auth_pin_and_remote_watch_pause.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-29_sync_auth_pin_and_remote_watch_pause.html docs/changes/2026-07-29_sync_auth_pin_and_remote_watch_pause.html"
+  },
+  {
+    "title": "docs/changes/2026-07-31_production_readiness_case_study.html",
+    "path": "docs/changes/2026-07-31_production_readiness_case_study.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-31_production_readiness_case_study.html docs/changes/2026-07-31_production_readiness_case_study.html"
+  },
+  {
+    "title": "docs/changes/2026-07-31_production_readiness_codex_review.html",
+    "path": "docs/changes/2026-07-31_production_readiness_codex_review.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-31_production_readiness_codex_review.html docs/changes/2026-07-31_production_readiness_codex_review.html"
+  },
+  {
+    "title": "docs/changes/2026-07-31_production_readiness_consent_hardening.html",
+    "path": "docs/changes/2026-07-31_production_readiness_consent_hardening.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-31_production_readiness_consent_hardening.html docs/changes/2026-07-31_production_readiness_consent_hardening.html"
+  },
+  {
+    "title": "docs/changes/2026-07-31_production_readiness_feature_brief.html",
+    "path": "docs/changes/2026-07-31_production_readiness_feature_brief.html",
+    "section": "docs",
+    "content": "docs/changes/2026-07-31_production_readiness_feature_brief.html docs/changes/2026-07-31_production_readiness_feature_brief.html"
+  },
+  {
+    "title": "docs/changes/2026-08-01_analytics_consent_stream_dispose.html",
+    "path": "docs/changes/2026-08-01_analytics_consent_stream_dispose.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-01_analytics_consent_stream_dispose.html docs/changes/2026-08-01_analytics_consent_stream_dispose.html"
+  },
+  {
+    "title": "docs/changes/2026-08-01_production_readiness_fcm_setup_resilience.html",
+    "path": "docs/changes/2026-08-01_production_readiness_fcm_setup_resilience.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-01_production_readiness_fcm_setup_resilience.html docs/changes/2026-08-01_production_readiness_fcm_setup_resilience.html"
+  },
+  {
+    "title": "docs/changes/2026-08-01_remote_watch_session_cleanup_drain.html",
+    "path": "docs/changes/2026-08-01_remote_watch_session_cleanup_drain.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-01_remote_watch_session_cleanup_drain.html docs/changes/2026-08-01_remote_watch_session_cleanup_drain.html"
+  },
+  {
+    "title": "docs/changes/2026-08-01_repository_ports_and_case_study_submission.html",
+    "path": "docs/changes/2026-08-01_repository_ports_and_case_study_submission.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-01_repository_ports_and_case_study_submission.html docs/changes/2026-08-01_repository_ports_and_case_study_submission.html"
+  },
+  {
+    "title": "docs/changes/2026-08-04_bloc_rebuild_scoping_qg-d03.html",
+    "path": "docs/changes/2026-08-04_bloc_rebuild_scoping_qg-d03.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-04_bloc_rebuild_scoping_qg-d03.html docs/changes/2026-08-04_bloc_rebuild_scoping_qg-d03.html"
+  },
+  {
+    "title": "docs/changes/2026-08-04_context_read_watch_qg-d04_fail.html",
+    "path": "docs/changes/2026-08-04_context_read_watch_qg-d04_fail.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-04_context_read_watch_qg-d04_fail.html docs/changes/2026-08-04_context_read_watch_qg-d04_fail.html"
+  },
+  {
+    "title": "docs/changes/2026-08-04_memory_quality_wave_b2.html",
+    "path": "docs/changes/2026-08-04_memory_quality_wave_b2.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-04_memory_quality_wave_b2.html docs/changes/2026-08-04_memory_quality_wave_b2.html"
+  },
+  {
+    "title": "docs/changes/2026-08-04_quality_remeasure_wave0.html",
+    "path": "docs/changes/2026-08-04_quality_remeasure_wave0.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-04_quality_remeasure_wave0.html docs/changes/2026-08-04_quality_remeasure_wave0.html"
+  },
+  {
+    "title": "docs/changes/2026-08-05_fcm_shared_contract_extraction.html",
+    "path": "docs/changes/2026-08-05_fcm_shared_contract_extraction.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-05_fcm_shared_contract_extraction.html docs/changes/2026-08-05_fcm_shared_contract_extraction.html"
+  },
+  {
+    "title": "docs/changes/2026-08-05_functions_object_catch_android_pin.html",
+    "path": "docs/changes/2026-08-05_functions_object_catch_android_pin.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-05_functions_object_catch_android_pin.html docs/changes/2026-08-05_functions_object_catch_android_pin.html"
+  },
+  {
+    "title": "docs/changes/2026-08-05_senior_flutter_jd_alignment.html",
+    "path": "docs/changes/2026-08-05_senior_flutter_jd_alignment.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-05_senior_flutter_jd_alignment.html docs/changes/2026-08-05_senior_flutter_jd_alignment.html"
+  },
+  {
+    "title": "docs/changes/2026-08-06_restore_permission_handler_compile_sdk_37.html",
+    "path": "docs/changes/2026-08-06_restore_permission_handler_compile_sdk_37.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-06_restore_permission_handler_compile_sdk_37.html docs/changes/2026-08-06_restore_permission_handler_compile_sdk_37.html"
+  },
+  {
+    "title": "docs/changes/2026-08-06_solid_dry_remediation.html",
+    "path": "docs/changes/2026-08-06_solid_dry_remediation.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-06_solid_dry_remediation.html docs/changes/2026-08-06_solid_dry_remediation.html"
+  },
+  {
+    "title": "docs/changes/2026-08-07_approval_tests.html",
+    "path": "docs/changes/2026-08-07_approval_tests.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-07_approval_tests.html docs/changes/2026-08-07_approval_tests.html"
+  },
+  {
+    "title": "docs/changes/2026-08-07_mobile_release_secret_boundary.html",
+    "path": "docs/changes/2026-08-07_mobile_release_secret_boundary.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-07_mobile_release_secret_boundary.html docs/changes/2026-08-07_mobile_release_secret_boundary.html"
+  },
+  {
+    "title": "docs/changes/2026-08-08_flutter_3_44_9_pin.html",
+    "path": "docs/changes/2026-08-08_flutter_3_44_9_pin.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-08_flutter_3_44_9_pin.html docs/changes/2026-08-08_flutter_3_44_9_pin.html"
+  },
+  {
+    "title": "docs/changes/2026-08-08_ios-simulator-firebase-auth-keychain.html",
+    "path": "docs/changes/2026-08-08_ios-simulator-firebase-auth-keychain.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-08_ios-simulator-firebase-auth-keychain.html docs/changes/2026-08-08_ios-simulator-firebase-auth-keychain.html"
+  },
+  {
+    "title": "docs/changes/2026-08-08_web_hive_wasm_counter_save.html",
+    "path": "docs/changes/2026-08-08_web_hive_wasm_counter_save.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-08_web_hive_wasm_counter_save.html docs/changes/2026-08-08_web_hive_wasm_counter_save.html"
+  },
+  {
+    "title": "docs/changes/2026-08-10_app_auth_cubit_close_guard.html",
+    "path": "docs/changes/2026-08-10_app_auth_cubit_close_guard.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-10_app_auth_cubit_close_guard.html docs/changes/2026-08-10_app_auth_cubit_close_guard.html"
+  },
+  {
+    "title": "docs/changes/2026-08-10_app_auth_cubit_session_ready_ab.html",
+    "path": "docs/changes/2026-08-10_app_auth_cubit_session_ready_ab.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-10_app_auth_cubit_session_ready_ab.html docs/changes/2026-08-10_app_auth_cubit_session_ready_ab.html"
+  },
+  {
+    "title": "docs/changes/2026-08-10_auth_sync_lifecycle_reliability_remeasure.html",
+    "path": "docs/changes/2026-08-10_auth_sync_lifecycle_reliability_remeasure.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-10_auth_sync_lifecycle_reliability_remeasure.html docs/changes/2026-08-10_auth_sync_lifecycle_reliability_remeasure.html"
+  },
+  {
+    "title": "docs/changes/2026-08-10_session_cleanup_search_cache.html",
+    "path": "docs/changes/2026-08-10_session_cleanup_search_cache.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-10_session_cleanup_search_cache.html docs/changes/2026-08-10_session_cleanup_search_cache.html"
+  },
+  {
+    "title": "docs/changes/2026-08-10_todo_list_rebuild_baseline.html",
+    "path": "docs/changes/2026-08-10_todo_list_rebuild_baseline.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-10_todo_list_rebuild_baseline.html docs/changes/2026-08-10_todo_list_rebuild_baseline.html"
+  },
+  {
+    "title": "docs/changes/2026-08-10_todo_list_rebuild_remeasure.html",
+    "path": "docs/changes/2026-08-10_todo_list_rebuild_remeasure.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-10_todo_list_rebuild_remeasure.html docs/changes/2026-08-10_todo_list_rebuild_remeasure.html"
+  },
+  {
+    "title": "docs/changes/2026-08-17_android_builtin_kotlin_app.html",
+    "path": "docs/changes/2026-08-17_android_builtin_kotlin_app.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-17_android_builtin_kotlin_app.html docs/changes/2026-08-17_android_builtin_kotlin_app.html"
+  },
+  {
+    "title": "docs/changes/2026-08-17_dart_313_primary_model_ctors.html",
+    "path": "docs/changes/2026-08-17_dart_313_primary_model_ctors.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-17_dart_313_primary_model_ctors.html docs/changes/2026-08-17_dart_313_primary_model_ctors.html"
+  },
+  {
+    "title": "docs/changes/2026-08-17_flutter_3_47_0_pin.html",
+    "path": "docs/changes/2026-08-17_flutter_3_47_0_pin.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-17_flutter_3_47_0_pin.html docs/changes/2026-08-17_flutter_3_47_0_pin.html"
+  },
+  {
+    "title": "docs/changes/2026-08-17_one_member_abstracts_deprecated.html",
+    "path": "docs/changes/2026-08-17_one_member_abstracts_deprecated.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-17_one_member_abstracts_deprecated.html docs/changes/2026-08-17_one_member_abstracts_deprecated.html"
+  },
+  {
+    "title": "docs/changes/2026-08-17_pub_upgrade_347_followups.html",
+    "path": "docs/changes/2026-08-17_pub_upgrade_347_followups.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-17_pub_upgrade_347_followups.html docs/changes/2026-08-17_pub_upgrade_347_followups.html"
+  },
+  {
+    "title": "docs/changes/2026-08-20_app_composition_root_router_di.html",
+    "path": "docs/changes/2026-08-20_app_composition_root_router_di.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-20_app_composition_root_router_di.html docs/changes/2026-08-20_app_composition_root_router_di.html"
+  },
+  {
+    "title": "docs/changes/2026-08-20_dart_313_primary_ctor_docs.html",
+    "path": "docs/changes/2026-08-20_dart_313_primary_ctor_docs.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-20_dart_313_primary_ctor_docs.html docs/changes/2026-08-20_dart_313_primary_ctor_docs.html"
+  },
+  {
+    "title": "docs/changes/2026-08-20_macos_telemetry_event_channel_crash.html",
+    "path": "docs/changes/2026-08-20_macos_telemetry_event_channel_crash.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-20_macos_telemetry_event_channel_crash.html docs/changes/2026-08-20_macos_telemetry_event_channel_crash.html"
+  },
+  {
+    "title": "docs/changes/2026-08-20_social_feed_demo_feature_brief.html",
+    "path": "docs/changes/2026-08-20_social_feed_demo_feature_brief.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-20_social_feed_demo_feature_brief.html docs/changes/2026-08-20_social_feed_demo_feature_brief.html"
+  },
+  {
+    "title": "docs/changes/2026-08-21_docs_skill_consistency_indexes.html",
+    "path": "docs/changes/2026-08-21_docs_skill_consistency_indexes.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-21_docs_skill_consistency_indexes.html docs/changes/2026-08-21_docs_skill_consistency_indexes.html"
+  },
+  {
+    "title": "docs/changes/2026-08-21_modal_bloc_provider_guard.html",
+    "path": "docs/changes/2026-08-21_modal_bloc_provider_guard.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-21_modal_bloc_provider_guard.html docs/changes/2026-08-21_modal_bloc_provider_guard.html"
+  },
+  {
+    "title": "docs/changes/2026-08-21_social_feed_comments_inline_persist.html",
+    "path": "docs/changes/2026-08-21_social_feed_comments_inline_persist.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-21_social_feed_comments_inline_persist.html docs/changes/2026-08-21_social_feed_comments_inline_persist.html"
+  },
+  {
+    "title": "docs/changes/2026-08-24_android_firebase_auth_checker_qual.html",
+    "path": "docs/changes/2026-08-24_android_firebase_auth_checker_qual.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-24_android_firebase_auth_checker_qual.html docs/changes/2026-08-24_android_firebase_auth_checker_qual.html"
+  },
+  {
+    "title": "docs/changes/2026-08-24_integration_macos_harness_desktop_fastpath.html",
+    "path": "docs/changes/2026-08-24_integration_macos_harness_desktop_fastpath.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-24_integration_macos_harness_desktop_fastpath.html docs/changes/2026-08-24_integration_macos_harness_desktop_fastpath.html"
+  },
+  {
+    "title": "docs/changes/2026-08-24_social_feed_offline_queue_reconciliation.html",
+    "path": "docs/changes/2026-08-24_social_feed_offline_queue_reconciliation.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-24_social_feed_offline_queue_reconciliation.html docs/changes/2026-08-24_social_feed_offline_queue_reconciliation.html"
+  },
+  {
+    "title": "docs/changes/2026-08-24_upgrade_validate_go_router_freezed_fcm.html",
+    "path": "docs/changes/2026-08-24_upgrade_validate_go_router_freezed_fcm.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-24_upgrade_validate_go_router_freezed_fcm.html docs/changes/2026-08-24_upgrade_validate_go_router_freezed_fcm.html"
+  },
+  {
+    "title": "docs/changes/2026-08-25_docs_dedupe_redundancy.html",
+    "path": "docs/changes/2026-08-25_docs_dedupe_redundancy.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-25_docs_dedupe_redundancy.html docs/changes/2026-08-25_docs_dedupe_redundancy.html"
+  },
+  {
+    "title": "docs/changes/2026-08-25_social_feed_like_persistence.html",
+    "path": "docs/changes/2026-08-25_social_feed_like_persistence.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-25_social_feed_like_persistence.html docs/changes/2026-08-25_social_feed_like_persistence.html"
+  },
+  {
+    "title": "docs/changes/2026-08-31_di_usage_improvements.html",
+    "path": "docs/changes/2026-08-31_di_usage_improvements.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-31_di_usage_improvements.html docs/changes/2026-08-31_di_usage_improvements.html"
+  },
+  {
+    "title": "docs/changes/2026-08-31_flutter_3_47_2_pin.html",
+    "path": "docs/changes/2026-08-31_flutter_3_47_2_pin.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-31_flutter_3_47_2_pin.html docs/changes/2026-08-31_flutter_3_47_2_pin.html"
+  },
+  {
+    "title": "docs/changes/2026-08-31_go_router_18_migration.html",
+    "path": "docs/changes/2026-08-31_go_router_18_migration.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-31_go_router_18_migration.html docs/changes/2026-08-31_go_router_18_migration.html"
+  },
+  {
+    "title": "docs/changes/2026-08-31_pub_upgrade_flex_color_picker_go_router_defer.html",
+    "path": "docs/changes/2026-08-31_pub_upgrade_flex_color_picker_go_router_defer.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-31_pub_upgrade_flex_color_picker_go_router_defer.html docs/changes/2026-08-31_pub_upgrade_flex_color_picker_go_router_defer.html"
+  },
+  {
+    "title": "docs/changes/2026-08-31_runtime_error_no_active_app_skip.html",
+    "path": "docs/changes/2026-08-31_runtime_error_no_active_app_skip.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-31_runtime_error_no_active_app_skip.html docs/changes/2026-08-31_runtime_error_no_active_app_skip.html"
+  },
+  {
+    "title": "docs/changes/2026-08-31_social_feed_offline_correctness.html",
+    "path": "docs/changes/2026-08-31_social_feed_offline_correctness.html",
+    "section": "docs",
+    "content": "docs/changes/2026-08-31_social_feed_offline_correctness.html docs/changes/2026-08-31_social_feed_offline_correctness.html"
+  },
+  {
+    "title": "docs/changes/2026-09-01_session_closeout_teach_back.html",
+    "path": "docs/changes/2026-09-01_session_closeout_teach_back.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-01_session_closeout_teach_back.html docs/changes/2026-09-01_session_closeout_teach_back.html"
+  },
+  {
+    "title": "docs/changes/2026-09-01_social_feed_like_dispatch_race.html",
+    "path": "docs/changes/2026-09-01_social_feed_like_dispatch_race.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-01_social_feed_like_dispatch_race.html docs/changes/2026-09-01_social_feed_like_dispatch_race.html"
+  },
+  {
+    "title": "docs/changes/2026-09-01_social_feed_race_early_gate.html",
+    "path": "docs/changes/2026-09-01_social_feed_race_early_gate.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-01_social_feed_race_early_gate.html docs/changes/2026-09-01_social_feed_race_early_gate.html"
+  },
+  {
+    "title": "docs/changes/2026-09-02_full_app_hardening_w1.html",
+    "path": "docs/changes/2026-09-02_full_app_hardening_w1.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-02_full_app_hardening_w1.html docs/changes/2026-09-02_full_app_hardening_w1.html"
+  },
+  {
+    "title": "docs/changes/2026-09-03_agent_docs_cross_host_consistency.html",
+    "path": "docs/changes/2026-09-03_agent_docs_cross_host_consistency.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-03_agent_docs_cross_host_consistency.html docs/changes/2026-09-03_agent_docs_cross_host_consistency.html"
+  },
+  {
+    "title": "docs/changes/2026-09-03_checklist_melos_path_routing.html",
+    "path": "docs/changes/2026-09-03_checklist_melos_path_routing.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-03_checklist_melos_path_routing.html docs/changes/2026-09-03_checklist_melos_path_routing.html"
+  },
+  {
+    "title": "docs/changes/2026-09-03_docs_link_repair.html",
+    "path": "docs/changes/2026-09-03_docs_link_repair.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-03_docs_link_repair.html docs/changes/2026-09-03_docs_link_repair.html"
+  },
+  {
+    "title": "docs/changes/2026-09-03_docs_link_syntax_repair.html",
+    "path": "docs/changes/2026-09-03_docs_link_syntax_repair.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-03_docs_link_syntax_repair.html docs/changes/2026-09-03_docs_link_syntax_repair.html"
+  },
+  {
+    "title": "docs/changes/2026-09-04_ci_surgical_optimize.html",
+    "path": "docs/changes/2026-09-04_ci_surgical_optimize.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-04_ci_surgical_optimize.html docs/changes/2026-09-04_ci_surgical_optimize.html"
+  },
+  {
+    "title": "docs/changes/2026-09-04_keychain_this_device_only.html",
+    "path": "docs/changes/2026-09-04_keychain_this_device_only.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-04_keychain_this_device_only.html docs/changes/2026-09-04_keychain_this_device_only.html"
+  },
+  {
+    "title": "docs/changes/2026-09-04_social_feed_persistence_early_gate.html",
+    "path": "docs/changes/2026-09-04_social_feed_persistence_early_gate.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-04_social_feed_persistence_early_gate.html docs/changes/2026-09-04_social_feed_persistence_early_gate.html"
+  },
+  {
+    "title": "docs/changes/2026-09-04_social_feed_persistence_retry_durability.html",
+    "path": "docs/changes/2026-09-04_social_feed_persistence_retry_durability.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-04_social_feed_persistence_retry_durability.html docs/changes/2026-09-04_social_feed_persistence_retry_durability.html"
+  },
+  {
+    "title": "docs/changes/2026-09-06_secure_messaging_demo_rust_core.html",
+    "path": "docs/changes/2026-09-06_secure_messaging_demo_rust_core.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-06_secure_messaging_demo_rust_core.html docs/changes/2026-09-06_secure_messaging_demo_rust_core.html"
+  },
+  {
+    "title": "docs/changes/2026-09-06_very_good_analysis_11.html",
+    "path": "docs/changes/2026-09-06_very_good_analysis_11.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-06_very_good_analysis_11.html docs/changes/2026-09-06_very_good_analysis_11.html"
+  },
+  {
+    "title": "docs/changes/2026-09-07_best_areas_for_ai_agents.html",
+    "path": "docs/changes/2026-09-07_best_areas_for_ai_agents.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-07_best_areas_for_ai_agents.html docs/changes/2026-09-07_best_areas_for_ai_agents.html"
+  },
+  {
+    "title": "docs/changes/2026-09-07_checklist_quality_gates_honesty.html",
+    "path": "docs/changes/2026-09-07_checklist_quality_gates_honesty.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-07_checklist_quality_gates_honesty.html docs/changes/2026-09-07_checklist_quality_gates_honesty.html"
+  },
+  {
+    "title": "docs/changes/2026-09-07_critical_human_skills.html",
+    "path": "docs/changes/2026-09-07_critical_human_skills.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-07_critical_human_skills.html docs/changes/2026-09-07_critical_human_skills.html"
+  },
+  {
+    "title": "docs/changes/2026-09-07_web_startup_firebase_js_error.html",
+    "path": "docs/changes/2026-09-07_web_startup_firebase_js_error.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-07_web_startup_firebase_js_error.html docs/changes/2026-09-07_web_startup_firebase_js_error.html"
+  },
+  {
+    "title": "docs/changes/2026-09-08_keychain_legacy_priority.html",
+    "path": "docs/changes/2026-09-08_keychain_legacy_priority.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-08_keychain_legacy_priority.html docs/changes/2026-09-08_keychain_legacy_priority.html"
+  },
+  {
+    "title": "docs/changes/2026-09-08_perf_await_scroll_target_poll.html",
+    "path": "docs/changes/2026-09-08_perf_await_scroll_target_poll.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-08_perf_await_scroll_target_poll.html docs/changes/2026-09-08_perf_await_scroll_target_poll.html"
+  },
+  {
+    "title": "docs/changes/2026-09-08_todo_dialog_keyboard_focus_next.html",
+    "path": "docs/changes/2026-09-08_todo_dialog_keyboard_focus_next.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-08_todo_dialog_keyboard_focus_next.html docs/changes/2026-09-08_todo_dialog_keyboard_focus_next.html"
+  },
+  {
+    "title": "docs/changes/2026-09-09_aidlc_workflow.html",
+    "path": "docs/changes/2026-09-09_aidlc_workflow.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-09_aidlc_workflow.html docs/changes/2026-09-09_aidlc_workflow.html"
+  },
+  {
+    "title": "docs/changes/2026-09-09_blocsignal_evaluation.html",
+    "path": "docs/changes/2026-09-09_blocsignal_evaluation.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-09_blocsignal_evaluation.html docs/changes/2026-09-09_blocsignal_evaluation.html"
+  },
+  {
+    "title": "docs/changes/2026-09-09_flutter_forgotten_widgets.html",
+    "path": "docs/changes/2026-09-09_flutter_forgotten_widgets.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-09_flutter_forgotten_widgets.html docs/changes/2026-09-09_flutter_forgotten_widgets.html"
+  },
+  {
+    "title": "docs/changes/2026-09-09_flutter_fundamentals_and_production_practices.html",
+    "path": "docs/changes/2026-09-09_flutter_fundamentals_and_production_practices.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-09_flutter_fundamentals_and_production_practices.html docs/changes/2026-09-09_flutter_fundamentals_and_production_practices.html"
+  },
+  {
+    "title": "docs/changes/2026-09-09_flutter_layout_constraints_contract.html",
+    "path": "docs/changes/2026-09-09_flutter_layout_constraints_contract.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-09_flutter_layout_constraints_contract.html docs/changes/2026-09-09_flutter_layout_constraints_contract.html"
+  },
+  {
+    "title": "docs/changes/2026-09-09_least_code_human_judgment.html",
+    "path": "docs/changes/2026-09-09_least_code_human_judgment.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-09_least_code_human_judgment.html docs/changes/2026-09-09_least_code_human_judgment.html"
+  },
+  {
+    "title": "docs/changes/2026-09-09_notes_demo_feature_brief.html",
+    "path": "docs/changes/2026-09-09_notes_demo_feature_brief.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-09_notes_demo_feature_brief.html docs/changes/2026-09-09_notes_demo_feature_brief.html"
+  },
+  {
+    "title": "docs/changes/2026-09-09_social_feed_remove_senior_signal_ui.html",
+    "path": "docs/changes/2026-09-09_social_feed_remove_senior_signal_ui.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-09_social_feed_remove_senior_signal_ui.html docs/changes/2026-09-09_social_feed_remove_senior_signal_ui.html"
+  },
+  {
+    "title": "docs/changes/2026-09-09_weather_demo_feature_brief.html",
+    "path": "docs/changes/2026-09-09_weather_demo_feature_brief.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-09_weather_demo_feature_brief.html docs/changes/2026-09-09_weather_demo_feature_brief.html"
+  },
+  {
+    "title": "docs/changes/2026-09-09_weather_notes_demos.html",
+    "path": "docs/changes/2026-09-09_weather_notes_demos.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-09_weather_notes_demos.html docs/changes/2026-09-09_weather_notes_demos.html"
+  },
+  {
+    "title": "docs/changes/2026-09-10_flutter_3_47_3_pin.html",
+    "path": "docs/changes/2026-09-10_flutter_3_47_3_pin.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-10_flutter_3_47_3_pin.html docs/changes/2026-09-10_flutter_3_47_3_pin.html"
+  },
+  {
+    "title": "docs/changes/2026-09-10_keychain_delete_legacy_and_notes_mutex.html",
+    "path": "docs/changes/2026-09-10_keychain_delete_legacy_and_notes_mutex.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-10_keychain_delete_legacy_and_notes_mutex.html docs/changes/2026-09-10_keychain_delete_legacy_and_notes_mutex.html"
+  },
+  {
+    "title": "docs/changes/2026-09-10_keychain_hive_rmw_early_catch.html",
+    "path": "docs/changes/2026-09-10_keychain_hive_rmw_early_catch.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-10_keychain_hive_rmw_early_catch.html docs/changes/2026-09-10_keychain_hive_rmw_early_catch.html"
+  },
+  {
+    "title": "docs/changes/2026-09-11_macos_guest_signin_timeout_fallback.html",
+    "path": "docs/changes/2026-09-11_macos_guest_signin_timeout_fallback.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-11_macos_guest_signin_timeout_fallback.html docs/changes/2026-09-11_macos_guest_signin_timeout_fallback.html"
+  },
+  {
+    "title": "docs/changes/2026-09-11_senior_engineering_judgment_guidance.html",
+    "path": "docs/changes/2026-09-11_senior_engineering_judgment_guidance.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-11_senior_engineering_judgment_guidance.html docs/changes/2026-09-11_senior_engineering_judgment_guidance.html"
+  },
+  {
+    "title": "docs/changes/2026-09-13_domain_wire_leaks_app_root.html",
+    "path": "docs/changes/2026-09-13_domain_wire_leaks_app_root.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-13_domain_wire_leaks_app_root.html docs/changes/2026-09-13_domain_wire_leaks_app_root.html"
+  },
+  {
+    "title": "docs/changes/2026-09-13_error_model_graphql_todo.html",
+    "path": "docs/changes/2026-09-13_error_model_graphql_todo.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-13_error_model_graphql_todo.html docs/changes/2026-09-13_error_model_graphql_todo.html"
+  },
+  {
+    "title": "docs/changes/2026-09-13_folder_contract_test_mirror.html",
+    "path": "docs/changes/2026-09-13_folder_contract_test_mirror.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-13_folder_contract_test_mirror.html docs/changes/2026-09-13_folder_contract_test_mirror.html"
+  },
+  {
+    "title": "docs/changes/2026-09-13_hive_rmw_allowlist_cleared.html",
+    "path": "docs/changes/2026-09-13_hive_rmw_allowlist_cleared.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-13_hive_rmw_allowlist_cleared.html docs/changes/2026-09-13_hive_rmw_allowlist_cleared.html"
+  },
+  {
+    "title": "docs/changes/2026-09-13_hive_rmw_chat_local_ds.html",
+    "path": "docs/changes/2026-09-13_hive_rmw_chat_local_ds.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-13_hive_rmw_chat_local_ds.html docs/changes/2026-09-13_hive_rmw_chat_local_ds.html"
+  },
+  {
+    "title": "docs/changes/2026-09-13_hive_rmw_counter_iot.html",
+    "path": "docs/changes/2026-09-13_hive_rmw_counter_iot.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-13_hive_rmw_counter_iot.html docs/changes/2026-09-13_hive_rmw_counter_iot.html"
+  },
+  {
+    "title": "docs/changes/2026-09-13_hive_rmw_profile_search.html",
+    "path": "docs/changes/2026-09-13_hive_rmw_profile_search.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-13_hive_rmw_profile_search.html docs/changes/2026-09-13_hive_rmw_profile_search.html"
+  },
+  {
+    "title": "docs/changes/2026-09-13_notes_demo_offline_first_exception.html",
+    "path": "docs/changes/2026-09-13_notes_demo_offline_first_exception.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-13_notes_demo_offline_first_exception.html docs/changes/2026-09-13_notes_demo_offline_first_exception.html"
+  },
+  {
+    "title": "docs/changes/2026-09-13_offline_first_chat_profile_merge_guard.html",
+    "path": "docs/changes/2026-09-13_offline_first_chat_profile_merge_guard.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-13_offline_first_chat_profile_merge_guard.html docs/changes/2026-09-13_offline_first_chat_profile_merge_guard.html"
+  },
+  {
+    "title": "docs/changes/2026-09-13_walletconnect_auth_unskip_tests.html",
+    "path": "docs/changes/2026-09-13_walletconnect_auth_unskip_tests.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-13_walletconnect_auth_unskip_tests.html docs/changes/2026-09-13_walletconnect_auth_unskip_tests.html"
+  },
+  {
+    "title": "docs/changes/2026-09-16_chat_sync_fresh_local_merge.html",
+    "path": "docs/changes/2026-09-16_chat_sync_fresh_local_merge.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-16_chat_sync_fresh_local_merge.html docs/changes/2026-09-16_chat_sync_fresh_local_merge.html"
+  },
+  {
+    "title": "docs/changes/2026-09-16_clean_code_ai_era_guidance.html",
+    "path": "docs/changes/2026-09-16_clean_code_ai_era_guidance.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-16_clean_code_ai_era_guidance.html docs/changes/2026-09-16_clean_code_ai_era_guidance.html"
+  },
+  {
+    "title": "docs/changes/2026-09-16_flutter_3_47_4_pin.html",
+    "path": "docs/changes/2026-09-16_flutter_3_47_4_pin.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-16_flutter_3_47_4_pin.html docs/changes/2026-09-16_flutter_3_47_4_pin.html"
+  },
+  {
+    "title": "docs/changes/2026-09-16_format_skip_fixture_parse.html",
+    "path": "docs/changes/2026-09-16_format_skip_fixture_parse.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-16_format_skip_fixture_parse.html docs/changes/2026-09-16_format_skip_fixture_parse.html"
+  },
+  {
+    "title": "docs/changes/2026-09-16_network_sync_banner_ensure_mixin.html",
+    "path": "docs/changes/2026-09-16_network_sync_banner_ensure_mixin.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-16_network_sync_banner_ensure_mixin.html docs/changes/2026-09-16_network_sync_banner_ensure_mixin.html"
+  },
+  {
+    "title": "docs/changes/2026-09-16_optional_supabase_auth_gate_dedup.html",
+    "path": "docs/changes/2026-09-16_optional_supabase_auth_gate_dedup.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-16_optional_supabase_auth_gate_dedup.html docs/changes/2026-09-16_optional_supabase_auth_gate_dedup.html"
+  },
+  {
+    "title": "docs/changes/2026-09-16_sync_now_trailing_button.html",
+    "path": "docs/changes/2026-09-16_sync_now_trailing_button.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-16_sync_now_trailing_button.html docs/changes/2026-09-16_sync_now_trailing_button.html"
+  },
+  {
+    "title": "docs/changes/2026-09-21_cubit_async_ownership_guards.html",
+    "path": "docs/changes/2026-09-21_cubit_async_ownership_guards.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-21_cubit_async_ownership_guards.html docs/changes/2026-09-21_cubit_async_ownership_guards.html"
+  },
+  {
+    "title": "docs/changes/2026-09-21_flutter_3_47_5_pin.html",
+    "path": "docs/changes/2026-09-21_flutter_3_47_5_pin.html",
+    "section": "docs",
+    "content": "docs/changes/2026-09-21_flutter_3_47_5_pin.html docs/changes/2026-09-21_flutter_3_47_5_pin.html"
+  },
+  {
+    "title": "docs/changes/README.html",
+    "path": "docs/changes/README.html",
+    "section": "docs",
+    "content": "docs/changes/README.html docs/changes/README.html"
+  },
+  {
+    "title": "docs/changes/overflowbar_primary_scope_inventory.html",
+    "path": "docs/changes/overflowbar_primary_scope_inventory.html",
+    "section": "docs",
+    "content": "docs/changes/overflowbar_primary_scope_inventory.html docs/changes/overflowbar_primary_scope_inventory.html"
+  },
+  {
+    "title": "docs/clean_architecture.html",
+    "path": "docs/clean_architecture.html",
+    "section": "docs",
+    "content": "docs/clean_architecture.html docs/clean_architecture.html"
+  },
+  {
+    "title": "docs/contributing/FAQ.html",
+    "path": "docs/contributing/FAQ.html",
+    "section": "docs",
+    "content": "docs/contributing/FAQ.html docs/contributing/FAQ.html"
+  },
+  {
+    "title": "docs/contributing/PR_REVIEW_CHECKLIST.html",
+    "path": "docs/contributing/PR_REVIEW_CHECKLIST.html",
+    "section": "docs",
+    "content": "docs/contributing/PR_REVIEW_CHECKLIST.html docs/contributing/PR_REVIEW_CHECKLIST.html"
+  },
+  {
+    "title": "docs/contributing/README.html",
+    "path": "docs/contributing/README.html",
+    "section": "docs",
+    "content": "docs/contributing/README.html docs/contributing/README.html"
+  },
+  {
+    "title": "docs/contributing/contributing.html",
+    "path": "docs/contributing/contributing.html",
+    "section": "docs",
+    "content": "docs/contributing/contributing.html docs/contributing/contributing.html"
+  },
+  {
+    "title": "docs/deployment.html",
+    "path": "docs/deployment.html",
+    "section": "docs",
+    "content": "docs/deployment.html docs/deployment.html"
+  },
+  {
+    "title": "docs/design_system.html",
+    "path": "docs/design_system.html",
+    "section": "docs",
+    "content": "docs/design_system.html docs/design_system.html"
+  },
+  {
+    "title": "docs/domain/domain_glossary.html",
+    "path": "docs/domain/domain_glossary.html",
+    "section": "docs",
+    "content": "docs/domain/domain_glossary.html docs/domain/domain_glossary.html"
+  },
+  {
+    "title": "docs/engineering/DEPENDENCY_UPDATES.html",
+    "path": "docs/engineering/DEPENDENCY_UPDATES.html",
+    "section": "docs",
+    "content": "docs/engineering/DEPENDENCY_UPDATES.html docs/engineering/DEPENDENCY_UPDATES.html"
+  },
+  {
+    "title": "docs/engineering/FEATURE_TEMPLATE.html",
+    "path": "docs/engineering/FEATURE_TEMPLATE.html",
+    "section": "docs",
+    "content": "docs/engineering/FEATURE_TEMPLATE.html docs/engineering/FEATURE_TEMPLATE.html"
+  },
+  {
+    "title": "docs/engineering/README.html",
+    "path": "docs/engineering/README.html",
+    "section": "docs",
+    "content": "docs/engineering/README.html docs/engineering/README.html"
+  },
+  {
+    "title": "docs/engineering/REPOSITORY_LIFECYCLE.html",
+    "path": "docs/engineering/REPOSITORY_LIFECYCLE.html",
+    "section": "docs",
+    "content": "docs/engineering/REPOSITORY_LIFECYCLE.html docs/engineering/REPOSITORY_LIFECYCLE.html"
+  },
+  {
+    "title": "docs/engineering/SHARED_UTILITIES.html",
+    "path": "docs/engineering/SHARED_UTILITIES.html",
+    "section": "docs",
+    "content": "docs/engineering/SHARED_UTILITIES.html docs/engineering/SHARED_UTILITIES.html"
+  },
+  {
+    "title": "docs/engineering/agent_output_scorecard_v1.html",
+    "path": "docs/engineering/agent_output_scorecard_v1.html",
+    "section": "docs",
+    "content": "docs/engineering/agent_output_scorecard_v1.html docs/engineering/agent_output_scorecard_v1.html"
+  },
+  {
+    "title": "docs/engineering/aidlc_artifact_contract.html",
+    "path": "docs/engineering/aidlc_artifact_contract.html",
+    "section": "docs",
+    "content": "docs/engineering/aidlc_artifact_contract.html docs/engineering/aidlc_artifact_contract.html"
+  },
+  {
+    "title": "docs/engineering/anchors.html",
+    "path": "docs/engineering/anchors.html",
+    "section": "docs",
+    "content": "docs/engineering/anchors.html docs/engineering/anchors.html"
+  },
+  {
+    "title": "docs/engineering/android_play_store_release_sop.html",
+    "path": "docs/engineering/android_play_store_release_sop.html",
+    "section": "docs",
+    "content": "docs/engineering/android_play_store_release_sop.html docs/engineering/android_play_store_release_sop.html"
+  },
+  {
+    "title": "docs/engineering/apple_debug_hive_storage.html",
+    "path": "docs/engineering/apple_debug_hive_storage.html",
+    "section": "docs",
+    "content": "docs/engineering/apple_debug_hive_storage.html docs/engineering/apple_debug_hive_storage.html"
+  },
+  {
+    "title": "docs/engineering/build_context_deep_dive.html",
+    "path": "docs/engineering/build_context_deep_dive.html",
+    "section": "docs",
+    "content": "docs/engineering/build_context_deep_dive.html docs/engineering/build_context_deep_dive.html"
+  },
+  {
+    "title": "docs/engineering/checklist_quality_gates_baseline.html",
+    "path": "docs/engineering/checklist_quality_gates_baseline.html",
+    "section": "docs",
+    "content": "docs/engineering/checklist_quality_gates_baseline.html docs/engineering/checklist_quality_gates_baseline.html"
+  },
+  {
+    "title": "docs/engineering/checklist_quality_gates_deferred.html",
+    "path": "docs/engineering/checklist_quality_gates_deferred.html",
+    "section": "docs",
+    "content": "docs/engineering/checklist_quality_gates_deferred.html docs/engineering/checklist_quality_gates_deferred.html"
+  },
+  {
+    "title": "docs/engineering/ci_automation.html",
+    "path": "docs/engineering/ci_automation.html",
+    "section": "docs",
+    "content": "docs/engineering/ci_automation.html docs/engineering/ci_automation.html"
+  },
+  {
+    "title": "docs/engineering/code_generation_guide.html",
+    "path": "docs/engineering/code_generation_guide.html",
+    "section": "docs",
+    "content": "docs/engineering/code_generation_guide.html docs/engineering/code_generation_guide.html"
+  },
+  {
+    "title": "docs/engineering/critical_human_skills.html",
+    "path": "docs/engineering/critical_human_skills.html",
+    "section": "docs",
+    "content": "docs/engineering/critical_human_skills.html docs/engineering/critical_human_skills.html"
+  },
+  {
+    "title": "docs/engineering/custom_lint_rules_guide.html",
+    "path": "docs/engineering/custom_lint_rules_guide.html",
+    "section": "docs",
+    "content": "docs/engineering/custom_lint_rules_guide.html docs/engineering/custom_lint_rules_guide.html"
+  },
+  {
+    "title": "docs/engineering/delayed_work_guide.html",
+    "path": "docs/engineering/delayed_work_guide.html",
+    "section": "docs",
+    "content": "docs/engineering/delayed_work_guide.html docs/engineering/delayed_work_guide.html"
+  },
+  {
+    "title": "docs/engineering/engineering_quality_scorecard.html",
+    "path": "docs/engineering/engineering_quality_scorecard.html",
+    "section": "docs",
+    "content": "docs/engineering/engineering_quality_scorecard.html docs/engineering/engineering_quality_scorecard.html"
+  },
+  {
+    "title": "docs/engineering/failure-notebook.html",
+    "path": "docs/engineering/failure-notebook.html",
+    "section": "docs",
+    "content": "docs/engineering/failure-notebook.html docs/engineering/failure-notebook.html"
+  },
+  {
+    "title": "docs/engineering/flutter-anti-patterns.html",
+    "path": "docs/engineering/flutter-anti-patterns.html",
+    "section": "docs",
+    "content": "docs/engineering/flutter-anti-patterns.html docs/engineering/flutter-anti-patterns.html"
+  },
+  {
+    "title": "docs/engineering/flutter_fundamentals_and_production_practices.html",
+    "path": "docs/engineering/flutter_fundamentals_and_production_practices.html",
+    "section": "docs",
+    "content": "docs/engineering/flutter_fundamentals_and_production_practices.html docs/engineering/flutter_fundamentals_and_production_practices.html"
+  },
+  {
+    "title": "docs/engineering/ide_plugins_guide.html",
+    "path": "docs/engineering/ide_plugins_guide.html",
+    "section": "docs",
+    "content": "docs/engineering/ide_plugins_guide.html docs/engineering/ide_plugins_guide.html"
+  },
+  {
+    "title": "docs/engineering/integration_journey_map.html",
+    "path": "docs/engineering/integration_journey_map.html",
+    "section": "docs",
+    "content": "docs/engineering/integration_journey_map.html docs/engineering/integration_journey_map.html"
+  },
+  {
+    "title": "docs/engineering/integration_metrics_baseline.html",
+    "path": "docs/engineering/integration_metrics_baseline.html",
+    "section": "docs",
+    "content": "docs/engineering/integration_metrics_baseline.html docs/engineering/integration_metrics_baseline.html"
+  },
+  {
+    "title": "docs/engineering/integration_runner_contract.html",
+    "path": "docs/engineering/integration_runner_contract.html",
+    "section": "docs",
+    "content": "docs/engineering/integration_runner_contract.html docs/engineering/integration_runner_contract.html"
+  },
+  {
+    "title": "docs/engineering/integration_test_policy.html",
+    "path": "docs/engineering/integration_test_policy.html",
+    "section": "docs",
+    "content": "docs/engineering/integration_test_policy.html docs/engineering/integration_test_policy.html"
+  },
+  {
+    "title": "docs/engineering/linter_rules_review.html",
+    "path": "docs/engineering/linter_rules_review.html",
+    "section": "docs",
+    "content": "docs/engineering/linter_rules_review.html docs/engineering/linter_rules_review.html"
+  },
+  {
+    "title": "docs/engineering/localization.html",
+    "path": "docs/engineering/localization.html",
+    "section": "docs",
+    "content": "docs/engineering/localization.html docs/engineering/localization.html"
+  },
+  {
+    "title": "docs/engineering/logging.html",
+    "path": "docs/engineering/logging.html",
+    "section": "docs",
+    "content": "docs/engineering/logging.html docs/engineering/logging.html"
+  },
+  {
+    "title": "docs/engineering/melos_dependency_baseline.txt.html",
+    "path": "docs/engineering/melos_dependency_baseline.txt.html",
+    "section": "docs",
+    "content": "docs/engineering/melos_dependency_baseline.txt.html docs/engineering/melos_dependency_baseline.txt.html"
+  },
+  {
+    "title": "docs/engineering/offline_first_flutter_architecture_with_conflict_resolution.html",
+    "path": "docs/engineering/offline_first_flutter_architecture_with_conflict_resolution.html",
+    "section": "docs",
+    "content": "docs/engineering/offline_first_flutter_architecture_with_conflict_resolution.html docs/engineering/offline_first_flutter_architecture_with_conflict_resolution.html"
+  },
+  {
+    "title": "docs/engineering/plugin_failure_mode_strategy.html",
+    "path": "docs/engineering/plugin_failure_mode_strategy.html",
+    "section": "docs",
+    "content": "docs/engineering/plugin_failure_mode_strategy.html docs/engineering/plugin_failure_mode_strategy.html"
+  },
+  {
+    "title": "docs/engineering/ports_adapters_modular_sweep_2026-05-12.html",
+    "path": "docs/engineering/ports_adapters_modular_sweep_2026-05-12.html",
+    "section": "docs",
+    "content": "docs/engineering/ports_adapters_modular_sweep_2026-05-12.html docs/engineering/ports_adapters_modular_sweep_2026-05-12.html"
+  },
+  {
+    "title": "docs/engineering/race_conditions_and_bugs_analysis.html",
+    "path": "docs/engineering/race_conditions_and_bugs_analysis.html",
+    "section": "docs",
+    "content": "docs/engineering/race_conditions_and_bugs_analysis.html docs/engineering/race_conditions_and_bugs_analysis.html"
+  },
+  {
+    "title": "docs/engineering/repository_lifecycle_examples.html",
+    "path": "docs/engineering/repository_lifecycle_examples.html",
+    "section": "docs",
+    "content": "docs/engineering/repository_lifecycle_examples.html docs/engineering/repository_lifecycle_examples.html"
+  },
+  {
+    "title": "docs/engineering/task_tracker_template.html",
+    "path": "docs/engineering/task_tracker_template.html",
+    "section": "docs",
+    "content": "docs/engineering/task_tracker_template.html docs/engineering/task_tracker_template.html"
+  },
+  {
+    "title": "docs/engineering/validation_routing_fast_vs_full.html",
+    "path": "docs/engineering/validation_routing_fast_vs_full.html",
+    "section": "docs",
+    "content": "docs/engineering/validation_routing_fast_vs_full.html docs/engineering/validation_routing_fast_vs_full.html"
+  },
+  {
+    "title": "docs/engineering/workarounds.html",
+    "path": "docs/engineering/workarounds.html",
+    "section": "docs",
+    "content": "docs/engineering/workarounds.html docs/engineering/workarounds.html"
+  },
+  {
+    "title": "docs/engineering-decisions.html",
+    "path": "docs/engineering-decisions.html",
+    "section": "docs",
+    "content": "docs/engineering-decisions.html docs/engineering-decisions.html"
+  },
+  {
+    "title": "docs/envrc.example.html",
+    "path": "docs/envrc.example.html",
+    "section": "docs",
+    "content": "docs/envrc.example.html docs/envrc.example.html"
+  },
+  {
+    "title": "docs/fcm_demo_simulator.apns.html",
+    "path": "docs/fcm_demo_simulator.apns.html",
+    "section": "docs",
+    "content": "docs/fcm_demo_simulator.apns.html docs/fcm_demo_simulator.apns.html"
+  },
+  {
+    "title": "docs/feature_implementation_guide.html",
+    "path": "docs/feature_implementation_guide.html",
+    "section": "docs",
+    "content": "docs/feature_implementation_guide.html docs/feature_implementation_guide.html"
+  },
+  {
+    "title": "docs/feature_overview.html",
+    "path": "docs/feature_overview.html",
+    "section": "docs",
+    "content": "docs/feature_overview.html docs/feature_overview.html"
+  },
+  {
+    "title": "docs/features/README.html",
+    "path": "docs/features/README.html",
+    "section": "docs",
+    "content": "docs/features/README.html docs/features/README.html"
+  },
+  {
+    "title": "docs/features/ai_decision_workbench.html",
+    "path": "docs/features/ai_decision_workbench.html",
+    "section": "docs",
+    "content": "docs/features/ai_decision_workbench.html docs/features/ai_decision_workbench.html"
+  },
+  {
+    "title": "docs/features/certificate_pinning_demo.html",
+    "path": "docs/features/certificate_pinning_demo.html",
+    "section": "docs",
+    "content": "docs/features/certificate_pinning_demo.html docs/features/certificate_pinning_demo.html"
+  },
+  {
+    "title": "docs/features/counter_outcome_brief.html",
+    "path": "docs/features/counter_outcome_brief.html",
+    "section": "docs",
+    "content": "docs/features/counter_outcome_brief.html docs/features/counter_outcome_brief.html"
+  },
+  {
+    "title": "docs/features/genui_demo_user_guide.html",
+    "path": "docs/features/genui_demo_user_guide.html",
+    "section": "docs",
+    "content": "docs/features/genui_demo_user_guide.html docs/features/genui_demo_user_guide.html"
+  },
+  {
+    "title": "docs/features/in_app_purchase_demo.html",
+    "path": "docs/features/in_app_purchase_demo.html",
+    "section": "docs",
+    "content": "docs/features/in_app_purchase_demo.html docs/features/in_app_purchase_demo.html"
+  },
+  {
+    "title": "docs/features/iot_ble.html",
+    "path": "docs/features/iot_ble.html",
+    "section": "docs",
+    "content": "docs/features/iot_ble.html docs/features/iot_ble.html"
+  },
+  {
+    "title": "docs/features/iot_ble_device_test_checklist.html",
+    "path": "docs/features/iot_ble_device_test_checklist.html",
+    "section": "docs",
+    "content": "docs/features/iot_ble_device_test_checklist.html docs/features/iot_ble_device_test_checklist.html"
+  },
+  {
+    "title": "docs/features/iot_ble_permissions.html",
+    "path": "docs/features/iot_ble_permissions.html",
+    "section": "docs",
+    "content": "docs/features/iot_ble_permissions.html docs/features/iot_ble_permissions.html"
+  },
+  {
+    "title": "docs/features/playlearn_asset_sources.html",
+    "path": "docs/features/playlearn_asset_sources.html",
+    "section": "docs",
+    "content": "docs/features/playlearn_asset_sources.html docs/features/playlearn_asset_sources.html"
+  },
+  {
+    "title": "docs/features/realtime_market.html",
+    "path": "docs/features/realtime_market.html",
+    "section": "docs",
+    "content": "docs/features/realtime_market.html docs/features/realtime_market.html"
+  },
+  {
+    "title": "docs/features/secure_messaging_demo.html",
+    "path": "docs/features/secure_messaging_demo.html",
+    "section": "docs",
+    "content": "docs/features/secure_messaging_demo.html docs/features/secure_messaging_demo.html"
+  },
+  {
+    "title": "docs/features/social_feed_demo.html",
+    "path": "docs/features/social_feed_demo.html",
+    "section": "docs",
+    "content": "docs/features/social_feed_demo.html docs/features/social_feed_demo.html"
+  },
+  {
+    "title": "docs/features/staff_app_demo_walkthrough.html",
+    "path": "docs/features/staff_app_demo_walkthrough.html",
+    "section": "docs",
+    "content": "docs/features/staff_app_demo_walkthrough.html docs/features/staff_app_demo_walkthrough.html"
+  },
+  {
+    "title": "docs/features/system_design_showcase.html",
+    "path": "docs/features/system_design_showcase.html",
+    "section": "docs",
+    "content": "docs/features/system_design_showcase.html docs/features/system_design_showcase.html"
+  },
+  {
+    "title": "docs/features/todo_list_feature_guide.html",
+    "path": "docs/features/todo_list_feature_guide.html",
+    "section": "docs",
+    "content": "docs/features/todo_list_feature_guide.html docs/features/todo_list_feature_guide.html"
+  },
+  {
+    "title": "docs/features/todo_manual_order_improvements.html",
+    "path": "docs/features/todo_manual_order_improvements.html",
+    "section": "docs",
+    "content": "docs/features/todo_manual_order_improvements.html docs/features/todo_manual_order_improvements.html"
+  },
+  {
+    "title": "docs/git_and_branching_strategy.html",
+    "path": "docs/git_and_branching_strategy.html",
+    "section": "docs",
+    "content": "docs/git_and_branching_strategy.html docs/git_and_branching_strategy.html"
+  },
+  {
+    "title": "docs/integrations/README.html",
+    "path": "docs/integrations/README.html",
+    "section": "docs",
+    "content": "docs/integrations/README.html docs/integrations/README.html"
+  },
+  {
+    "title": "docs/integrations/ai_integration.html",
+    "path": "docs/integrations/ai_integration.html",
+    "section": "docs",
+    "content": "docs/integrations/ai_integration.html docs/integrations/ai_integration.html"
+  },
+  {
+    "title": "docs/integrations/fcm_demo_integration.html",
+    "path": "docs/integrations/fcm_demo_integration.html",
+    "section": "docs",
+    "content": "docs/integrations/fcm_demo_integration.html docs/integrations/fcm_demo_integration.html"
+  },
+  {
+    "title": "docs/integrations/firebase_app_distribution.html",
+    "path": "docs/integrations/firebase_app_distribution.html",
+    "section": "docs",
+    "content": "docs/integrations/firebase_app_distribution.html docs/integrations/firebase_app_distribution.html"
+  },
+  {
+    "title": "docs/integrations/firebase_setup.html",
+    "path": "docs/integrations/firebase_setup.html",
+    "section": "docs",
+    "content": "docs/integrations/firebase_setup.html docs/integrations/firebase_setup.html"
+  },
+  {
+    "title": "docs/integrations/firebase_ui_auth_overflow_fix.html",
+    "path": "docs/integrations/firebase_ui_auth_overflow_fix.html",
+    "section": "docs",
+    "content": "docs/integrations/firebase_ui_auth_overflow_fix.html docs/integrations/firebase_ui_auth_overflow_fix.html"
+  },
+  {
+    "title": "docs/integrations/firebase_vs_supabase.html",
+    "path": "docs/integrations/firebase_vs_supabase.html",
+    "section": "docs",
+    "content": "docs/integrations/firebase_vs_supabase.html docs/integrations/firebase_vs_supabase.html"
+  },
+  {
+    "title": "docs/integrations/google_maps_integration.html",
+    "path": "docs/integrations/google_maps_integration.html",
+    "section": "docs",
+    "content": "docs/integrations/google_maps_integration.html docs/integrations/google_maps_integration.html"
+  },
+  {
+    "title": "docs/integrations/render_fastapi_chat_demo.html",
+    "path": "docs/integrations/render_fastapi_chat_demo.html",
+    "section": "docs",
+    "content": "docs/integrations/render_fastapi_chat_demo.html docs/integrations/render_fastapi_chat_demo.html"
+  },
+  {
+    "title": "docs/integrations/stripe_demo_integration_plan.html",
+    "path": "docs/integrations/stripe_demo_integration_plan.html",
+    "section": "docs",
+    "content": "docs/integrations/stripe_demo_integration_plan.html docs/integrations/stripe_demo_integration_plan.html"
+  },
+  {
+    "title": "docs/integrations/walletconnect_auth_status.html",
+    "path": "docs/integrations/walletconnect_auth_status.html",
+    "section": "docs",
+    "content": "docs/integrations/walletconnect_auth_status.html docs/integrations/walletconnect_auth_status.html"
+  },
+  {
+    "title": "docs/interview_showcase.html",
+    "path": "docs/interview_showcase.html",
+    "section": "docs",
+    "content": "docs/interview_showcase.html docs/interview_showcase.html"
+  },
+  {
+    "title": "docs/modularity.html",
+    "path": "docs/modularity.html",
+    "section": "docs",
+    "content": "docs/modularity.html docs/modularity.html"
+  },
+  {
+    "title": "docs/new_developer_guide.html",
+    "path": "docs/new_developer_guide.html",
+    "section": "docs",
+    "content": "docs/new_developer_guide.html docs/new_developer_guide.html"
+  },
+  {
+    "title": "docs/observability/crashlytics_triage_runbook.html",
+    "path": "docs/observability/crashlytics_triage_runbook.html",
+    "section": "docs",
+    "content": "docs/observability/crashlytics_triage_runbook.html docs/observability/crashlytics_triage_runbook.html"
+  },
+  {
+    "title": "docs/observability.html",
+    "path": "docs/observability.html",
+    "section": "docs",
+    "content": "docs/observability.html docs/observability.html"
+  },
+  {
+    "title": "docs/offline_first/ANALYSIS_AND_IMPROVEMENTS.html",
+    "path": "docs/offline_first/ANALYSIS_AND_IMPROVEMENTS.html",
+    "section": "docs",
+    "content": "docs/offline_first/ANALYSIS_AND_IMPROVEMENTS.html docs/offline_first/ANALYSIS_AND_IMPROVEMENTS.html"
+  },
+  {
+    "title": "docs/offline_first/README.html",
+    "path": "docs/offline_first/README.html",
+    "section": "docs",
+    "content": "docs/offline_first/README.html docs/offline_first/README.html"
+  },
+  {
+    "title": "docs/offline_first/adoption_guide.html",
+    "path": "docs/offline_first/adoption_guide.html",
+    "section": "docs",
+    "content": "docs/offline_first/adoption_guide.html docs/offline_first/adoption_guide.html"
+  },
+  {
+    "title": "docs/offline_first/chart_demo.html",
+    "path": "docs/offline_first/chart_demo.html",
+    "section": "docs",
+    "content": "docs/offline_first/chart_demo.html docs/offline_first/chart_demo.html"
+  },
+  {
+    "title": "docs/offline_first/chat.html",
+    "path": "docs/offline_first/chat.html",
+    "section": "docs",
+    "content": "docs/offline_first/chat.html docs/offline_first/chat.html"
+  },
+  {
+    "title": "docs/offline_first/counter.html",
+    "path": "docs/offline_first/counter.html",
+    "section": "docs",
+    "content": "docs/offline_first/counter.html docs/offline_first/counter.html"
+  },
+  {
+    "title": "docs/offline_first/dont_overwrite_guide.html",
+    "path": "docs/offline_first/dont_overwrite_guide.html",
+    "section": "docs",
+    "content": "docs/offline_first/dont_overwrite_guide.html docs/offline_first/dont_overwrite_guide.html"
+  },
+  {
+    "title": "docs/offline_first/graphql_demo.html",
+    "path": "docs/offline_first/graphql_demo.html",
+    "section": "docs",
+    "content": "docs/offline_first/graphql_demo.html docs/offline_first/graphql_demo.html"
+  },
+  {
+    "title": "docs/offline_first/hive_schema_migrations.html",
+    "path": "docs/offline_first/hive_schema_migrations.html",
+    "section": "docs",
+    "content": "docs/offline_first/hive_schema_migrations.html docs/offline_first/hive_schema_migrations.html"
+  },
+  {
+    "title": "docs/offline_first/hive_schema_migrations_implementation.html",
+    "path": "docs/offline_first/hive_schema_migrations_implementation.html",
+    "section": "docs",
+    "content": "docs/offline_first/hive_schema_migrations_implementation.html docs/offline_first/hive_schema_migrations_implementation.html"
+  },
+  {
+    "title": "docs/offline_first/iot_demo.html",
+    "path": "docs/offline_first/iot_demo.html",
+    "section": "docs",
+    "content": "docs/offline_first/iot_demo.html docs/offline_first/iot_demo.html"
+  },
+  {
+    "title": "docs/offline_first/iot_demo_supabase_auth_plan.html",
+    "path": "docs/offline_first/iot_demo_supabase_auth_plan.html",
+    "section": "docs",
+    "content": "docs/offline_first/iot_demo_supabase_auth_plan.html docs/offline_first/iot_demo_supabase_auth_plan.html"
+  },
+  {
+    "title": "docs/offline_first/notes_demo.html",
+    "path": "docs/offline_first/notes_demo.html",
+    "section": "docs",
+    "content": "docs/offline_first/notes_demo.html docs/offline_first/notes_demo.html"
+  },
+  {
+    "title": "docs/offline_first/profile.html",
+    "path": "docs/offline_first/profile.html",
+    "section": "docs",
+    "content": "docs/offline_first/profile.html docs/offline_first/profile.html"
+  },
+  {
+    "title": "docs/offline_first/remote_config.html",
+    "path": "docs/offline_first/remote_config.html",
+    "section": "docs",
+    "content": "docs/offline_first/remote_config.html docs/offline_first/remote_config.html"
+  },
+  {
+    "title": "docs/offline_first/search.html",
+    "path": "docs/offline_first/search.html",
+    "section": "docs",
+    "content": "docs/offline_first/search.html docs/offline_first/search.html"
+  },
+  {
+    "title": "docs/offline_first/supabase_iot_demo_user_id_migration.sql.html",
+    "path": "docs/offline_first/supabase_iot_demo_user_id_migration.sql.html",
+    "section": "docs",
+    "content": "docs/offline_first/supabase_iot_demo_user_id_migration.sql.html docs/offline_first/supabase_iot_demo_user_id_migration.sql.html"
+  },
+  {
+    "title": "docs/offline_first/supabase_migrations.html",
+    "path": "docs/offline_first/supabase_migrations.html",
+    "section": "docs",
+    "content": "docs/offline_first/supabase_migrations.html docs/offline_first/supabase_migrations.html"
+  },
+  {
+    "title": "docs/online_therapy_demo/README.html",
+    "path": "docs/online_therapy_demo/README.html",
+    "section": "docs",
+    "content": "docs/online_therapy_demo/README.html docs/online_therapy_demo/README.html"
+  },
+  {
+    "title": "docs/online_therapy_demo/video_stack_comparison.html",
+    "path": "docs/online_therapy_demo/video_stack_comparison.html",
+    "section": "docs",
+    "content": "docs/online_therapy_demo/video_stack_comparison.html docs/online_therapy_demo/video_stack_comparison.html"
+  },
+  {
+    "title": "docs/performance/README.html",
+    "path": "docs/performance/README.html",
+    "section": "docs",
+    "content": "docs/performance/README.html docs/performance/README.html"
+  },
+  {
+    "title": "docs/performance/bundle_size_monitoring.html",
+    "path": "docs/performance/bundle_size_monitoring.html",
+    "section": "docs",
+    "content": "docs/performance/bundle_size_monitoring.html docs/performance/bundle_size_monitoring.html"
+  },
+  {
+    "title": "docs/performance/compute_isolate_review.html",
+    "path": "docs/performance/compute_isolate_review.html",
+    "section": "docs",
+    "content": "docs/performance/compute_isolate_review.html docs/performance/compute_isolate_review.html"
+  },
+  {
+    "title": "docs/performance/flutter_performance_improvements_b1fcaecb.html",
+    "path": "docs/performance/flutter_performance_improvements_b1fcaecb.html",
+    "section": "docs",
+    "content": "docs/performance/flutter_performance_improvements_b1fcaecb.html docs/performance/flutter_performance_improvements_b1fcaecb.html"
+  },
+  {
+    "title": "docs/performance/lazy_loading_review.html",
+    "path": "docs/performance/lazy_loading_review.html",
+    "section": "docs",
+    "content": "docs/performance/lazy_loading_review.html docs/performance/lazy_loading_review.html"
+  },
+  {
+    "title": "docs/performance/memory_checklist.html",
+    "path": "docs/performance/memory_checklist.html",
+    "section": "docs",
+    "content": "docs/performance/memory_checklist.html docs/performance/memory_checklist.html"
+  },
+  {
+    "title": "docs/performance/memory_ci.html",
+    "path": "docs/performance/memory_ci.html",
+    "section": "docs",
+    "content": "docs/performance/memory_ci.html docs/performance/memory_ci.html"
+  },
+  {
+    "title": "docs/performance/memory_leaks_analysis.html",
+    "path": "docs/performance/memory_leaks_analysis.html",
+    "section": "docs",
+    "content": "docs/performance/memory_leaks_analysis.html docs/performance/memory_leaks_analysis.html"
+  },
+  {
+    "title": "docs/performance/memory_lints.html",
+    "path": "docs/performance/memory_lints.html",
+    "section": "docs",
+    "content": "docs/performance/memory_lints.html docs/performance/memory_lints.html"
+  },
+  {
+    "title": "docs/performance/memory_management.html",
+    "path": "docs/performance/memory_management.html",
+    "section": "docs",
+    "content": "docs/performance/memory_management.html docs/performance/memory_management.html"
+  },
+  {
+    "title": "docs/performance/memory_testing.html",
+    "path": "docs/performance/memory_testing.html",
+    "section": "docs",
+    "content": "docs/performance/memory_testing.html docs/performance/memory_testing.html"
+  },
+  {
+    "title": "docs/performance/native_event_channel_telemetry.html",
+    "path": "docs/performance/native_event_channel_telemetry.html",
+    "section": "docs",
+    "content": "docs/performance/native_event_channel_telemetry.html docs/performance/native_event_channel_telemetry.html"
+  },
+  {
+    "title": "docs/performance/performance_bottlenecks.html",
+    "path": "docs/performance/performance_bottlenecks.html",
+    "section": "docs",
+    "content": "docs/performance/performance_bottlenecks.html docs/performance/performance_bottlenecks.html"
+  },
+  {
+    "title": "docs/performance/startup_time_profiling.html",
+    "path": "docs/performance/startup_time_profiling.html",
+    "section": "docs",
+    "content": "docs/performance/startup_time_profiling.html docs/performance/startup_time_profiling.html"
+  },
+  {
+    "title": "docs/plans/README.html",
+    "path": "docs/plans/README.html",
+    "section": "docs",
+    "content": "docs/plans/README.html docs/plans/README.html"
+  },
+  {
+    "title": "docs/quick_start.html",
+    "path": "docs/quick_start.html",
+    "section": "docs",
+    "content": "docs/quick_start.html docs/quick_start.html"
+  },
+  {
+    "title": "docs/reliability_error_handling_performance.html",
+    "path": "docs/reliability_error_handling_performance.html",
+    "section": "docs",
+    "content": "docs/reliability_error_handling_performance.html docs/reliability_error_handling_performance.html"
+  },
+  {
+    "title": "docs/review/README.html",
+    "path": "docs/review/README.html",
+    "section": "docs",
+    "content": "docs/review/README.html docs/review/README.html"
+  },
+  {
+    "title": "docs/review/architecture_checklist.html",
+    "path": "docs/review/architecture_checklist.html",
+    "section": "docs",
+    "content": "docs/review/architecture_checklist.html docs/review/architecture_checklist.html"
+  },
+  {
+    "title": "docs/review/bloc_checklist.html",
+    "path": "docs/review/bloc_checklist.html",
+    "section": "docs",
+    "content": "docs/review/bloc_checklist.html docs/review/bloc_checklist.html"
+  },
+  {
+    "title": "docs/review/code_review_playbook.html",
+    "path": "docs/review/code_review_playbook.html",
+    "section": "docs",
+    "content": "docs/review/code_review_playbook.html docs/review/code_review_playbook.html"
+  },
+  {
+    "title": "docs/review/flutter_best_practices_review.html",
+    "path": "docs/review/flutter_best_practices_review.html",
+    "section": "docs",
+    "content": "docs/review/flutter_best_practices_review.html docs/review/flutter_best_practices_review.html"
+  },
+  {
+    "title": "docs/review/performance_checklist.html",
+    "path": "docs/review/performance_checklist.html",
+    "section": "docs",
+    "content": "docs/review/performance_checklist.html docs/review/performance_checklist.html"
+  },
+  {
+    "title": "docs/review/security_checklist.html",
+    "path": "docs/review/security_checklist.html",
+    "section": "docs",
+    "content": "docs/review/security_checklist.html docs/review/security_checklist.html"
+  },
+  {
+    "title": "docs/review/ui_ux_responsive_review.html",
+    "path": "docs/review/ui_ux_responsive_review.html",
+    "section": "docs",
+    "content": "docs/review/ui_ux_responsive_review.html docs/review/ui_ux_responsive_review.html"
+  },
+  {
+    "title": "docs/security/README.html",
+    "path": "docs/security/README.html",
+    "section": "docs",
+    "content": "docs/security/README.html docs/security/README.html"
+  },
+  {
+    "title": "docs/security/certificate_pinning.html",
+    "path": "docs/security/certificate_pinning.html",
+    "section": "docs",
+    "content": "docs/security/certificate_pinning.html docs/security/certificate_pinning.html"
+  },
+  {
+    "title": "docs/security/privacy_policy.html",
+    "path": "docs/security/privacy_policy.html",
+    "section": "docs",
+    "content": "docs/security/privacy_policy.html docs/security/privacy_policy.html"
+  },
+  {
+    "title": "docs/security/storage_rules.html",
+    "path": "docs/security/storage_rules.html",
+    "section": "docs",
+    "content": "docs/security/storage_rules.html docs/security/storage_rules.html"
+  },
+  {
+    "title": "docs/security/todo_list_firebase_security_rules.html",
+    "path": "docs/security/todo_list_firebase_security_rules.html",
+    "section": "docs",
+    "content": "docs/security/todo_list_firebase_security_rules.html docs/security/todo_list_firebase_security_rules.html"
+  },
+  {
+    "title": "docs/security_and_secrets.html",
+    "path": "docs/security_and_secrets.html",
+    "section": "docs",
+    "content": "docs/security_and_secrets.html docs/security_and_secrets.html"
+  },
+  {
+    "title": "docs/tech_stack.html",
+    "path": "docs/tech_stack.html",
+    "section": "docs",
+    "content": "docs/tech_stack.html docs/tech_stack.html"
+  },
+  {
+    "title": "docs/testing/README.html",
+    "path": "docs/testing/README.html",
+    "section": "docs",
+    "content": "docs/testing/README.html docs/testing/README.html"
+  },
+  {
+    "title": "docs/testing/matrix_required_by_change.html",
+    "path": "docs/testing/matrix_required_by_change.html",
+    "section": "docs",
+    "content": "docs/testing/matrix_required_by_change.html docs/testing/matrix_required_by_change.html"
+  },
+  {
+    "title": "docs/testing/testing_integration_flows.html",
+    "path": "docs/testing/testing_integration_flows.html",
+    "section": "docs",
+    "content": "docs/testing/testing_integration_flows.html docs/testing/testing_integration_flows.html"
+  },
+  {
+    "title": "docs/testing/testing_strategy.html",
+    "path": "docs/testing/testing_strategy.html",
+    "section": "docs",
+    "content": "docs/testing/testing_strategy.html docs/testing/testing_strategy.html"
+  },
+  {
+    "title": "docs/testing/widget_test_playbook.html",
+    "path": "docs/testing/widget_test_playbook.html",
+    "section": "docs",
+    "content": "docs/testing/widget_test_playbook.html docs/testing/widget_test_playbook.html"
+  },
+  {
+    "title": "docs/testing.html",
+    "path": "docs/testing.html",
+    "section": "docs",
+    "content": "docs/testing.html docs/testing.html"
+  },
+  {
+    "title": "docs/testing_overview.html",
+    "path": "docs/testing_overview.html",
+    "section": "docs",
+    "content": "docs/testing_overview.html docs/testing_overview.html"
+  },
+  {
+    "title": "docs/toolchain_versions.env.html",
+    "path": "docs/toolchain_versions.env.html",
+    "section": "docs",
+    "content": "docs/toolchain_versions.env.html docs/toolchain_versions.env.html"
+  },
+  {
+    "title": "docs/universal_links/README.html",
+    "path": "docs/universal_links/README.html",
+    "section": "docs",
+    "content": "docs/universal_links/README.html docs/universal_links/README.html"
+  },
+  {
+    "title": "docs/universal_links/apple-app-site-association.html",
+    "path": "docs/universal_links/apple-app-site-association.html",
+    "section": "docs",
+    "content": "docs/universal_links/apple-app-site-association.html docs/universal_links/apple-app-site-association.html"
+  },
+  {
+    "title": "docs/universal_links/assetlinks.json.html",
+    "path": "docs/universal_links/assetlinks.json.html",
+    "section": "docs",
+    "content": "docs/universal_links/assetlinks.json.html docs/universal_links/assetlinks.json.html"
+  },
+  {
+    "title": "docs/validation_scripts/README.html",
+    "path": "docs/validation_scripts/README.html",
+    "section": "docs",
+    "content": "docs/validation_scripts/README.html docs/validation_scripts/README.html"
+  },
+  {
+    "title": "docs/validation_scripts/agent_scorecard_freshness.html",
+    "path": "docs/validation_scripts/agent_scorecard_freshness.html",
+    "section": "docs",
+    "content": "docs/validation_scripts/agent_scorecard_freshness.html docs/validation_scripts/agent_scorecard_freshness.html"
+  },
+  {
+    "title": "docs/validation_scripts/ai_snapshot_freshness.html",
+    "path": "docs/validation_scripts/ai_snapshot_freshness.html",
+    "section": "docs",
+    "content": "docs/validation_scripts/ai_snapshot_freshness.html docs/validation_scripts/ai_snapshot_freshness.html"
+  },
+  {
+    "title": "docs/validation_scripts/catalog.html",
+    "path": "docs/validation_scripts/catalog.html",
+    "section": "docs",
+    "content": "docs/validation_scripts/catalog.html docs/validation_scripts/catalog.html"
+  },
+  {
+    "title": "docs/validation_scripts/checklist_index.html",
+    "path": "docs/validation_scripts/checklist_index.html",
+    "section": "docs",
+    "content": "docs/validation_scripts/checklist_index.html docs/validation_scripts/checklist_index.html"
+  },
+  {
+    "title": "docs/validation_scripts/guides_context_async.html",
+    "path": "docs/validation_scripts/guides_context_async.html",
+    "section": "docs",
+    "content": "docs/validation_scripts/guides_context_async.html docs/validation_scripts/guides_context_async.html"
+  },
+  {
+    "title": "docs/validation_scripts/guides_memory_typography.html",
+    "path": "docs/validation_scripts/guides_memory_typography.html",
+    "section": "docs",
+    "content": "docs/validation_scripts/guides_memory_typography.html docs/validation_scripts/guides_memory_typography.html"
+  },
+  {
+    "title": "docs/validation_scripts/guides_performance_lists.html",
+    "path": "docs/validation_scripts/guides_performance_lists.html",
+    "section": "docs",
+    "content": "docs/validation_scripts/guides_performance_lists.html docs/validation_scripts/guides_performance_lists.html"
+  },
+  {
+    "title": "docs/validation_scripts/guides_performance_rebuilds.html",
+    "path": "docs/validation_scripts/guides_performance_rebuilds.html",
+    "section": "docs",
+    "content": "docs/validation_scripts/guides_performance_rebuilds.html docs/validation_scripts/guides_performance_rebuilds.html"
+  },
+  {
+    "title": "docs/validation_scripts/guides_state_layout.html",
+    "path": "docs/validation_scripts/guides_state_layout.html",
+    "section": "docs",
+    "content": "docs/validation_scripts/guides_state_layout.html docs/validation_scripts/guides_state_layout.html"
+  },
+  {
+    "title": "docs/validation_scripts/guides_theme_l10n.html",
+    "path": "docs/validation_scripts/guides_theme_l10n.html",
+    "section": "docs",
+    "content": "docs/validation_scripts/guides_theme_l10n.html docs/validation_scripts/guides_theme_l10n.html"
+  },
+  {
+    "title": "docs/validation_scripts/operations_host_skills.html",
+    "path": "docs/validation_scripts/operations_host_skills.html",
+    "section": "docs",
+    "content": "docs/validation_scripts/operations_host_skills.html docs/validation_scripts/operations_host_skills.html"
+  },
+  {
+    "title": "docs/validation_scripts/operations_manual.html",
+    "path": "docs/validation_scripts/operations_manual.html",
+    "section": "docs",
+    "content": "docs/validation_scripts/operations_manual.html docs/validation_scripts/operations_manual.html"
+  },
+  {
+    "title": "docs/validation_scripts/operations_running.html",
+    "path": "docs/validation_scripts/operations_running.html",
+    "section": "docs",
+    "content": "docs/validation_scripts/operations_running.html docs/validation_scripts/operations_running.html"
+  },
+  {
+    "title": "docs/validation_scripts/overview.html",
+    "path": "docs/validation_scripts/overview.html",
+    "section": "docs",
+    "content": "docs/validation_scripts/overview.html docs/validation_scripts/overview.html"
+  },
+  {
+    "title": "docs/validation_scripts.html",
+    "path": "docs/validation_scripts.html",
+    "section": "docs",
+    "content": "docs/validation_scripts.html docs/validation_scripts.html"
+  },
+  {
+    "title": "01 · التأسيس — DevAtlas",
+    "path": "foundation/index.html",
+    "section": "foundation",
+    "content": "01 · التأسيس — DevAtlas DA DevAtlas الرئيسية حول GitHub ◐ 01 · التأسيس التأسيس ابدأ من الأدوات وبنية المشروع والتهيئة المحلية. بوابة القسم هذه الصفحة نقطة دخول مختصرة إلى محتوى القسم. استخدم الرابط التالي لقراءة المادة المرجعية المرتبطة. البدء السريع ↗ ← العودة إلى DevAtlas DevAtlas 01 · التأسيس"
+  },
+  {
+    "title": "DevAtlas — خريطة الهندسة الحديثة",
+    "path": "index.html",
+    "section": "home",
+    "content": "DevAtlas — خريطة الهندسة الحديثة ☰ DevAtlas خريطة الهندسة الحديثة البداية التصميم البناء الاختبار الإطلاق المزيد ▾ 📊 المراقبة ⚡ التحسين 🛡️ الحماية 🔧 المرجع 🎓 دراسات حالة 🧭 مسارات التعلم 👨‍🍳 Cookbook ⚠️ Anti-patterns 🔎 ابحث في الخريطة… Ctrl K 🌐 🌙 DevAtlas · v1.0 · 2026 خريطة الهندسة الحديثة من التأسيس إلى الحماية — رحلة كاملة في 8 مراحل لتطوير تطبيقات Flutter بمعايير احترافية. كل صفحة علامة على الخريطة، وكل مرحلة بوابة للمرحلة التالية. 🌱 ابدأ الرحلة 🏛️ المعمارية 🐙 GitHub 🔎 ابحث في أكثر من 200 صفحة… Ctrl K 8 مراحل 200+ صفحة توثيق 60+ ميزة ∞ قابل للتوسّع رحلة المراحل الثمانية من أول أمر تثبيت إلى مراقبة الإنتاج — رحلة متكاملة 01 🌱 التأسيس الأدوات والتثبيت 02 🏛️ التصميم المعمارية والأنماط 03 🔨 البناء الميزات والتكاملات 04 🧪 الاختبار Unit · Widget · E2E 05 🚀 الإطلاق Android · iOS · Web 06 📊 المراقبة Analytics · Crashlytics 07 ⚡ التحسين الذاكرة والحجم والسرعة 08 🛡️ الحماية الأسرار والأمان كل الأقسام 8 مراحل + المرجع + الإضافي = رحلة متكاملة المرحلة 1 🌱 التأسيس الأدوات، التثبيت، أول تشغيل، وبنية المشروع. نقطة الانطلاق. 9 صفحات المرحلة 2 🏛️ التصميم Clean Architecture، إدارة الحالة، حقن الاعتماديات، والتنقل. 12 صفحة المرحلة 3 🔨 البناء 60+ ميزة، طبقة البيانات، طبقة العرض، والتكاملات الخارجية"
+  },
+  {
+    "title": "مسارات التعلم — DevAtlas",
+    "path": "learning-paths/index.html",
+    "section": "learning-paths",
+    "content": "مسارات التعلم — DevAtlas DA DevAtlas الرئيسية حول GitHub ◐ مسارات التعلم مسارات التعلم مسارات مقترحة للانتقال من الأساسيات إلى الإنتاج. بوابة القسم هذه الصفحة نقطة دخول مختصرة إلى محتوى القسم. استخدم الرابط التالي لقراءة المادة المرجعية المرتبطة. حول DevAtlas ↗ ← العودة إلى DevAtlas DevAtlas مسارات التعلم"
+  },
+  {
+    "title": "الرخصة — DevAtlas",
+    "path": "license.html",
+    "section": "home",
+    "content": "الرخصة — DevAtlas ☰ DevAtlas خريطة الهندسة الحديثة البداية التصميم البناء الاختبار الإطلاق المزيد ▾ 📊 المراقبة ⚡ التحسين 🛡️ الحماية 🔧 المرجع 🎓 دراسات حالة 🧭 مسارات التعلم 👨‍🍳 Cookbook ⚠️ Anti-patterns 🔎 ابحث… Ctrl K 🌐 🌙 قانوني الرخصة محتوى DevAtlas متاح تحت رخصة MIT — رخصة حرة متسامحة. MIT Massachusetts Institute of Technology License ملخص مبسّط ✅ يُسمح الاستخدام التجاري التعديل والدمج النشر والتوزيع الاستخدام الخاص الترخيص الفرعي 📋 يُشترط الإشارة إلى الرخصة ذكر حقوق النشر ❌ لا يُسمح إزالة إشعار الحقوق تحميل المُطوّر المسؤولية نص الرخصة الكامل MIT License Copyright (c) 2026 Yaqoob AlGhaithi Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the \"Software\"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT "
+  },
+  {
+    "title": "06 · المراقبة — DevAtlas",
+    "path": "observe/index.html",
+    "section": "observe",
+    "content": "06 · المراقبة — DevAtlas DA DevAtlas الرئيسية حول GitHub ◐ 06 · المراقبة المراقبة راقب الأداء والأخطاء وسلوك الإنتاج. بوابة القسم هذه الصفحة نقطة دخول مختصرة إلى محتوى القسم. استخدم الرابط التالي لقراءة المادة المرجعية المرتبطة. المراقبة ↗ ← العودة إلى DevAtlas DevAtlas 06 · المراقبة"
+  },
+  {
+    "title": "07 · التحسين — DevAtlas",
+    "path": "optimize/index.html",
+    "section": "optimize",
+    "content": "07 · التحسين — DevAtlas DA DevAtlas الرئيسية حول GitHub ◐ 07 · التحسين التحسين حسّن الذاكرة والحجم وزمن بدء التشغيل. بوابة القسم هذه الصفحة نقطة دخول مختصرة إلى محتوى القسم. استخدم الرابط التالي لقراءة المادة المرجعية المرتبطة. الأداء ↗ ← العودة إلى DevAtlas DevAtlas 07 · التحسين"
+  },
+  {
+    "title": "سياسة الخصوصية — DevAtlas",
+    "path": "privacy.html",
+    "section": "home",
+    "content": "سياسة الخصوصية — DevAtlas ☰ DevAtlas خريطة الهندسة الحديثة البداية التصميم البناء الاختبار الإطلاق المزيد ▾ 📊 المراقبة ⚡ التحسين 🛡️ الحماية 🔧 المرجع 🎓 دراسات حالة 🧭 مسارات التعلم 👨‍🍳 Cookbook ⚠️ Anti-patterns 🔎 ابحث… Ctrl K 🌐 🌙 قانوني سياسة الخصوصية آخر تحديث: 21 سبتمبر 2026 🛡️ الخلاصة السريعة: DevAtlas موقع توثيق ثابت بالكامل . لا يجمع أي بيانات شخصية، لا يستخدم تتبّعًا، لا كوكيز إعلانية، ولا يتصل بأي خادم خلفي. 1. البيانات التي نجمعها نجمع صفر بيانات شخصية . تحديدًا: ❌ لا اسم، لا بريد، لا رقم هاتف. ❌ لا عنوان IP يُسجّل. ❌ لا كوكيز تتبّع أو تحليلات (Google Analytics، Facebook Pixel، إلخ). ❌ لا بصمة متصفح (fingerprinting). ❌ لا مشاركة مع أطراف ثالثة. 2. التخزين المحلي (LocalStorage) نستخدم localStorage في متصفحك فقط لحفظ تفضيلاتك: المفتاح القيمة الغرض devatlas-theme \"light\" / \"dark\" / \"system\" تذكّر ثيمك المفضّل devatlas-lang \"ar\" / \"en\" تذكّر لغتك المفضّلة هذه البيانات تبقى على جهازك ولا تُرسل لأي مكان. يمكنك حذفها في أي وقت من إعدادات المتصفح (Clear site data). 3. خدمات خارجية نستخدم خدمات خارجية محدودة جدًا لأغراض التصميم فقط: الخدمة الاستخدام البيانات المُرسلة Google Fonts تحميل خطوط Cairo / Inter / JetBrains Mono طلبات HTTP عادية لخطوط (قد يسجّل Google IP) jsDelivr CDN تحميل م"
+  },
+  {
+    "title": "المرجع — DevAtlas",
+    "path": "reference/index.html",
+    "section": "reference",
+    "content": "المرجع — DevAtlas DA DevAtlas الرئيسية حول GitHub ◐ المرجع المرجع ADRs والتغييرات والقرارات التي تحفظ سياق المشروع. بوابة القسم هذه الصفحة نقطة دخول مختصرة إلى محتوى القسم. استخدم الرابط التالي لقراءة المادة المرجعية المرتبطة. سجل القرارات ↗ ← العودة إلى DevAtlas DevAtlas المرجع"
+  },
+  {
+    "title": "08 · الحماية — DevAtlas",
+    "path": "secure/index.html",
+    "section": "secure",
+    "content": "08 · الحماية — DevAtlas DA DevAtlas الرئيسية حول GitHub ◐ 08 · الحماية الحماية أدر الأسرار والسياسات وحدود الثقة. بوابة القسم هذه الصفحة نقطة دخول مختصرة إلى محتوى القسم. استخدم الرابط التالي لقراءة المادة المرجعية المرتبطة. الأمان ↗ ← العودة إلى DevAtlas DevAtlas 08 · الحماية"
+  },
+  {
+    "title": "Flutter BLoC App — DevAtlas",
+    "path": "showcase/flutter-bloc-app.html",
+    "section": "showcase",
+    "content": "Flutter BLoC App — DevAtlas DA DevAtlas الرئيسية حول المشروع التوثيق GitHub تبديل الثيم دراسة حالة · Flutter Flutter BLoC App من المصدر إلى الخريطة تم إدراج نسخة المصدر القديم داخل DevAtlas كمرجع عملي يربط قرارات المعمارية والتوثيق بالكود القابل للتشغيل. اقرأ README الأصلي المستودع الأصلي ↗ لماذا هذا المشروع؟ مرجع هندسي عملي المستودع القديم ليس مجرد مثال عدّاد؛ إنه تطبيق مرجعي واسع يوضح تنظيم الميزات، طبقات Clean Architecture، إدارة الحالة، التخزين المحلي، الاختبارات، والتكاملات السحابية. Flutter 3.47.5 Dart 3.13.4 BLoC / Cubit Clean Architecture Offline-first Firebase Supabase لقطة سريعة المنصات Android · iOS · Web · Desktop الميزات ميزات وتجارب متعددة الاختبارات Unit · Widget · Golden · E2E المسار legacy/flutter_bloc_app خريطة الطبقات كيف يلتقي الكود بالتوثيق؟ apps/mobile/lib/ ├── core/ # البنية المشتركة ├── features/ # ميزات مستقلة │ ├── authentication/ │ ├── counter/ │ ├── settings/ │ ├── search/ │ └── ... ├── l10n/ # الترجمة └── main_dev.dart # نقطة التشغيل مسار القراءة ابدأ من هنا اقرأ README لتكوين الصورة. راجع المعمارية في DevAtlas. تصفح معايير BLoC . انتقل إلى الاختبارات للتحقق. العودة إلى الخريطة DevAtlas — خريطة الهندسة الحديثة مصدر الحالة: redjadet/flutter_bloc_app"
+  },
+  {
+    "title": "شروط الاستخدام — DevAtlas",
+    "path": "terms.html",
+    "section": "home",
+    "content": "شروط الاستخدام — DevAtlas ☰ DevAtlas خريطة الهندسة الحديثة البداية التصميم البناء الاختبار الإطلاق المزيد ▾ 📊 المراقبة ⚡ التحسين 🛡️ الحماية 🔧 المرجع 🎓 دراسات حالة 🧭 مسارات التعلم 👨‍🍳 Cookbook ⚠️ Anti-patterns 🔎 ابحث… Ctrl K 🌐 🌙 قانوني شروط الاستخدام آخر تحديث: 21 سبتمبر 2026 📖 بالخلاصة: استخدم الموقع بحرية لأي غرض مشروع. المحتوى مفتوح المصدر بترخيص MIT. لا ضمانات، والمسؤولية عليك. 1. القبول باستخدامك لموقع DevAtlas (\"الموقع\")، فإنك توافق على هذه الشروط. إن لم توافق، يُرجى عدم استخدام الموقع. 2. طبيعة الموقع الموقع هو توثيق ثابت (static documentation) لمشروع تعليمي مفتوح المصدر. هو ليس منتجًا تجاريًا، ولا يقدّم خدمات مدفوعة، ولا يبيع أي شيء. 3. الترخيص المحتوى موزّع تحت ترخيص MIT ، مع استثناءات محتملة للأصول المرئية (صور، خطوط، أيقونات) التي قد تخضع لتراخيص منفصلة. راجع صفحة الرخصة للتفاصيل الكاملة. 4. الاستخدام المسموح يُسمح لك: ✅ قراءة الموقع واستخدامه شخصيًا أو مهنيًا. ✅ نسخ المحتوى وتعديله ودمجه في مشاريعك (مع الإشارة للمصدر). ✅ ربط الموقع من مدونتك أو أدواتك. ✅ استخراج الشيفرات من الأمثلة واستخدامها في مشاريعك. 5. الاستخدام الممنوع يُمنع: ❌ إعادة نشر الموقع كمُنْتَج تجاري دون إذن. ❌ إزالة الإشارات إلى المصدر أو حقوق الملكية. ❌ استخدام الموقع لتوزيع برمجيات خبيثة. ❌ محاولة اخترا"
+  },
+  {
+    "title": "04 · الاختبار — DevAtlas",
+    "path": "test/index.html",
+    "section": "test",
+    "content": "04 · الاختبار — DevAtlas DA DevAtlas الرئيسية حول GitHub ◐ 04 · الاختبار الاختبار ابنِ الثقة عبر Unit وWidget وGolden وIntegration. بوابة القسم هذه الصفحة نقطة دخول مختصرة إلى محتوى القسم. استخدم الرابط التالي لقراءة المادة المرجعية المرتبطة. نظرة عامة على الاختبار ↗ ← العودة إلى DevAtlas DevAtlas 04 · الاختبار"
+  }
+]

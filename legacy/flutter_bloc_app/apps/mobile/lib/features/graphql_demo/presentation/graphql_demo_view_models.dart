@@ -1,0 +1,24 @@
+import 'package:flutter_bloc_app/features/graphql_demo/domain/graphql_country.dart';
+import 'package:freezed_annotation/freezed_annotation.dart';
+import 'package:utilities/utilities.dart';
+
+part 'graphql_demo_view_models.freezed.dart';
+
+@freezed
+abstract class GraphqlFilterBarData with _$GraphqlFilterBarData {
+  const factory({
+    required List<GraphqlContinent> continents,
+    required String? activeContinentCode,
+    required bool isLoading,
+  }) = _GraphqlFilterBarData;
+}
+
+@freezed
+abstract class GraphqlBodyData with _$GraphqlBodyData {
+  const factory({
+    required bool isLoading,
+    required bool hasError,
+    required List<GraphqlCountry> countries,
+    AppError? lastError,
+  }) = _GraphqlBodyData;
+}

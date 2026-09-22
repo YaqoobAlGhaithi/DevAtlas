@@ -1,0 +1,37 @@
+---
+description: After editing Dart/Flutter code, trigger hot reload when app running (reduces edit-test loop).
+globs:
+  - apps/mobile/lib/**/*.dart
+  - apps/mobile/test/**/*.dart
+  - apps/mobile/integration_test/**/*.dart
+  - packages/*/lib/**/*.dart
+  - packages/*/test/**/*.dart
+alwaysApply: false
+---
+
+# Auto hot reload after edits
+
+When you change Dart/Flutter code and there is a running Flutter app, **trigger hot reload before you claim the change is verified**.
+
+Preferred path (Dart MCP, fastest):
+
+- Connect to a Dart Tooling Daemon (DTD) that owns the running app:
+  - `dtd` → `listDtdUris`
+  - `dtd` → `connect` (pick the DTD that matches this repo)
+  - `dtd` → `listConnectedApps`
+- Run `hot_reload` (use `appUri` if multiple apps).
+
+Fallback (no DTD / no running app):
+
+- Report "no active controllable session" and use the narrowest repo validation command instead (see `docs/agents_quick_reference.md`).
+
+Escalation:
+
+- If hot reload cannot apply (init/DI/codegen/native), use `hot_restart`.
+
+Runtime errors (bugs, red screen, “fix this crash”):
+
+- With a running debug app, **read errors before guessing**: connect DTD (same as above), then `get_runtime_errors` (use `appUri` if multiple apps).
+- Reproduce the failure, read errors again, open the top stack frame, use `lsp` → `hover` when types/context are unclear.
+- After a fix: `hot_reload` or `hot_restart`, re-run the flow, `get_runtime_errors` again before claiming fixed.
+- Full loop: [`docs/agent_kb/devtools_runtime_errors.md`](docs/agent_kb/devtools_runtime_errors.md).

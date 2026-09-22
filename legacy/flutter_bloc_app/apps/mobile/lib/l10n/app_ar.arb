@@ -1,0 +1,3852 @@
+{
+  "@@locale": "ar",
+  "autoLabel": "آلي",
+  "pausedLabel": "متوقف مؤقتًا",
+  "nextAutoDecrementIn": "التخفيض التلقائي التالي في: {s}s",
+  "autoDecrementPaused": "تم إيقاف التخفيض التلقائي مؤقتًا !!!",
+  "lastChangedLabel": "آخر تغيير:",
+  "appTitle": "تطبيق BLoC",
+  "homeTitle": "الصفحة الرئيسية",
+  "pushCountLabel": "لقد ضغطت على الزر عدة مرات:",
+  "incrementTooltip": "زيادة",
+  "decrementTooltip": "إنقاص",
+  "loadErrorMessage": "فشل تحميل العداد المحفوظ",
+  "saveErrorMessage": "فشل حفظ العداد",
+  "startAutoHint": "انقر فوق + لبدء التخفيض التلقائي",
+  "cannotGoBelowZero": "لا يمكن أن يقل العدد عن 0",
+  "openExampleTooltip": "افتح صفحة المثال",
+  "openCaseStudyDemoTooltip": "افتح العرض التوضيحي لدراسة حالة طبيب الأسنان",
+  "openCalculatorTooltip": "فتح حاسبة الدفع",
+  "examplePageTitle": "صفحة المثال",
+  "examplePageDescription": "توضح هذه الصفحة التنقل باستخدام GoRouter.",
+  "exampleBackButtonLabel": "العودة إلى العداد",
+  "exampleNativeInfoButton": "جلب المعلومات الأصلية",
+  "exampleNativeInfoTitle": "معلومات المنصة",
+  "exampleNativeInfoError": "غير قادر على جلب معلومات النظام الأساسي الأصلي.",
+  "exampleNativeInfoDialogTitle": "تفاصيل المنصة",
+  "exampleNativeInfoDialogPlatformLabel": "منصة",
+  "exampleNativeInfoDialogVersionLabel": "إصدار",
+  "exampleNativeInfoDialogManufacturerLabel": "الشركة المصنعة",
+  "exampleNativeInfoDialogModelLabel": "نموذج",
+  "exampleNativeInfoDialogBatteryLabel": "مستوى البطارية",
+  "exampleDialogCloseButton": "يغلق",
+  "exampleRunIsolatesButton": "تشغيل عينات معزولة",
+  "exampleIsolateParallelPending": "تشغيل المهام المتوازية...",
+  "exampleIsolateFibonacciLabel": "فيبوناتشي ({input}) = {value}",
+  "exampleIsolateParallelComplete": "القيم المضاعفة المتوازية: {values} (اكتملت في {milliseconds} مللي ثانية)",
+  "calculatorTitle": "حاسبة الدفع",
+  "calculatorSummaryHeader": "ملخص الدفع",
+  "calculatorResultLabel": "نتيجة",
+  "calculatorSubtotalLabel": "المجموع الفرعي",
+  "calculatorTaxLabel": "الضريبة ({rate})",
+  "calculatorTipLabel": "نصيحة ({rate})",
+  "calculatorTotalLabel": "المبلغ المراد تحصيله",
+  "calculatorTaxPresetsLabel": "الإعدادات المسبقة للضرائب",
+  "calculatorCustomTaxLabel": "ضريبة مخصصة",
+  "calculatorCustomTaxDialogTitle": "ضريبة مخصصة",
+  "calculatorCustomTaxFieldLabel": "نسبة الضريبة",
+  "calculatorResetTax": "إعادة تعيين الضريبة",
+  "calculatorTipRateLabel": "تلميح الإعدادات المسبقة",
+  "calculatorCustomTipLabel": "نصيحة مخصصة",
+  "calculatorResetTip": "نصيحة واضحة",
+  "calculatorCustomTipDialogTitle": "نصيحة مخصصة",
+  "calculatorCustomTipFieldLabel": "نسبة النصيحة",
+  "calculatorCancel": "يلغي",
+  "calculatorApply": "يتقدم",
+  "calculatorKeypadHeader": "لوحة المفاتيح",
+  "calculatorClearLabel": "واضح",
+  "calculatorBackspace": "مسافة للخلف",
+  "calculatorPercentCommand": "نسبة مئوية",
+  "calculatorToggleSign": "تبديل الإشارة",
+  "calculatorDecimalPointLabel": "النقطة العشرية",
+  "calculatorErrorTitle": "خطأ",
+  "calculatorErrorDivisionByZero": "لا يمكن القسمة على صفر",
+  "calculatorErrorInvalidResult": "النتيجة ليست رقمًا صالحًا",
+  "calculatorErrorNonPositiveTotal": "يجب أن يكون الإجمالي أكبر من الصفر",
+  "calculatorEquals": "إجمالي الرسوم",
+  "calculatorPaymentTitle": "ملخص الدفع",
+  "calculatorNewCalculation": "عملية حسابية جديدة",
+  "settingsBiometricPrompt": "قم بالمصادقة لفتح الإعدادات",
+  "settingsBiometricFailed": "تعذر التحقق من هويتك.",
+  "settingsBiometricUnavailable": "المصادقة البيومترية غير متوفرة على الويب. فتح الإعدادات على أي حال.",
+  "openChartsTooltip": "فتح الرسوم البيانية",
+  "openGraphqlTooltip": "استكشف نموذج GraphQL",
+  "openSettingsTooltip": "افتح الإعدادات",
+  "settingsPageTitle": "إعدادات",
+  "settingsThrowTestException": "رمي استثناء الاختبار",
+  "accountSectionTitle": "حساب",
+  "accountSignedInAs": "تم تسجيل الدخول باسم {name}",
+  "accountSignedOutLabel": "لم يتم تسجيل الدخول.",
+  "accountSignInButton": "تسجيل الدخول",
+  "accountManageButton": "إدارة الحساب",
+  "accountGuestLabel": "باستخدام حساب الضيف",
+  "accountGuestDescription": "لقد قمت بتسجيل الدخول بشكل مجهول. قم بإنشاء حساب لمزامنة بياناتك عبر الأجهزة.",
+  "accountUpgradeButton": "إنشاء أو ربط الحساب",
+  "themeSectionTitle": "مظهر",
+  "themeModeSystem": "الافتراضي للنظام",
+  "themeModeLight": "ضوء",
+  "themeModeDark": "مظلم",
+  "languageSectionTitle": "اللغة",
+  "languageSystemDefault": "استخدام لغة الجهاز",
+  "languageEnglish": "الإنجليزية",
+  "languageTurkish": "التركية",
+  "languageGerman": "الألمانية",
+  "languageFrench": "الفرنسية",
+  "languageSpanish": "الإسبانية",
+  "languageArabic": "العربية",
+  "appInfoSectionTitle": "معلومات التطبيق",
+  "settingsRemoteConfigSectionTitle": "التكوين عن بعد",
+  "settingsRemoteConfigStatusIdle": "في انتظار الجلب الأول",
+  "settingsRemoteConfigStatusLoading": "جارٍ تحميل أحدث القيم...",
+  "settingsRemoteConfigStatusLoaded": "تم تحميل أحدث القيم",
+  "settingsRemoteConfigStatusError": "فشل تحميل التكوين عن بعد",
+  "settingsRemoteConfigErrorLabel": "الخطأ الأخير",
+  "remoteConfigAwesomeFeatureEnabled": "تم تمكين الميزة الرائعة",
+  "settingsRemoteConfigFlagLabel": "علم ميزة رهيبة",
+  "settingsRemoteConfigFlagEnabled": "ممكّن",
+  "settingsRemoteConfigFlagDisabled": "عاجز",
+  "settingsRemoteConfigTestValueLabel": "قيمة الاختبار",
+  "settingsRemoteConfigTestValueEmpty": "لم يتم ضبطه",
+  "settingsRemoteConfigRetryButton": "أعد محاولة الجلب",
+  "settingsRemoteConfigClearCacheButton": "مسح ذاكرة التخزين المؤقت للتكوين",
+  "settingsSyncDiagnosticsTitle": "تشخيص المزامنة",
+  "settingsSyncDiagnosticsEmpty": "لم يتم تسجيل أي عمليات مزامنة حتى الآن.",
+  "settingsSyncLastRunLabel": "آخر تشغيل: {timestamp}",
+  "settingsSyncOperationsLabel": "العمليات: تمت معالجة {processed}، وفشلت {failed}",
+  "settingsSyncPendingLabel": "معلق عند البداية: {count}",
+  "settingsSyncPrunedLabel": "مشذب: {count}",
+  "settingsSyncDurationLabel": "المدة: {ms}ms",
+  "settingsSyncHistoryTitle": "عمليات المزامنة الأخيرة",
+  "settingsGraphqlCacheSectionTitle": "ذاكرة التخزين المؤقت GraphQL",
+  "settingsGraphqlCacheDescription": "امسح البلدان/القارات المخزنة مؤقتًا التي يستخدمها العرض التوضيحي لـ GraphQL. سيتم جلب البيانات الجديدة عند التحميل التالي.",
+  "settingsGraphqlCacheClearButton": "مسح ذاكرة التخزين المؤقت GraphQL",
+  "settingsGraphqlCacheClearedMessage": "تم مسح ذاكرة التخزين المؤقت لـ GraphQL",
+  "settingsGraphqlCacheErrorMessage": "تعذر مسح ذاكرة التخزين المؤقت لـ GraphQL",
+  "settingsProfileCacheSectionTitle": "ذاكرة التخزين المؤقت للملف الشخصي",
+  "settingsProfileCacheDescription": "امسح لقطة الملف الشخصي المخزنة مؤقتًا محليًا والمستخدمة لعرض شاشة الملف الشخصي في وضع عدم الاتصال.",
+  "settingsProfileCacheClearButton": "مسح ذاكرة التخزين المؤقت للملف الشخصي",
+  "settingsProfileCacheClearedMessage": "تم مسح ذاكرة التخزين المؤقت للملف الشخصي",
+  "settingsProfileCacheErrorMessage": "تعذر مسح ذاكرة التخزين المؤقت للملف الشخصي",
+  "settingsDiagnosticsLastSyncedAt": "آخر مزامنة: {formattedDate} {formattedTime}",
+  "settingsDiagnosticsCacheSizeKb": "حجم ذاكرة التخزين المؤقت: {kilobytes} كيلو بايت",
+  "settingsDiagnosticsDataSource": "المصدر: {name}",
+  "networkRetryingSnackBarMessage": "جارٍ إعادة المحاولة...",
+  "appInfoVersionLabel": "إصدار",
+  "appInfoBuildNumberLabel": "رقم البناء",
+  "appInfoLoadingLabel": "جارٍ تحميل معلومات التطبيق...",
+  "appInfoLoadErrorLabel": "فشل في تحميل معلومات التطبيق.",
+  "appInfoRetryButtonLabel": "أعد المحاولة",
+  "openChatTooltip": "الدردشة مع منظمة العفو الدولية",
+  "openGenuiDemoTooltip": "عرض GenUI",
+  "openGoogleMapsTooltip": "افتح العرض التوضيحي لخرائط Google/Apple",
+  "openWhiteboardTooltip": "افتح السبورة",
+  "openMarkdownEditorTooltip": "افتح محرر تخفيض السعر",
+  "openTodoTooltip": "افتح قائمة المهام",
+  "openWalletconnectAuthTooltip": "ربط المحفظة",
+  "chatPageTitle": "دردشة الذكاء الاصطناعي",
+  "chatTransportSupabase": "سوباباس",
+  "chatTransportDirect": "مباشر",
+  "chatTransportSupabaseSemanticsLabel": "سوباباس. تستخدم ردود الدردشة وكيل Supabase Edge؛ معانقة الوجه يعمل على الخادم.",
+  "chatTransportDirectSemanticsLabel": "مباشر. يقوم هذا التطبيق باستدعاء Hugging Face مباشرة للردود على الدردشة.",
+  "chatTransportRenderOrchestration": "التنسيق",
+  "chatTransportRenderOrchestrationSemanticsLabel": "التنسيق. تستخدم ردود الدردشة خدمة FastAPI Cloud الخاصة بك، والتي توجه إلى Hugging Face.",
+  "chatFastApiCloudBadgeLabel": "سحابة FastAPI",
+  "chatFastApiCloudBadgeSemanticsLabel": "سحابة FastAPI. يتم تشغيل التزامن على FastAPI Cloud.",
+  "chatModelAuto": "آلي",
+  "chatRenderStrictMode": "الوضع الصارم التجريبي لـ FastAPI Cloud قيد التشغيل؛ تم تعطيل السقوط.",
+  "chatAuthRefreshRequired": "قم بتسجيل الدخول مرة أخرى لمواصلة استخدام العرض التوضيحي للدردشة FastAPI Cloud.",
+  "chatSessionEnded": "انتهت جلستك. ابدأ محادثة جديدة بعد تسجيل الدخول.",
+  "chatSwitchAccount": "قم بتبديل الحساب لتحديث بيانات الاعتماد للعرض التوضيحي للدردشة FastAPI Cloud.",
+  "chatTokenMissing": "رمز وجه المعانقة مفقود. تحقق من اتصالك وحاول مرة أخرى.",
+  "chatOrchestrationTooltip": "يستخدم التوجيه من جانب الخادم بين النماذج عند تحديد تلقائي.",
+  "chatOfflineBadgeLabel": "غير متصل",
+  "chatOfflineBadgeSemanticsLabel": "غير متصل. ستتم مزامنة الرسائل عند معاودة الاتصال بالإنترنت.",
+  "chatInputHint": "اسأل المساعد أي شيء...",
+  "searchHint": "يبحث...",
+  "retryButtonLabel": "حاول ثانية",
+  "featureLoadError": "غير قادر على تحميل هذه الميزة. يرجى المحاولة مرة أخرى.",
+  "chatSendButton": "أرسل رسالة",
+  "chatEmptyState": "ابدأ المحادثة بإرسال رسالة.",
+  "chatModelLabel": "نموذج",
+  "chatModelGptOss20b": "جي بي تي-OSS-20B",
+  "chatModelGptOss120b": "جي بي تي-OSS-120B",
+  "chatHistoryShowTooltip": "عرض التاريخ",
+  "chatHistoryHideTooltip": "إخفاء التاريخ",
+  "chatHistoryPanelTitle": "تاريخ المحادثة",
+  "chatHistoryStartNew": "ابدأ محادثة جديدة",
+  "chatHistoryClearAll": "حذف التاريخ",
+  "chatHistoryDeleteConversation": "حذف المحادثة",
+  "chatHistoryClearAllWarning": "سيؤدي هذا إلى حذف جميع المحادثات المخزنة نهائيًا.",
+  "chatMessageStatusPending": "في انتظار المزامنة",
+  "chatMessageStatusSyncing": "جارٍ المزامنة…",
+  "chatMessageStatusOffline": "غير متصل - سيتم الإرسال عند الاتصال",
+  "registerTitle": "يسجل",
+  "registerFullNameLabel": "الاسم الكامل",
+  "registerFullNameHint": "جين دو",
+  "registerEmailLabel": "عنوان البريد الإلكتروني",
+  "registerEmailHint": "jane.doe@example.com",
+  "registerPhoneLabel": "رقم التليفون",
+  "registerPhoneHint": "5551234567",
+  "registerCountryPickerTitle": "اختر رمز بلدك",
+  "registerPasswordLabel": "كلمة المرور",
+  "registerPasswordHint": "إنشاء كلمة المرور",
+  "registerConfirmPasswordLabel": "تأكيد كلمة المرور",
+  "registerConfirmPasswordHint": "أعد إدخال كلمة المرور",
+  "registerSubmitButton": "التالي",
+  "registerDialogTitle": "اكتمل التسجيل",
+  "registerDialogMessage": "مرحبًا بك على متن الطائرة، {name}!",
+  "registerDialogOk": "نعم",
+  "registerFullNameEmptyError": "الرجاء إدخال اسمك الكامل",
+  "registerFullNameTooShortError": "يجب أن يتكون الاسم من حرفين على الأقل",
+  "registerEmailEmptyError": "الرجاء إدخال البريد الإلكتروني الخاص بك",
+  "registerEmailInvalidError": "الرجاء إدخال بريد إلكتروني صالح",
+  "registerPasswordEmptyError": "الرجاء إدخال كلمة المرور الخاصة بك",
+  "registerPasswordTooShortError": "يجب أن تتكون كلمة المرور من 8 أحرف على الأقل",
+  "registerPasswordLettersAndNumbersError": "استخدم الحروف والأرقام",
+  "registerPasswordWhitespaceError": "لا يمكن أن تحتوي كلمة المرور على مسافات",
+  "registerTermsCheckboxPrefix": "لقد قرأت ووافقت على",
+  "registerTermsCheckboxSuffix": ".",
+  "registerTermsLinkLabel": "الشروط والأحكام",
+  "registerTermsError": "يرجى قبول الشروط للمتابعة",
+  "registerTermsDialogTitle": "الشروط والأحكام",
+  "registerTermsDialogBody": "من خلال إنشاء حساب، فإنك توافق على استخدام هذا التطبيق بشكل مسؤول، واحترام المستخدمين الآخرين، والامتثال لجميع القوانين المعمول بها. أنت توافق على سياسة الخصوصية الخاصة بنا، وتقر بأن توفر الخدمة قد يتغير، وتقبل أنه قد يتم تعليق حسابك بسبب سوء الاستخدام أو انتهاك هذه الشروط.",
+  "registerTermsAcceptButton": "يقبل",
+  "registerTermsRejectButton": "يلغي",
+  "registerTermsPrompt": "يرجى مراجعة الشروط وقبولها قبل المتابعة.",
+  "registerTermsButtonLabel": "اقرأ الشروط والأحكام",
+  "registerTermsSheetTitle": "الشروط والأحكام",
+  "registerTermsSheetBody": "توضح هذه الشروط الاستخدام المقبول لهذا التطبيق التجريبي. من خلال المتابعة، فإنك توافق على التعامل مع حسابك بمسؤولية، وحماية بيانات الاعتماد الخاصة بك، والامتثال لأية قوانين معمول بها. المحتوى المقدم توضيحي فقط وقد يتغير دون إشعار. إذا كنت لا توافق على هذه الشروط، يرجى التوقف عن عملية التسجيل.",
+  "registerTermsDialogAcknowledge": "لقد قرأت الشروط",
+  "registerTermsCheckboxLabel": "أوافق على الشروط والأحكام",
+  "registerTermsCheckboxDisabledHint": "اقرأ الشروط قبل قبولها.",
+  "registerTermsNotAcceptedError": "يجب عليك قبول الشروط للمتابعة.",
+  "registerConfirmPasswordEmptyError": "يرجى تأكيد كلمة المرور الخاصة بك",
+  "registerConfirmPasswordMismatchError": "كلمات المرور غير متطابقة",
+  "registerPhoneEmptyError": "الرجاء إدخال رقم هاتفك",
+  "registerPhoneInvalidError": "أدخل 6-15 رقمًا",
+  "profilePageTitle": "حساب تعريفي",
+  "anonymousSignInButton": "استمر كضيف",
+  "anonymousSignInDescription": "يمكنك استكشاف التطبيق دون إنشاء حساب. يمكنك الترقية لاحقًا من الإعدادات.",
+  "anonymousSignInFailed": "تعذر بدء جلسة الضيف. يرجى المحاولة مرة أخرى.",
+  "anonymousUpgradeHint": "أنت تستخدم حاليًا جلسة ضيف. قم بتسجيل الدخول للاحتفاظ ببياناتك عبر عمليات التثبيت والأجهزة.",
+  "authErrorInvalidEmail": "يبدو أن عنوان البريد الإلكتروني مشوه.",
+  "authErrorUserDisabled": "لقد تم تعطيل هذا الحساب. اتصل بالدعم للحصول على المساعدة.",
+  "authErrorUserNotFound": "لم نتمكن من العثور على حساب بهذه التفاصيل.",
+  "authErrorWrongPassword": "كلمة المرور غير صحيحة. التحقق من ذلك وحاول مرة أخرى.",
+  "authErrorEmailInUse": "هذا البريد الإلكتروني مرتبط بالفعل بحساب آخر.",
+  "authErrorOperationNotAllowed": "طريقة تسجيل الدخول هذه معطلة حاليًا. يرجى تجربة خيار مختلف.",
+  "authErrorWeakPassword": "اختر كلمة مرور أقوى قبل المتابعة.",
+  "authErrorRequiresRecentLogin": "الرجاء تسجيل الدخول مرة أخرى لإكمال هذا الإجراء.",
+  "authErrorCredentialInUse": "بيانات الاعتماد هذه مرتبطة بالفعل بحساب آخر.",
+  "authErrorInvalidCredential": "بيانات الاعتماد المقدمة غير صالحة أو منتهية الصلاحية.",
+  "authErrorGeneric": "لم نتمكن من إكمال الطلب. يرجى المحاولة مرة أخرى.",
+  "authErrorNetworkRequestFailed": "تحقق من اتصالك وحاول مرة أخرى.",
+  "authErrorTooManyRequests": "محاولات كثيرة جدًا. يرجى الانتظار قبل المحاولة مرة أخرى.",
+  "chatHistoryDeleteConversationWarning": "هل تريد حذف \"{title}\"؟",
+  "cancelButtonLabel": "يلغي",
+  "okButtonLabel": "حسناً",
+  "doneButtonLabel": "تم",
+  "logoutButtonLabel": "تسجيل الخروج",
+  "sendButtonLabel": "إرسال",
+  "retryButtonShortLabel": "أعد المحاولة",
+  "conversationHintLabel": "Conversation",
+  "selectAppointmentHintLabel": "حدد موعدًا",
+  "cameraLabel": "الكاميرا",
+  "microphoneLabel": "الميكروفون",
+  "cameraPermissionGrantedLabel": "تم منح إذن الكاميرا",
+  "microphonePermissionGrantedLabel": "تم منح إذن الميكروفون",
+  "createSessionButtonLabel": "إنشاء جلسة",
+  "joinButtonLabel": "انضمام",
+  "approveButtonLabel": "موافقة",
+  "bookButtonLabel": "حجز",
+  "bookedLabel": "محجوز",
+  "cancelledLabel": "ألغيت",
+  "typeMessageHint": "اكتب رسالة…",
+  "onlineTherapyDemoControlsTitle": "Demo controls",
+  "onlineTherapyDemoControlsIntro": "Failure injection (demo-friendly). Changes affect the fake API behavior.",
+  "onlineTherapyDemoControlsModeLabel": "Mode: {mode}",
+  "onlineTherapyDemoControlsExplainNormal": "Baseline success.",
+  "onlineTherapyDemoControlsExplainSlow": "Adds delay so loading states are visible.",
+  "onlineTherapyDemoControlsExplainOffline": "Throws Offline errors for failure UX.",
+  "onlineTherapyDemoControlsExplainMessageFailure": "First message send fails (failed), retry succeeds (sent).",
+  "onlineTherapyDemoControlsExplainCallFailure": "Video join fails and shows fallback state.",
+  "onlineTherapyDemoLoggedOutTitle": "You are logged out.",
+  "onlineTherapyDemoLoggedOutMessage": "Go back to the landing screen to sign in.",
+  "onlineTherapyDemoGoToLandingButton": "Go to landing",
+  "onlineTherapyDemoClientHubTitle": "Client — Therapy demo",
+  "onlineTherapyDemoTherapistHubTitle": "Therapist — Therapy demo",
+  "onlineTherapyDemoAdminHubTitle": "Admin — Therapy demo",
+  "onlineTherapyDemoNavTherapists": "Therapists",
+  "onlineTherapyDemoNavMyAppointments": "My appointments",
+  "onlineTherapyDemoNavAppointments": "Appointments",
+  "onlineTherapyDemoNavMessaging": "Messaging",
+  "onlineTherapyDemoNavCall": "Call",
+  "onlineTherapyDemoNavControls": "Controls",
+  "onlineTherapyDemoControlsNavTitle": "Controls (network/failure injection)",
+  "onlineTherapyDemoNavTherapistVerification": "Therapist verification",
+  "onlineTherapyDemoNavAuditFeed": "Audit feed",
+  "deleteButtonLabel": "يمسح",
+  "chatHistoryEmpty": "لا توجد محادثات سابقة حتى الآن.",
+  "chatHistoryConversationTitle": "المحادثة {index}",
+  "chatHistoryUpdatedAt": "تم التحديث {timestamp}",
+  "chartPageTitle": "سعر البيتكوين (دولار أمريكي)",
+  "chartPageDescription": "سعر الإغلاق خلال الأيام السبعة الماضية (مدعوم من CoinGecko)",
+  "chartPageError": "غير قادر على تحميل بيانات المخطط.",
+  "chartPageEmpty": "لا توجد بيانات الرسم البياني المتاحة حتى الآن.",
+  "chartZoomToggleLabel": "تمكين قرصة التكبير",
+  "chartDataSourceCache": "مخبأ",
+  "chartDataSourceSupabaseEdge": "سوباباس (الحافة)",
+  "chartDataSourceSupabaseTables": "سوباباس (الجداول)",
+  "chartDataSourceFirebaseCloud": "Firebase (السحابة)",
+  "chartDataSourceFirebaseFirestore": "فاير بيس (فاير ستور)",
+  "chartDataSourceRemote": "بعيد",
+  "graphqlSampleTitle": "دول الرسم البياني QL",
+  "graphqlSampleFilterLabel": "تصفية حسب القارة",
+  "graphqlSampleAllContinents": "جميع القارات",
+  "graphqlSampleErrorTitle": "حدث خطأ ما",
+  "graphqlSampleGenericError": "لا يمكننا تحميل البلدان الآن.",
+  "graphqlSampleRetryButton": "حاول ثانية",
+  "graphqlSampleEmpty": "لم تتطابق أي دولة مع عوامل التصفية المحددة.",
+  "graphqlSampleCapitalLabel": "عاصمة",
+  "graphqlSampleCurrencyLabel": "عملة",
+  "graphqlSampleNetworkError": "خطأ في الشبكة. تحقق من اتصالك وحاول مرة أخرى.",
+  "graphqlSampleInvalidRequestError": "تم رفض الطلب. جرب مرشحًا مختلفًا.",
+  "graphqlSampleServerError": "الخدمة غير متوفرة حاليا. يرجى المحاولة مرة أخرى في وقت لاحق.",
+  "graphqlSampleDataError": "لقد تلقينا ردا غير متوقع. يرجى المحاولة مرة أخرى.",
+  "graphqlSampleDataSourceCache": "مخبأ",
+  "graphqlSampleDataSourceSupabaseEdge": "سوباباس (الحافة)",
+  "graphqlSampleDataSourceSupabaseTables": "سوباباس (الجداول)",
+  "graphqlSampleDataSourceRemote": "بعيد",
+  "exampleWebsocketButton": "افتح العرض التوضيحي لـ WebSocket",
+  "exampleEventBusDemoButton": "افتح العرض التوضيحي لـ Event Bus",
+  "exampleNativePlatformShowcaseButton": "افتح عرض المنصة الأصلية",
+  "nativePlatformShowcaseTitle": "عرض المنصة الأصلية",
+  "nativePlatformShowcaseIntro": "يعمل Flutter على منصات متعددة. تستدعي هذه الصفحة Swift وKotlin وC/C++ من Dart لإظهار كيف يعمل الكود غير Dart خلف المستودعات والقنوات.",
+  "nativePlatformShowcaseInteropTitle": "تكامل أصلي مباشر",
+  "nativePlatformShowcaseInteropSubtitle": "كل صف هو استدعاء حقيقي من Dart إلى كود المضيف أو الأصلي على هذا الجهاز.",
+  "nativePlatformShowcaseInteropSwiftLabel": "Dart → Swift (MethodChannel)",
+  "nativePlatformShowcaseInteropKotlinLabel": "Dart → Kotlin (MethodChannel)",
+  "nativePlatformShowcaseInteropCppLabel": "Dart → C/C++ (FFI)",
+  "nativePlatformShowcaseInteropStatusSuccess": "نجاح",
+  "nativePlatformShowcaseInteropStatusUnavailable": "غير متاح على هذه المنصة",
+  "nativePlatformShowcaseInteropStatusFailed": "فشل الاستدعاء",
+  "nativePlatformShowcaseRuntimePlatformLabel": "منصة وقت التشغيل",
+  "nativePlatformShowcaseUiFamilyLabel": "عائلة الواجهة",
+  "nativePlatformShowcaseUiCupertino": "Cupertino",
+  "nativePlatformShowcaseUiMaterial": "Material",
+  "nativePlatformShowcasePlatformAndroid": "Android",
+  "nativePlatformShowcasePlatformIos": "iOS",
+  "nativePlatformShowcasePlatformMacos": "macOS",
+  "nativePlatformShowcasePlatformWindows": "Windows",
+  "nativePlatformShowcasePlatformLinux": "Linux",
+  "nativePlatformShowcasePlatformWeb": "Web",
+  "nativePlatformShowcaseCapabilityNativeViewEmbeddingTitle": "تضمين العرض الأصلي",
+  "nativePlatformShowcaseCapabilityNativeViewEmbeddingSummary": "ضمّن واجهات UI أصلية داخل تخطيطات Flutter عندما لا تكفي الودجات.",
+  "nativePlatformShowcaseCapabilityPlatformPackageManagerTitle": "تعبئة المنصة",
+  "nativePlatformShowcaseCapabilityPlatformPackageManagerSummary": "وزّع حزم المنصة وحدّثها مع حزمة Flutter.",
+  "nativePlatformShowcaseCapabilityNativeCodeInteropTitle": "تعاون الكود الأصلي",
+  "nativePlatformShowcaseCapabilityNativeCodeInteropSummary": "استدعِ لغات المنصة خلف المستودعات وقنوات المنصة.",
+  "nativePlatformShowcaseCapabilityLowLevelGraphicsTitle": "رسوميات منخفضة المستوى",
+  "nativePlatformShowcaseCapabilityLowLevelGraphicsSummary": "الوصول إلى واجهات GPU عندما لا يكفي طبقة الرسم في Flutter.",
+  "nativePlatformShowcaseCapabilityAdaptiveGesturesTitle": "إيماءات متكيفة",
+  "nativePlatformShowcaseCapabilityAdaptiveGesturesSummary": "اضبط الحركة واللمس والتنقل وفق توقعات كل منصة.",
+  "nativePlatformShowcaseLesson1Title": "التركيب لا الاستبدال",
+  "nativePlatformShowcaseLesson1Body": "يمكن لـ Flutter التكامل مع عروض المنصة الأصلية بدلاً من استبدالها.",
+  "nativePlatformShowcaseLesson2Title": "فصل أنظمة التصميم",
+  "nativePlatformShowcaseLesson2Body": "يجب فصل أنظمة التصميم عن منطق التطبيق الأساسي.",
+  "nativePlatformShowcaseLesson3Title": "عزل سلوك المنصة",
+  "nativePlatformShowcaseLesson3Body": "يجب عزل السلوك الخاص بالمنصة وعدم نشره عبر الودجات.",
+  "nativePlatformShowcaseLesson4Title": "تجريد التعاون الأصلي",
+  "nativePlatformShowcaseLesson4Body": "يجب أن يبقى التعاون الأصلي خلف تجريدات ليبقى التطبيق قابلاً للاختبار.",
+  "nativePlatformShowcaseLoadError": "تعذر تحميل بيانات العرض.",
+  "nativePlatformShowcaseRetry": "حاول مجدداً",
+  "nativePlatformShowcaseTelemetryTitle": "تدفق القياس عن بُعد الأصلي",
+  "nativePlatformShowcaseTelemetrySubtitle": "يتم تجميع عينات النظام الأصلي عالية التردد خارج الخيط الرئيسي وتسليمها كأحداث EventChannel محدودة.",
+  "nativePlatformShowcaseTelemetryWaiting": "في انتظار القياس عن بُعد الأصلي…",
+  "nativePlatformShowcaseTelemetryUnavailable": "تدفق القياس عن بُعد الأصلي غير متاح على هذه المنصة.",
+  "nativePlatformShowcaseTelemetryFailed": "فشل تدفق القياس عن بُعد الأصلي.",
+  "nativePlatformShowcaseTelemetrySourceRateLabel": "معدل المصدر",
+  "nativePlatformShowcaseTelemetryDeliveredRateLabel": "معدل التسليم",
+  "nativePlatformShowcaseTelemetrySampleCountLabel": "عينات لكل حدث",
+  "nativePlatformShowcaseTelemetryDroppedCountLabel": "العينات المتجاهلة",
+  "nativePlatformShowcaseTelemetryAverageValueLabel": "أحدث متوسط",
+  "nativePlatformShowcaseTelemetryRateValue": "{rate} هرتز",
+  "nativePlatformShowcasePlatformViewTitle": "عرض المنصة الأصلي",
+  "nativePlatformShowcasePlatformViewBody": "هذا الشريط هو UiKitView أو AndroidView حقيقي تستضيفه مصانع Swift/Kotlin مخصصة.",
+  "nativePlatformShowcasePlatformViewUnavailable": "تضمين عرض المنصة الأصلي متاح على أجهزة iOS وAndroid.",
+  "nativePlatformShowcaseActionsTitle": "إجراءات أصلية",
+  "nativePlatformShowcaseActionsSubtitle": "استدعِ أوامر MethodChannel للمضيف لللمس اللمسي وورقة المشاركة في النظام.",
+  "nativePlatformShowcaseHapticButton": "تشغيل اللمس اللمسي",
+  "nativePlatformShowcaseShareButton": "مشاركة نص العرض",
+  "nativePlatformShowcaseShareDemoText": "مرحباً من عرض منصة Flutter الأصلي",
+  "nativePlatformShowcaseActionSuccess": "نجاح",
+  "nativePlatformShowcaseActionFailed": "فشل",
+  "nativePlatformShowcaseActionUnavailable": "غير متاح",
+  "nativePlatformShowcaseLastActionLabel": "آخر إجراء",
+  "eventBusDemoTitle": "عرض Event Bus",
+  "eventBusDemoIntro": "يحاكي اتصالاً غير مرتبط: لوحة تسجيل الدخول تصدر الأحداث؛ لوحتا الرئيسية والإشعارات تستمعان دون الإشارة إلى بعضهما. استخدم Event Bus بحذر للإشارات على مستوى التطبيق — احتفظ بحالة الشاشة في Cubit/BLoC.",
+  "eventBusDemoLoginPanelTitle": "شاشة تسجيل الدخول (ناشر)",
+  "eventBusDemoHomePanelTitle": "الشاشة الرئيسية (مستمع)",
+  "eventBusDemoNotificationPanelTitle": "خدمة الإشعارات (مستمع)",
+  "eventBusDemoUserIdLabel": "معرف المستخدم",
+  "eventBusDemoLoginButton": "إطلاق UserLoggedInEvent",
+  "eventBusDemoLogoutButton": "إطلاق UserLoggedOutEvent",
+  "eventBusDemoHomeWaiting": "في انتظار UserLoggedInEvent…",
+  "eventBusDemoHomeActive": "المستخدم {userId} نشط. تم تحديث الرئيسية {count} مرة.",
+  "eventBusDemoNotificationIdle": "قناة الدفع خاملة.",
+  "eventBusDemoNotificationConnected": "تم توصيل الدفع للمستخدم {userId}.",
+  "eventBusDemoGuidance": "مناسب: التحليلات، التنبيهات، روابط الوحدات الخفيفة. تجنب: حالة الواجهة الأساسية ومسارات العمل — استخدم Cubit/BLoC. ألغِ الاشتراكات في dispose() دائماً.",
+  "exampleGoogleMapsButton": "افتح العرض التوضيحي لخرائط Google/Apple",
+  "exampleNativeBatteryLabel": "مستوى البطارية: {percent}%",
+  "websocketDemoTitle": "عرض WebSocket",
+  "websocketDemoWebUnsupported": "العرض التوضيحي لـ WebSocket غير متوفر على إصدارات الويب حتى الآن.",
+  "websocketReconnectTooltip": "أعد الاتصال",
+  "websocketEmptyState": "لا توجد رسائل حتى الآن. أرسل رسالة للبدء.",
+  "websocketMessageHint": "اكتب رسالة",
+  "websocketSendButton": "إرسال",
+  "websocketStatusConnected": "متصل بـ {endpoint}",
+  "websocketStatusConnecting": "جارٍ الاتصال بـ {endpoint}...",
+  "websocketErrorLabel": "خطأ WebSocket: {error}",
+  "googleMapsPageTitle": "عرض الخرائط",
+  "googleMapsPageGenericError": "لم نتمكن من تحميل بيانات الخريطة الآن.",
+  "googleMapsPageControlsHeading": "ضوابط الخريطة",
+  "googleMapsPageMapTypeNormal": "عرض الخريطة القياسية",
+  "googleMapsPageMapTypeHybrid": "عرض الخريطة الهجينة",
+  "googleMapsPageTrafficToggle": "عرض حركة المرور في الوقت الحقيقي",
+  "googleMapsPageApiKeyHelp": "أضف مفاتيح Google Maps API إلى المشاريع الأصلية لرؤية المربعات الحية.",
+  "googleMapsPageEmptyLocations": "لا توجد مواقع لعرضها بعد.",
+  "googleMapsPageLocationsHeading": "مواقع مميزة",
+  "googleMapsPageFocusButton": "ركز",
+  "googleMapsPageSelectedBadge": "مختارة",
+  "googleMapsPageMissingKeyTitle": "أضف مفتاح API لخرائط Google",
+  "googleMapsPageMissingKeyDescription": "قم بتحديث مشاريع النظام الأساسي باستخدام مفاتيح Google Maps API الصالحة لاستخدام هذا العرض التوضيحي.",
+  "googleMapsPageUnsupportedDescription": "يتوفر الإصدار التجريبي من خرائط Google فقط على إصدارات Android وiOS.",
+  "syncStatusOfflineTitle": "أنت غير متصل بالإنترنت",
+  "syncStatusOfflineMessage": "سنقوم بمزامنة {pendingCount, plural, =0 {تغييراتك} one {تغيير واحد} two {تغييرين} few {# تغييرات} many {# تغييرًا} other {# تغيير}} عندما تعود متصلاً بالإنترنت.",
+  "syncStatusSyncingTitle": "مزامنة التغييرات",
+  "syncStatusSyncingMessage": "{pendingCount, plural, =0 {جارٍ إنهاء آخر تحديثاتك.} one {جارٍ مزامنة تغيير واحد…} two {جارٍ مزامنة تغييرين…} few {جارٍ مزامنة # تغييرات…} many {جارٍ مزامنة # تغييرًا…} other {جارٍ مزامنة # تغيير…}}",
+  "syncStatusPendingTitle": "التغييرات في قائمة الانتظار",
+  "syncStatusPendingMessage": "{pendingCount, plural, zero {لا توجد تغييرات بانتظار المزامنة.} one {تغيير واحد بانتظار المزامنة.} two {تغييرين بانتظار المزامنة.} few {# تغييرات بانتظار المزامنة.} many {# تغييرًا بانتظار المزامنة.} other {# تغيير بانتظار المزامنة.}}",
+  "syncStatusDegradedTitle": "تم اكتشاف مشكلات في المزامنة",
+  "syncStatusDegradedMessage": "قد لا تتم مزامنة بعض البيانات. انقر فوق إعادة المحاولة لمحاولة المزامنة.",
+  "backendDisabledTitle": "تم تعطيل الخدمات الخلفية",
+  "backendDisabledMessage": "يعمل التطبيق في وضع الويب بدون خدمات خلفية. لم يتم إعداد Firebase/Supabase.",
+  "syncStatusSyncNowButton": "مزامنة الآن",
+  "counterLastSynced": "آخر مزامنة: {timestamp}",
+  "counterChangeId": "معرف التغيير: {changeId}",
+  "syncQueueInspectorButton": "عرض قائمة انتظار المزامنة",
+  "syncQueueInspectorEmpty": "لا توجد عمليات معلقة.",
+  "syncQueueInspectorTitle": "عمليات المزامنة المعلقة",
+  "syncQueueInspectorOperation": "الكيان: {entity}، المحاولات: {attempts}",
+  "exampleTodoListButton": "قائمة تودو التجريبي",
+  "exampleChatListButton": "عرض قائمة الدردشة",
+  "exampleSearchDemoButton": "بحث تجريبي",
+  "exampleProfileButton": "العرض التوضيحي للملف الشخصي",
+  "exampleRegisterButton": "سجل تجريبي",
+  "exampleLoggedOutButton": "تسجيل الخروج التجريبي",
+  "exampleLibraryDemoButton": "عرض المكتبة",
+  "libraryDemoPageTitle": "عرض المكتبة",
+  "libraryDemoBrandName": "عصر",
+  "libraryDemoPanelTitle": "مكتبة",
+  "libraryDemoSearchHint": "ابحث في مكتبتك",
+  "libraryDemoCategoryScapes": "المناظر",
+  "libraryDemoCategoryPacks": "حزم",
+  "libraryDemoAssetsTitle": "جميع الأصول",
+  "libraryDemoAssetName": "اسم الأصول",
+  "libraryDemoAssetTypeObject": "هدف",
+  "libraryDemoAssetTypeImage": "صورة",
+  "libraryDemoAssetTypeSound": "صوت",
+  "libraryDemoAssetTypeFootage": "لقطات",
+  "libraryDemoAssetDuration": "00:00",
+  "libraryDemoFormatObj": "OBJ",
+  "libraryDemoFormatJpg": "JPG",
+  "libraryDemoFormatMp4": "MP4",
+  "libraryDemoFormatMp3": "MP3",
+  "libraryDemoBackButtonLabel": "خلف",
+  "libraryDemoFilterButtonLabel": "فلتر",
+  "todoListTitle": "قائمة المهام",
+  "todoListLoadError": "غير قادر على تحميل المهام",
+  "todoListAddAction": "إضافة ما يجب القيام به",
+  "todoListSaveAction": "حفظ",
+  "todoListCancelAction": "يلغي",
+  "todoListDeleteAction": "يمسح",
+  "todoListEditAction": "يحرر",
+  "todoListCompleteAction": "مكتمل",
+  "todoListUndoAction": "وضع علامة نشط",
+  "todoListDeleteDialogTitle": "هل تريد حذف كل ما عليك فعله؟",
+  "todoListDeleteDialogMessage": "هل تريد حذف \"{title}\"؟ لا يمكن التراجع عن هذا.",
+  "todoListSearchHint": "بحث في كل شيء...",
+  "todoListDeleteUndone": "تم حذف ما يجب القيام به",
+  "todoListSortAction": "نوع",
+  "todoListSortDateDesc": "التاريخ (الأحدث أولاً)",
+  "todoListSortDateAsc": "التاريخ (الأقدم أولاً)",
+  "todoListSortTitleAsc": "العنوان (أ-ي)",
+  "todoListSortTitleDesc": "العنوان (ي-أ)",
+  "todoListSortManual": "يدوي (اسحب لإعادة الترتيب)",
+  "todoListSortPriorityDesc": "الأولوية (من الأعلى إلى الأدنى)",
+  "todoListSortPriorityAsc": "الأولوية (من الأقل إلى الأعلى)",
+  "todoListSortDueDateAsc": "تاريخ الاستحقاق (الأقرب أولاً)",
+  "todoListSortDueDateDesc": "تاريخ الاستحقاق (الأحدث أولاً)",
+  "todoListPriorityNone": "لا أحد",
+  "todoListPriorityLow": "قليل",
+  "todoListPriorityMedium": "واسطة",
+  "todoListPriorityHigh": "عالي",
+  "todoListDueDateLabel": "تاريخ الاستحقاق",
+  "todoListNoDueDate": "لا يوجد تاريخ استحقاق",
+  "todoListClearDueDate": "مسح تاريخ الاستحقاق",
+  "todoListPriorityLabel": "أولوية",
+  "todoListSelectAll": "حدد الكل",
+  "todoListClearSelection": "مسح التحديد",
+  "todoListBatchDelete": "حذف المحدد",
+  "todoListBatchDeleteDialogTitle": "هل تريد حذف المهام المحددة؟",
+  "todoListBatchDeleteDialogMessage": "حذف {count, plural, =0 {لا توجد مهام} one {مهمة واحدة} two {مهمتان} few {{count} مهام} many {{count} مهمة} other {{count} مهمة}}؟ لا يمكن التراجع عن ذلك.",
+  "todoListBatchComplete": "أكمل التحديد",
+  "todoListBatchUncomplete": "تم التحديد غير مكتمل",
+  "todoListItemsSelected": "{count} تم التحديد",
+  "todoListAddDialogTitle": "ما يجب القيام به جديد",
+  "todoListEditDialogTitle": "تحرير ما يجب القيام به",
+  "todoListTitlePlaceholder": "عنوان",
+  "todoListDescriptionPlaceholder": "الوصف (اختياري)",
+  "todoListEmptyTitle": "لا يوجد كل شيء حتى الآن",
+  "todoListEmptyMessage": "أضف مهمتك الأولى للبدء.",
+  "todoListFilterAll": "الجميع",
+  "todoListFilterActive": "نشيط",
+  "todoListFilterCompleted": "مكتمل",
+  "todoListClearCompletedAction": "اكتمل المسح",
+  "todoListClearCompletedDialogTitle": "هل تريد مسح المهام المكتملة؟",
+  "todoListClearCompletedDialogMessage": "حذف {count, plural, =0 {لا توجد مهام مكتملة} one {مهمة مكتملة واحدة} two {مهمتان مكتملتان} few {{count} مهام مكتملة} many {{count} مهمة مكتملة} other {{count} مهمة مكتملة}}؟ لا يمكن التراجع عن ذلك.",
+  "exampleScapesButton": "عرض سكيبس",
+  "exampleWalletconnectAuthButton": "مصادقة WalletConnect (تجريبي)",
+  "exampleCameraGalleryButton": "عرض الكاميرا والمعرض",
+  "cameraGalleryPageTitle": "الكاميرا والمعرض",
+  "cameraGalleryTakePhoto": "التقط صورة",
+  "cameraGalleryPickFromGallery": "اختر من المعرض",
+  "cameraGalleryNoImage": "لم يتم تحديد أي صورة",
+  "cameraGalleryPermissionDenied": "تم رفض الوصول إلى الكاميرا أو مكتبة الصور.",
+  "cameraGalleryCancelled": "تم إلغاء الاختيار.",
+  "cameraGalleryGenericError": "حدث خطأ ما. يرجى المحاولة مرة أخرى.",
+  "cameraGalleryFileTooLarge": "هذا الملف كبير جداً. اختر صورة أصغر.",
+  "cameraGalleryCameraUnavailable": "الكاميرا غير متوفرة. استخدم جهازًا حقيقيًا أو اختر من المعرض.",
+  "cameraGalleryProcessingLabel": "معالجة على الجهاز",
+  "cameraGalleryFilterOriginal": "الأصلية",
+  "cameraGalleryFilterGrayscale": "تدرج رمادي",
+  "cameraGalleryFilterSepia": "بني داكن",
+  "cameraGalleryFilterInvert": "عكس",
+  "scapesPageTitle": "المكتبة / المناظر",
+  "scapeNameLabel": "اسم سكيب",
+  "scapeMetadataFormat": "{duration} • {assetCount, plural, =0 {لا عناصر} one {عنصر واحد} two {عنصران} few {{assetCount} عناصر} many {{assetCount} عنصرًا} other {{assetCount} عنصر}}",
+  "scapeFavoriteAddTooltip": "أضف المفضلة",
+  "scapeFavoriteRemoveTooltip": "إزالة المفضلة",
+  "scapeMoreOptionsTooltip": "المزيد من الخيارات",
+  "scapesGridViewTooltip": "عرض الشبكة",
+  "scapesListViewTooltip": "عرض القائمة",
+  "noWalletConnected": "لا توجد محفظة متصلة. يرجى توصيل المحفظة أولاً.",
+  "noWalletLinked": "لا توجد محفظة مرتبطة. الاتصال والربط أولا.",
+  "couldNotPlayAudio": "تعذر تشغيل الصوت",
+  "scapesErrorOccurred": "حدث خطأ",
+  "noScapesAvailable": "لا يوجد سكيبس المتاحة",
+  "genuiDemoPageTitle": "عرض GenUI",
+  "genuiDemoHintText": "أدخل رسالة لإنشاء واجهة المستخدم...",
+  "genuiDemoSendButton": "إرسال",
+  "genuiDemoErrorTitle": "خطأ",
+  "genuiDemoNoApiKey": "GEMINI_API_KEY لم يتم تكوينه. الرجاء إضافته إلى Secrets.json أو استخدم --dart-define=GEMINI_API_KEY=...",
+  "walletconnectAuthTitle": "ربط المحفظة",
+  "connectWalletButton": "ربط المحفظة",
+  "walletAddress": "عنوان المحفظة",
+  "linkToFirebase": "رابط إلى الحساب",
+  "relinkToAccount": "إعادة الارتباط بالحساب",
+  "disconnectWallet": "قطع الاتصال",
+  "walletConnected": "المحفظة متصلة",
+  "walletLinked": "المحفظة مرتبطة بالحساب",
+  "walletConnectError": "فشل في ربط المحفظة",
+  "walletLinkError": "فشل ربط المحفظة بالحساب",
+  "walletProfileSection": "حساب تعريفي",
+  "balanceOffChain": "الرصيد (خارج السلسلة)",
+  "balanceOnChain": "الرصيد (على السلسلة)",
+  "rewards": "المكافآت",
+  "lastClaim": "المطالبة الأخيرة",
+  "lastClaimNever": "أبداً",
+  "nfts": "NFTs",
+  "nftsCount": "{count} NFT(s)",
+  "playlearnTitle": "تعلم اللعب",
+  "playlearnTopicAnimals": "الحيوانات",
+  "playlearnListen": "يستمع",
+  "playlearnTapToListen": "انقر للاستماع",
+  "playlearnBack": "خلف",
+  "openPlaylearnTooltip": "افتح بلاي ليرن",
+  "openIgamingDemoTooltip": "عرض iGaming",
+  "whiteboardChoosePenColor": "اختيار لون القلم",
+  "whiteboardPickColor": "اختر لونًا",
+  "whiteboardUndo": "تراجع",
+  "whiteboardUndoLastStroke": "التراجع عن السكتة الدماغية الأخيرة",
+  "whiteboardRedo": "إعادة",
+  "whiteboardRedoLastStroke": "إعادة آخر ضربة تم التراجع عنها",
+  "whiteboardClear": "واضح",
+  "whiteboardClearAllStrokes": "مسح كافة السكتات الدماغية",
+  "whiteboardPenColor": "لون القلم",
+  "whiteboardStrokeWidth": "عرض السكتة الدماغية",
+  "whiteboardStrokeWidthThin": "رفيع",
+  "whiteboardStrokeWidthMedium": "واسطة",
+  "whiteboardStrokeWidthThick": "سميك",
+  "whiteboardStrokeWidthExtra": "إضافي",
+  "errorUnknown": "حدث خطأ غير معروف",
+  "errorNetwork": "خطأ في الاتصال بالشبكة. يرجى التحقق من اتصالك بالإنترنت.",
+  "errorTimeout": "انتهت مهلة الطلب. يرجى المحاولة مرة أخرى.",
+  "errorUnauthorized": "المصادقة مطلوبة. الرجاء تسجيل الدخول مرة أخرى.",
+  "errorForbidden": "تم الرفض. ليس لديك إذن بهذا الإجراء.",
+  "errorNotFound": "لم يتم العثور على المورد المطلوب.",
+  "errorServer": "خطأ في الخادم. يرجى المحاولة مرة أخرى في وقت لاحق.",
+  "errorGeneric": "حدث خطأ ما. يرجى المحاولة مرة أخرى.",
+  "errorClient": "خطأ العميل. Please check your request and try again.",
+  "errorTooManyRequests": "طلبات كثيرة جدًا. يرجى الانتظار قبل المحاولة مرة أخرى.",
+  "errorServiceUnavailable": "الخدمة غير متاحة مؤقتا. يرجى المحاولة مرة أخرى خلال دقيقة.",
+  "igamingDemoLobbyTitle": "عرض iGaming",
+  "igamingDemoBalanceLabel": "التوازن الظاهري",
+  "igamingDemoPlayGame": "لعب لاكي سبين",
+  "igamingDemoGameTitle": "لاكي سبين",
+  "igamingDemoStakeLabel": "حصة",
+  "igamingDemoPlayButton": "يلف",
+  "igamingDemoResultWin": "لقد فزت!",
+  "igamingDemoResultLoss": "لا يوجد فوز هذه المرة.",
+  "igamingDemoPlayAgain": "العب مرة أخرى",
+  "igamingDemoBackToLobby": "العودة إلى الردهة",
+  "igamingDemoErrorInsufficientBalance": "رصيد غير كاف",
+  "igamingDemoErrorLoadBalance": "فشل في تحميل الرصيد",
+  "igamingDemoSymbolLegendTitle": "الرموز",
+  "igamingDemoSymbolWinHint": "ثلاثة رموز متطابقة = فوز. رموز مختلفة = لا فوز.",
+  "igamingDemoSymbol7": "سبعة",
+  "igamingDemoSymbolStar": "نجم",
+  "igamingDemoSymbolDiamond": "الماس",
+  "igamingDemoSymbolCircle": "دائرة",
+  "igamingDemoSymbolTriangle": "مثلث",
+  "igamingDemoSymbolGem": "جوهرة",
+  "exampleIgamingDemoButton": "عرض iGaming",
+  "exampleFcmDemoButton": "عرض FCM",
+  "exampleFirebaseFunctionsButton": "اختبار وظائف Firebase",
+  "firebaseFunctionsTestTitle": "وظائف Firebase",
+  "firebaseFunctionsCallButton": "اتصل بـ helloWorld",
+  "firebaseFunctionsTokenCallButton": "استدعاء issueRenderChatDemoHfReadToken",
+  "firebaseFunctionsAuthRequired": "سجّل الدخول لاستدعاء دالة الرمز.",
+  "firebaseFunctionsSafeError": "فشل الاستدعاء (التفاصيل مخفية).",
+  "firebaseFunctionsGenericError": "فشل الاستدعاء.",
+  "firebaseFunctionsMalformedResponse": "أعاد الاستدعاء حمولة غير متوقعة.",
+  "firebaseFunctionsResultLabel": "نتيجة",
+  "firebaseUnavailableMessage": "لم تتم تهيئة Firebase.",
+  "fcmDemoPageTitle": "عرض FCM",
+  "fcmDemoPermissionLabel": "إذن",
+  "fcmDemoPermissionNotDetermined": "لم يتم تحديدها",
+  "fcmDemoPermissionAuthorized": "ممنوح",
+  "fcmDemoPermissionDenied": "رفض",
+  "fcmDemoPermissionProvisional": "مؤقت",
+  "fcmDemoFcmTokenLabel": "رمز FCM",
+  "fcmDemoApnsTokenLabel": "رمز APNs",
+  "fcmDemoTokenNotAvailable": "غير متوفر",
+  "fcmDemoCopyToken": "ينسخ",
+  "fcmDemoCopySuccess": "تم النسخ إلى الحافظة",
+  "fcmDemoCopyFailure": "فشل النسخ",
+  "fcmDemoLastMessageLabel": "الرسالة الأخيرة",
+  "fcmDemoLastMessageNone": "لا شيء حتى الآن",
+  "fcmDemoLastMessageReceived": "تم استلام الرسالة",
+  "fcmDemoScopeNoteIos": "على نظام التشغيل iOS، يتطلب التسليم في الخلفية/الإنهاء وجود مفتاح APNs في Firebase Console.",
+  "fcmDemoScopeNoteSimulator": "في iOS Simulator، استخدم ملف .apns (اسحب إلى جهاز محاكاة أو دفع xcrun simctl).",
+  "iotDemoPageTitle": "عرض إنترنت الأشياء",
+  "iotDemoDeviceListEmpty": "لم يتم العثور على أي أجهزة",
+  "iotDemoConnect": "يتصل",
+  "iotDemoDisconnect": "قطع الاتصال",
+  "iotDemoToggle": "تبديل",
+  "iotDemoSetValue": "تعيين القيمة",
+  "iotDemoSetValueHint": "قيمة",
+  "iotDemoStatusDisconnected": "غير متصل",
+  "iotDemoStatusConnecting": "الاتصال",
+  "iotDemoStatusConnected": "متصل",
+  "iotDemoDeviceTypeLight": "ضوء",
+  "iotDemoDeviceTypeThermostat": "ترموستات",
+  "iotDemoDeviceTypePlug": "سدادة",
+  "iotDemoDeviceTypeSensor": "الاستشعار",
+  "iotDemoDeviceTypeSwitch": "يُحوّل",
+  "iotDemoErrorLoad": "فشل في تحميل الأجهزة",
+  "iotDemoErrorConnect": "فشل الاتصال",
+  "iotDemoErrorDisconnect": "فشل في قطع الاتصال",
+  "iotDemoErrorCommand": "فشل في إرسال الأمر",
+  "iotDemoStateOn": "على",
+  "iotDemoStateOff": "عن",
+  "iotDemoCurrentValue": "القيمة الحالية: {value}",
+  "iotDemoSetValueOutOfRange": "يجب أن تكون القيمة بين {min} و{max}",
+  "iotDemoSetValueInvalidNumber": "أدخل رقمًا صالحًا",
+  "iotDemoAddDevice": "إضافة جهاز",
+  "iotDemoAddDeviceNameHint": "اسم الجهاز",
+  "iotDemoAddDeviceNameRequired": "الاسم مطلوب",
+  "iotDemoAddDeviceNameTooLong": "يجب أن يتكون الاسم من {max} حرفًا على الأكثر",
+  "iotDemoAddDeviceTypeHint": "نوع الجهاز",
+  "iotDemoAddDeviceInitialValue": "القيمة الأولية: {value}",
+  "iotDemoAddDeviceTooltip": "إضافة جهاز",
+  "iotDemoErrorAdd": "فشلت إضافة الجهاز",
+  "iotDemoFilterAll": "الجميع",
+  "iotDemoFilterOnOnly": "على فقط",
+  "iotDemoFilterOffOnly": "إيقاف فقط",
+  "openIotDemoTooltip": "افتح العرض التجريبي لإنترنت الأشياء",
+  "openRealtimeMarketTooltip": "افتح عرض السوق اللحظي التجريبي",
+  "searchAllResultsSectionTitle": "جميع النتائج",
+  "searchErrorLoadingResults": "حدث خطأ أثناء تحميل النتائج",
+  "searchNoResultsFound": "لم يتم العثور على نتائج",
+  "profileSeeMore": "شاهد المزيد",
+  "moreTooltip": "أكثر",
+  "whiteboardPageTitle": "السبورة",
+  "playlearnNoWords": "لا توجد كلمات",
+  "playlearnNoTopics": "لا توجد مواضيع",
+  "commonEmptyStateTryAgain": "حاول ثانية",
+  "profileNoCachedProfile": "لا يوجد ملف تعريف مخبأ",
+  "profileCachedProfileDetailsUnavailable": "الملف الشخصي المخبأ (التفاصيل غير متوفرة)",
+  "loggedOutPhotoLabel": "صورة",
+  "sessionExpiredMessage": "انتهت جلستك. يُرجى تسجيل الدخول مرة أخرى.",
+  "supabaseAuthTitle": "مصادقة سوباباس",
+  "supabaseAuthSignIn": "تسجيل الدخول",
+  "supabaseAuthSignUp": "اشتراك",
+  "supabaseAuthSignOut": "تسجيل الخروج",
+  "supabaseAuthEmailLabel": "بريد إلكتروني",
+  "supabaseAuthPasswordLabel": "كلمة المرور",
+  "supabaseAuthPasswordMinLength": "ما لا يقل عن 6 أحرف",
+  "supabaseAuthDisplayNameLabel": "اسم العرض (اختياري)",
+  "supabaseAuthNotConfigured": "لم يتم تكوين Supabase. أضف SUPABASE_URL وSUPABASE_ANON_KEY إلى الأسرار أو البيئة.",
+  "supabaseAuthErrorInvalidCredentials": "البريد الإلكتروني أو كلمة المرور غير صالحة",
+  "supabaseAuthErrorInvalidEmail": "يرجى إدخال عنوان بريد إلكتروني صالح.",
+  "supabaseAuthErrorNetwork": "خطأ في الشبكة. تحقق من اتصالك.",
+  "supabaseAuthErrorWeakPassword": "يجب أن تتكون كلمة المرور من 6 أحرف على الأقل.",
+  "supabaseAuthErrorUserAlreadyExists": "يوجد حساب بهذا البريد الإلكتروني بالفعل. حاول تسجيل الدخول.",
+  "supabaseAuthSignedInAs": "تم تسجيل الدخول باسم {email}",
+  "settingsIntegrationsSection": "التكامل",
+  "settingsSupabaseAuth": "مصادقة سوباباس",
+  "commonYes": "نعم",
+  "commonNo": "لا",
+  "exampleIapDemoButton": "العرض التوضيحي لعمليات الشراء داخل التطبيق (IAP).",
+  "iapDemoPageTitle": "عمليات الشراء داخل التطبيق",
+  "iapDemoDisclaimer": "عرض تجريبي لمتجر IAP. تتطلب عمليات الشراء الحقيقية اختبار وضع الحماية في App Store/Play. بالنسبة للمحاكي/المحاكي، استخدم التدفق المحاكى.",
+  "iapDemoUseFakeRepoLabel": "استخدم عمليات الشراء المحاكاة",
+  "iapDemoForceOutcomeLabel": "نتيجة القوة",
+  "iapDemoEntitlementsTitle": "الاستحقاقات",
+  "iapDemoCreditsLabel": "الاعتمادات",
+  "iapDemoPremiumLabel": "قسط المملوكة",
+  "iapDemoSubscriptionLabel": "الاشتراك نشط",
+  "iapDemoSubscriptionExpiryLabel": "انتهاء الاشتراك",
+  "iapDemoRestoreButton": "استعادة المشتريات",
+  "iapDemoProductsTitle": "منتجات",
+  "iapDemoConsumablesTitle": "المواد الاستهلاكية",
+  "iapDemoNonConsumablesTitle": "غير المواد الاستهلاكية",
+  "iapDemoSubscriptionsTitle": "الاشتراكات",
+  "iapDemoLastResultLabel": "النتيجة الأخيرة",
+  "iapDemoBuyButton": "يشتري",
+  "iapDemoNoProductsFound": "لم يتم العثور على منتجات.",
+  "exampleCaseStudyDemoButton": "عرض دراسة حالة (طبيب أسنان)",
+  "caseStudyDemoTitle": "عرض دراسة الحالة",
+  "caseStudyDemoNewCase": "حالة جديدة",
+  "caseStudyDemoHistory": "تاريخ",
+  "caseStudyDemoSettings": "إعدادات",
+  "caseStudyDemoMetadataTitle": "تفاصيل القضية",
+  "caseStudyDoctorNameLabel": "اسم الطبيب",
+  "caseStudyCaseTypeLabel": "نوع القضية",
+  "caseStudyNotesLabel": "ملاحظات (اختياري)",
+  "caseStudyContinue": "يكمل",
+  "caseStudyCaseTypeImplant": "زرع",
+  "caseStudyCaseTypeOrtho": "تقويم الأسنان",
+  "caseStudyCaseTypeCosmetic": "مستحضرات التجميل",
+  "caseStudyCaseTypeGeneral": "عام",
+  "caseStudyRecordTitle": "سجل الردود",
+  "caseStudyQuestionProgress": "السؤال {current} من {total}",
+  "caseStudyPickVideoCamera": "سجل الفيديو",
+  "caseStudyPickVideoGallery": "اختر من المعرض",
+  "caseStudyNext": "التالي",
+  "caseStudyGoToReview": "مواصلة المراجعة",
+  "caseStudyBack": "خلف",
+  "caseStudyReviewTitle": "مراجعة وتقديم",
+  "caseStudySubmit": "مرسل",
+  "caseStudyAbandon": "ترك القضية",
+  "caseStudyAbandonConfirmBody": "هل تريد تجاهل هذه الحالة وحذف أي مقاطع مسجلة لها؟",
+  "caseStudyDeleteDialogTitle": "هل تريد حذف الحالة؟",
+  "caseStudyDeleteDialogBody": "هل تريد حذف هذه الحالة نهائيًا؟ لا يمكن التراجع عن هذا.",
+  "caseStudyUploading": "جارٍ التحميل…",
+  "caseStudyDataModeLocalOnly": "محلي فقط",
+  "caseStudyDataModeSupabase": "سوباباس",
+  "caseStudyHistoryTitle": "الحالات المقدمة",
+  "caseStudyHistoryEmpty": "لم يتم تقديم أي حالات حتى الآن.",
+  "caseStudyHistoryDetailTitle": "تفاصيل القضية",
+  "caseStudySubmittedAt": "مُقَدَّم",
+  "caseStudyVideoMissing": "ملف الفيديو مفقود",
+  "caseStudyErrorGeneric": "حدث خطأ ما. حاول ثانية.",
+  "caseStudyHistoryDetailNotFound": "لم يتم العثور على هذه الحالة. ربما تمت إزالته أو ربما لا يمكنك الوصول إليه.",
+  "caseStudyHistoryDetailUnavailable": "تعذر تحميل هذه الحالة. تحقق من اتصالك وحاول مرة أخرى.",
+  "caseStudySubmitLocalHistoryFailed": "تم حفظ حالتك في السحابة، ولكن لم يتمكن هذا الجهاز من تحديث السجل المحلي. استخدم \"إعادة محاولة الحفظ على هذا الجهاز\" أدناه، أو افتح السجل لرؤية عمليات الإرسال السحابية.",
+  "caseStudyRetryLocalSave": "أعد محاولة الحفظ على هذا الجهاز",
+  "caseStudyRefreshDetailTooltip": "ينعش",
+  "caseStudySignedUrlsRefreshHint": "يستخدم تشغيل المقطع روابط مؤقتة (حوالي 24 ساعة). اسحب لأسفل أو اضغط على \"تحديث\" إذا توقف الفيديو عن العمل.",
+  "caseStudyQuestion1": "تقديم المريض والشكوى الرئيسية.",
+  "caseStudyQuestion2": "وصف التاريخ الطبي ذي الصلة.",
+  "caseStudyQuestion3": "عرض نتائج الفحص خارج الفم.",
+  "caseStudyQuestion4": "عرض نتائج الفحص داخل الفم.",
+  "caseStudyQuestion5": "شرح نتائج التصوير الشعاعي.",
+  "caseStudyQuestion6": "انتقل من خلال التشخيص وقائمة المشاكل.",
+  "caseStudyQuestion7": "وصف خيارات العلاج التي تمت مناقشتها.",
+  "caseStudyQuestion8": "تفاصيل خطة العلاج المختارة.",
+  "caseStudyQuestion9": "إظهار الحالة الفورية بعد العملية الجراحية.",
+  "caseStudyQuestion10": "تلخيص المتابعة والتشخيص.",
+  "staffDemoAdminFlagged": "تم وضع علامة ({count})",
+  "staffDemoAdminNoFlagged": "لم يتم العثور على إدخالات تم وضع علامة عليها.",
+  "staffDemoAdminRecentEntries": "إدخالات الوقت الأخيرة ({count})",
+  "staffDemoAdminSeedingReminder": "تذكيرات البذر: قم بإنشاء مستندات StaffDemoProfiles (معرف مستخدم المستخدم)، و StaffDemoSites (معرف الموقع)، و StaffDemoShifts (معرف التحول) في Firestore للحصول على تغطية تجريبية كاملة.",
+  "staffDemoAdminTitle": "مسؤل",
+  "staffDemoAssignToStaffLabel": "تكليف الموظفين",
+  "staffDemoComposeDefaultShiftBody": "تبدأ مناوبتك في الساعة 10:00. يرجى الاجتماع في المستودع.",
+  "staffDemoComposeRecipientUserId": "معرف المستخدم المستلم",
+  "staffDemoComposeSendShiftAssignment": "إرسال مهمة التحول",
+  "staffDemoComposeStaffListFailed": "فشل تحميل قائمة الموظفين.",
+  "staffDemoComposeStaffListFailedWithDetails": "فشل تحميل قائمة الموظفين.\n{details}",
+  "staffDemoComposeTitle": "إرسال مهمة التحول",
+  "staffDemoContentCouldNotLoadUrl": "تعذر تحميل عنوان URL للملف.",
+  "staffDemoContentEmpty": "لا يوجد محتوى بعد.",
+  "staffDemoContentFailedToOpenItem": "فشل في تحميل المحتوى.",
+  "staffDemoContentTitle": "محتوى",
+  "staffDemoDashboardHello": "مرحبًا، {name}",
+  "staffDemoDashboardInactiveProfile": "هذا الملف التجريبي للموظفين غير نشط.",
+  "staffDemoDashboardIntro": "استخدم علامات التبويب السفلية للتنقل في العرض التوضيحي. يبدأ التدفق المحاسبي بـ Timeclock.",
+  "staffDemoDashboardLoading": "تحميل…",
+  "staffDemoDashboardNoProfile": "لم يتم العثور على ملف تعريف تجريبي للموظفين لهذا المستخدم. قم بتزويد مستند StaffDemoProfiles بمفتاح بواسطة Firebase Auth uid لهذا المستخدم في Firestore.",
+  "staffDemoDashboardTitle": "عرض الموظفين",
+  "staffDemoFormsErrorSiteRequired": "معرف الموقع مطلوب.",
+  "staffDemoFormsManagerReport": "تقرير مدير",
+  "staffDemoFormsNotesLabel": "ملحوظات",
+  "staffDemoFormsSubmitAvailability": "إرسال التوفر",
+  "staffDemoFormsSubmitReport": "إرسال التقرير",
+  "staffDemoFormsSubmitted": "مُقَدَّم.",
+  "staffDemoFormsSuccessAvailability": "تم تقديم التوفر",
+  "staffDemoFormsSuccessManagerReport": "تم تقديم تقرير المدير",
+  "staffDemoFormsTitle": "النماذج",
+  "staffDemoFormsWeeklyAvailability": "التوفر الأسبوعي",
+  "staffDemoMessagesEmpty": "لا توجد رسائل حتى الآن.",
+  "staffDemoMessagesErrorInboxLoadFailed": "فشل تحميل تحديثات البريد الوارد.",
+  "staffDemoMessagesTitle": "رسائل",
+  "staffDemoNavAdmin": "مسؤل",
+  "staffDemoNavContent": "محتوى",
+  "staffDemoNavForms": "النماذج",
+  "staffDemoNavHome": "بيت",
+  "staffDemoNavMsgs": "الرسائل",
+  "staffDemoNavProof": "دليل",
+  "staffDemoNavTime": "وقت",
+  "staffDemoNotSignedIn": "لم يتم تسجيل الدخول.",
+  "staffDemoProofFailed": "فشل.",
+  "staffDemoProofOfflineQueued": "غير متصل: في قائمة الانتظار للمزامنة عند الاتصال بالإنترنت.",
+  "staffDemoProofPhotos": "صور",
+  "staffDemoProofPickPhoto": "يختار",
+  "staffDemoProofShiftIdOptional": "معرف التحول (اختياري)",
+  "staffDemoProofSignatureClear": "واضح",
+  "staffDemoProofSignatureLabel": "إمضاء",
+  "staffDemoProofSignatureNotSaved": "لم يتم حفظها",
+  "staffDemoProofSignatureSave": "حفظ التوقيع",
+  "staffDemoProofSignatureSaved": "أنقذ",
+  "staffDemoProofSignatureSaveBefore": "الرجاء التوقيع قبل الحفظ.",
+  "staffDemoProofSignatureSaveSuccess": "تم حفظ التوقيع.",
+  "staffDemoProofSubmit": "يُقدِّم",
+  "staffDemoProofSubmitProof": "تقديم إثبات",
+  "staffDemoProofSubmittedEmpty": "إثبات مقدم",
+  "staffDemoProofSubmittedWithId": "تم تقديم الدليل {proofId}",
+  "staffDemoProofTakePhoto": "التقط صورة",
+  "staffDemoProofTitle": "دليل",
+  "staffDemoSitePickerEmpty": "لم يتم العثور على مواقع في StaffDemoSites.",
+  "staffDemoSitePickerFailed": "فشل في تحميل المواقع.",
+  "staffDemoSitePickerLoading": "جارٍ تحميل المواقع...",
+  "staffDemoSitePickerLabel": "موقع",
+  "staffDemoSubmitting": "تقديم…",
+  "staffDemoTimeclockClockIn": "الساعة في",
+  "staffDemoTimeclockClockOut": "خارج الساعة",
+  "staffDemoTimeclockClockedInStatus": "الحالة: تم تسجيل الساعة ({entryId})",
+  "staffDemoTimeclockClockedOutStatus": "الحالة: انتهت الساعة",
+  "staffDemoTimeclockDistanceMeters": "المسافة: {distanceM}m (نصف القطر {radiusM}m)",
+  "staffDemoTimeclockLastResultFlags": "علامات النتيجة الأخيرة:",
+  "staffDemoTimeclockTitle": "الساعة الزمنية",
+  "staffDemoVideoPlayerError": "تعذر تحميل هذا الفيديو.",
+  "staffDemoActionSend": "إرسال",
+  "staffDemoComposeMessageBodyLabel": "نص الرسالة",
+  "staffDemoComposeRecipientUserIdHelper": "أدخل معرف Firebase Auth.",
+  "staffDemoInboxMessageFallback": "رسالة",
+  "staffDemoShiftConfirmAction": "يتأكد",
+  "staffDemoShiftConfirmed": "مؤكد",
+  "exampleRealtimeMarketButton": "عرض السوق اللحظي التجريبي",
+  "realtimeMarketTitle": "عرض السوق اللحظي التجريبي",
+  "realtimeMarketRetryButton": "إعادة المحاولة",
+  "realtimeMarketStaleDataLabel": "عرض بيانات مخزّنة",
+  "realtimeMarketConnectionLive": "مباشر",
+  "realtimeMarketConnectionReconnecting": "جاري إعادة الاتصال",
+  "realtimeMarketConnectionOffline": "غير متصل",
+  "realtimeMarketSideBuy": "شراء",
+  "realtimeMarketSideSell": "بيع",
+  "realtimeMarketOrderBookTitle": "سجل الطلبات",
+  "realtimeMarketTradesTitle": "آخر الصفقات",
+  "realtimeMarketLastPrice": "آخر سعر",
+  "realtimeMarketChartTitle": "السعر",
+  "realtimeMarketStatsTitle": "إحصاءات 24 ساعة",
+  "realtimeMarketStatsHigh24h": "أعلى 24 ساعة",
+  "realtimeMarketStatsLow24h": "أدنى 24 ساعة",
+  "realtimeMarketStatsVolume": "الحجم",
+  "realtimeMarketLoadError": "تعذّر تحميل بيانات السوق.",
+  "realtimeMarketOrderBookColumnPrice": "السعر",
+  "realtimeMarketOrderBookColumnAmount": "الكمية",
+  "realtimeMarketTradesEmpty": "لا صفقات بعد",
+  "realtimeMarketPullToRefreshHint": "اسحب للأسفل للتحديث",
+  "realtimeMarketDisclaimer": "بيانات محاكاة للعرض فقط — ليست بورصة حقيقية.",
+  "@autoLabel": {
+    "description": "Label for choosing automatic behaviour, such as using the system theme"
+  },
+  "@pausedLabel": {
+    "description": "Label displayed when an automatic process is temporarily stopped"
+  },
+  "@nextAutoDecrementIn": {
+    "description": "Countdown message that shows how many seconds remain before the counter auto-decrements",
+    "placeholders": {
+      "s": {
+        "type": "int"
+      }
+    }
+  },
+  "@autoDecrementPaused": {
+    "description": "Warning text shown when the automatic decrement routine is paused"
+  },
+  "@lastChangedLabel": {
+    "description": "Caption shown before the timestamp of the last counter update"
+  },
+  "@appTitle": {
+    "description": "Application title"
+  },
+  "@homeTitle": {
+    "description": "Title for the home screen in the demo application"
+  },
+  "@pushCountLabel": {
+    "description": "Label preceding the current count value"
+  },
+  "@incrementTooltip": {
+    "description": "Tooltip for the button that increases the counter"
+  },
+  "@decrementTooltip": {
+    "description": "Tooltip for the button that decreases the counter"
+  },
+  "@loadErrorMessage": {
+    "description": "Error message shown when counter data cannot be loaded from storage"
+  },
+  "@saveErrorMessage": {
+    "description": "Error message shown when counter data cannot be saved to storage"
+  },
+  "@startAutoHint": {
+    "description": "Hint explaining how to start the automatic decrement feature"
+  },
+  "@cannotGoBelowZero": {
+    "description": "Error message displayed when the user tries to decrement past zero"
+  },
+  "@openExampleTooltip": {
+    "description": "Tooltip for navigating to the example feature page"
+  },
+  "@openCaseStudyDemoTooltip": {
+    "description": "Tooltip for opening the case study demo flow from the home screen"
+  },
+  "@openCalculatorTooltip": {
+    "description": "Tooltip for navigating to the payment calculator page"
+  },
+  "@examplePageTitle": {
+    "description": "Title of the example feature page"
+  },
+  "@examplePageDescription": {
+    "description": "Description shown on the example page summarising its purpose"
+  },
+  "@exampleBackButtonLabel": {
+    "description": "Label for the button that returns from the example page to the counter"
+  },
+  "@exampleNativeInfoButton": {
+    "description": "Button label that triggers fetching platform information via MethodChannel"
+  },
+  "@exampleNativeInfoTitle": {
+    "description": "Title displayed above the platform information section"
+  },
+  "@exampleNativeInfoError": {
+    "description": "Error message shown when fetching native platform information fails"
+  },
+  "@exampleNativeInfoDialogTitle": {
+    "description": "Title shown in the adaptive dialog that displays native platform information"
+  },
+  "@exampleNativeInfoDialogPlatformLabel": {
+    "description": "Label for the platform name inside the platform info dialog"
+  },
+  "@exampleNativeInfoDialogVersionLabel": {
+    "description": "Label for the platform version inside the platform info dialog"
+  },
+  "@exampleNativeInfoDialogManufacturerLabel": {
+    "description": "Label for the platform manufacturer inside the platform info dialog"
+  },
+  "@exampleNativeInfoDialogModelLabel": {
+    "description": "Label for the platform model inside the platform info dialog"
+  },
+  "@exampleNativeInfoDialogBatteryLabel": {
+    "description": "Label for the battery level row inside the platform info dialog"
+  },
+  "@exampleDialogCloseButton": {
+    "description": "Label for the button that dismisses the platform info dialog"
+  },
+  "@exampleRunIsolatesButton": {
+    "description": "Button label to execute isolate demo functions"
+  },
+  "@exampleIsolateParallelPending": {
+    "description": "Status text shown while isolate tasks are in progress"
+  },
+  "@exampleIsolateFibonacciLabel": {
+    "description": "Displays the fibonacci result returned from an isolate",
+    "placeholders": {
+      "input": {
+        "type": "int"
+      },
+      "value": {
+        "type": "int"
+      }
+    }
+  },
+  "@exampleIsolateParallelComplete": {
+    "description": "Shows the doubled list and elapsed time of the isolate demo",
+    "placeholders": {
+      "values": {
+        "type": "String"
+      },
+      "milliseconds": {
+        "type": "int"
+      }
+    }
+  },
+  "@calculatorTitle": {
+    "description": "Title for the payment calculator screen"
+  },
+  "@calculatorSummaryHeader": {
+    "description": "Heading for the payment summary card"
+  },
+  "@calculatorResultLabel": {
+    "description": "Label for the committed calculation result"
+  },
+  "@calculatorSubtotalLabel": {
+    "description": "Label for the subtotal amount"
+  },
+  "@calculatorTaxLabel": {
+    "description": "Label for the tax amount row",
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      }
+    }
+  },
+  "@calculatorTipLabel": {
+    "description": "Label for the tip amount row",
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      }
+    }
+  },
+  "@calculatorTotalLabel": {
+    "description": "Label for the final total amount"
+  },
+  "@calculatorTaxPresetsLabel": {
+    "description": "Caption for the tax preset chips"
+  },
+  "@calculatorCustomTaxLabel": {
+    "description": "Label for opening the custom tax dialog"
+  },
+  "@calculatorCustomTaxDialogTitle": {
+    "description": "Dialog title asking for a custom tax percentage"
+  },
+  "@calculatorCustomTaxFieldLabel": {
+    "description": "Label for the custom tax text field"
+  },
+  "@calculatorResetTax": {
+    "description": "Action label for clearing the configured tax"
+  },
+  "@calculatorTipRateLabel": {
+    "description": "Caption for the tip preset chips"
+  },
+  "@calculatorCustomTipLabel": {
+    "description": "Label for opening the custom tip dialog"
+  },
+  "@calculatorResetTip": {
+    "description": "Action label for clearing the selected tip"
+  },
+  "@calculatorCustomTipDialogTitle": {
+    "description": "Dialog title asking for a custom tip percentage"
+  },
+  "@calculatorCustomTipFieldLabel": {
+    "description": "Label for the text field requesting a custom tip"
+  },
+  "@calculatorCancel": {
+    "description": "Generic cancel button label"
+  },
+  "@calculatorApply": {
+    "description": "Label for applying a custom configuration"
+  },
+  "@calculatorKeypadHeader": {
+    "description": "Heading for the calculator keypad card"
+  },
+  "@calculatorClearLabel": {
+    "description": "Button label that clears the calculator state"
+  },
+  "@calculatorBackspace": {
+    "description": "Button label that removes the last character"
+  },
+  "@calculatorPercentCommand": {
+    "description": "Button label that applies the percentage operation"
+  },
+  "@calculatorToggleSign": {
+    "description": "Button label that toggles the sign of the current value"
+  },
+  "@calculatorDecimalPointLabel": {
+    "description": "Button label that inserts a decimal separator"
+  },
+  "@calculatorErrorTitle": {
+    "description": "Title displayed when the calculator encounters an error"
+  },
+  "@calculatorErrorDivisionByZero": {
+    "description": "Error message shown when attempting to divide by zero"
+  },
+  "@calculatorErrorInvalidResult": {
+    "description": "Error message shown when an operation results in NaN or infinity"
+  },
+  "@calculatorErrorNonPositiveTotal": {
+    "description": "Error message shown when attempting to settle a payment with zero or negative amount"
+  },
+  "@calculatorEquals": {
+    "description": "Label for the button finalising the calculation"
+  },
+  "@calculatorPaymentTitle": {
+    "description": "Title for the payment breakdown screen"
+  },
+  "@calculatorNewCalculation": {
+    "description": "Button label to return to the calculator"
+  },
+  "@settingsBiometricPrompt": {
+    "description": "Biometric prompt displayed before navigating to settings"
+  },
+  "@settingsBiometricFailed": {
+    "description": "Shown when biometric authentication fails"
+  },
+  "@settingsBiometricUnavailable": {
+    "description": "Shown when biometrics are unavailable on the current platform (e.g. Flutter Web) and we still allow navigating to Settings"
+  },
+  "@openChartsTooltip": {
+    "description": "Tooltip for the action that opens the charts feature"
+  },
+  "@openGraphqlTooltip": {
+    "description": "Tooltip for navigating to the GraphQL demo page"
+  },
+  "@openSettingsTooltip": {
+    "description": "Tooltip for navigating to the settings page"
+  },
+  "@settingsPageTitle": {
+    "description": "Title for the settings screen"
+  },
+  "@settingsThrowTestException": {
+    "description": "Dev-only button label to trigger a test exception for error handling"
+  },
+  "@accountSectionTitle": {
+    "description": "Heading for the account and authentication section"
+  },
+  "@accountSignedInAs": {
+    "description": "Label showing the current authenticated user",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@accountSignedOutLabel": {
+    "description": "Label shown when the user has not authenticated"
+  },
+  "@accountSignInButton": {
+    "description": "Button label that navigates to the sign-in flow"
+  },
+  "@accountManageButton": {
+    "description": "Button label that opens the profile management page"
+  },
+  "@accountGuestLabel": {
+    "description": "Label shown when the current user is anonymous"
+  },
+  "@accountGuestDescription": {
+    "description": "Helper text encouraging guest users to upgrade"
+  },
+  "@accountUpgradeButton": {
+    "description": "Button label inviting anonymous users to upgrade"
+  },
+  "@themeSectionTitle": {
+    "description": "Heading for the appearance/theme selection section"
+  },
+  "@themeModeSystem": {
+    "description": "Option label for matching the system theme"
+  },
+  "@themeModeLight": {
+    "description": "Option label for forcing light theme"
+  },
+  "@themeModeDark": {
+    "description": "Option label for forcing dark theme"
+  },
+  "@languageSectionTitle": {
+    "description": "Heading for the language selection section"
+  },
+  "@languageSystemDefault": {
+    "description": "Option label that follows the device language setting"
+  },
+  "@languageEnglish": {
+    "description": "Language option for English"
+  },
+  "@languageTurkish": {
+    "description": "Language option for Turkish"
+  },
+  "@languageGerman": {
+    "description": "Language option for German"
+  },
+  "@languageFrench": {
+    "description": "Language option for French"
+  },
+  "@languageSpanish": {
+    "description": "Language option for Spanish"
+  },
+  "@languageArabic": {
+    "description": "Language option for Arabic"
+  },
+  "@appInfoSectionTitle": {
+    "description": "Heading for the section that displays application metadata"
+  },
+  "@settingsRemoteConfigSectionTitle": {
+    "description": "Heading for the developer-only section that surfaces remote config health"
+  },
+  "@settingsRemoteConfigStatusIdle": {
+    "description": "Status label shown before any remote config fetch completes"
+  },
+  "@settingsRemoteConfigStatusLoading": {
+    "description": "Status label shown while remote config values are being fetched"
+  },
+  "@settingsRemoteConfigStatusLoaded": {
+    "description": "Status label shown after values load successfully"
+  },
+  "@settingsRemoteConfigStatusError": {
+    "description": "Status label shown when remote config fetch fails"
+  },
+  "@settingsRemoteConfigErrorLabel": {
+    "description": "Label that prefixes the most recent remote config error message"
+  },
+  "@remoteConfigAwesomeFeatureEnabled": {
+    "description": "Message shown when the awesome feature flag is enabled"
+  },
+  "@settingsRemoteConfigFlagLabel": {
+    "description": "Label that displays the current awesome feature flag value"
+  },
+  "@settingsRemoteConfigFlagEnabled": {
+    "description": "Text shown when a boolean flag is enabled"
+  },
+  "@settingsRemoteConfigFlagDisabled": {
+    "description": "Text shown when a boolean flag is disabled"
+  },
+  "@settingsRemoteConfigTestValueLabel": {
+    "description": "Label that displays the current remote config test value"
+  },
+  "@settingsRemoteConfigTestValueEmpty": {
+    "description": "Placeholder shown when the test value string is empty"
+  },
+  "@settingsRemoteConfigRetryButton": {
+    "description": "Button label that retries the remote config fetch"
+  },
+  "@settingsRemoteConfigClearCacheButton": {
+    "description": "Button label that clears the locally cached Remote Config values"
+  },
+  "@settingsSyncDiagnosticsTitle": {
+    "description": "Heading for the developer-only sync diagnostics section"
+  },
+  "@settingsSyncDiagnosticsEmpty": {
+    "description": "Placeholder copy when no sync cycle summary exists"
+  },
+  "@settingsSyncLastRunLabel": {
+    "description": "Label showing the last sync timestamp",
+    "placeholders": {
+      "timestamp": {
+        "type": "String"
+      }
+    }
+  },
+  "@settingsSyncOperationsLabel": {
+    "description": "Label showing operations processed/failed during last sync",
+    "placeholders": {
+      "processed": {
+        "type": "int"
+      },
+      "failed": {
+        "type": "int"
+      }
+    }
+  },
+  "@settingsSyncPendingLabel": {
+    "description": "Label showing pending operations count at the start of last sync",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@settingsSyncPrunedLabel": {
+    "description": "Label showing how many queued operations were pruned after sync",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@settingsSyncDurationLabel": {
+    "description": "Label showing last sync duration in milliseconds",
+    "placeholders": {
+      "ms": {
+        "type": "int"
+      }
+    }
+  },
+  "@settingsSyncHistoryTitle": {
+    "description": "Heading for the sync history list in diagnostics"
+  },
+  "@settingsGraphqlCacheSectionTitle": {
+    "description": "Heading for the developer-only section that clears the GraphQL demo cache"
+  },
+  "@settingsGraphqlCacheDescription": {
+    "description": "Helper text describing what the GraphQL demo cache does"
+  },
+  "@settingsGraphqlCacheClearButton": {
+    "description": "Button label that clears the cached GraphQL demo data"
+  },
+  "@settingsGraphqlCacheClearedMessage": {
+    "description": "Confirmation snackbar message displayed after clearing the GraphQL cache"
+  },
+  "@settingsGraphqlCacheErrorMessage": {
+    "description": "Error snackbar message displayed if clearing the GraphQL cache fails"
+  },
+  "@settingsProfileCacheSectionTitle": {
+    "description": "Heading for the developer-only section that manages the profile cache"
+  },
+  "@settingsProfileCacheDescription": {
+    "description": "Helper text describing what the profile cache does"
+  },
+  "@settingsProfileCacheClearButton": {
+    "description": "Button label that clears the cached profile snapshot"
+  },
+  "@settingsProfileCacheClearedMessage": {
+    "description": "Confirmation snackbar message displayed after clearing the profile cache"
+  },
+  "@settingsProfileCacheErrorMessage": {
+    "description": "Error snackbar message displayed if clearing the profile cache fails"
+  },
+  "@settingsDiagnosticsLastSyncedAt": {
+    "description": "Diagnostics line showing when data was last synced; date and time are preformatted for the locale",
+    "placeholders": {
+      "formattedDate": {
+        "type": "String"
+      },
+      "formattedTime": {
+        "type": "String"
+      }
+    }
+  },
+  "@settingsDiagnosticsCacheSizeKb": {
+    "description": "Diagnostics line for approximate local cache size in kilobytes",
+    "placeholders": {
+      "kilobytes": {
+        "type": "int"
+      }
+    }
+  },
+  "@settingsDiagnosticsDataSource": {
+    "description": "Diagnostics line naming the configuration data source",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@networkRetryingSnackBarMessage": {
+    "description": "Short snackbar message shown while the app is automatically retrying a network request"
+  },
+  "@appInfoVersionLabel": {
+    "description": "Label shown before the application version string"
+  },
+  "@appInfoBuildNumberLabel": {
+    "description": "Label shown before the build number string"
+  },
+  "@appInfoLoadingLabel": {
+    "description": "Status text shown while the app info is loading"
+  },
+  "@appInfoLoadErrorLabel": {
+    "description": "Error message shown when app info fails to load"
+  },
+  "@appInfoRetryButtonLabel": {
+    "description": "Button label to retry loading the app info"
+  },
+  "@openChatTooltip": {
+    "description": "Tooltip for navigating to the AI chat feature"
+  },
+  "@openGenuiDemoTooltip": {
+    "description": "Tooltip for navigating to the GenUI demo feature"
+  },
+  "@openGoogleMapsTooltip": {
+    "description": "Tooltip for navigating to the Google/Apple Maps sample page"
+  },
+  "@openWhiteboardTooltip": {
+    "description": "Tooltip for navigating to the Whiteboard feature"
+  },
+  "@openMarkdownEditorTooltip": {
+    "description": "Tooltip for navigating to the Markdown Editor feature"
+  },
+  "@openTodoTooltip": {
+    "description": "Tooltip for navigating to the Todo List feature"
+  },
+  "@openWalletconnectAuthTooltip": {
+    "description": "Tooltip for navigating to the WalletConnect Auth feature"
+  },
+  "@chatPageTitle": {
+    "description": "Title for the AI chat page"
+  },
+  "@chatTransportSupabase": {
+    "description": "Chip label when chat completions use the Supabase Edge proxy"
+  },
+  "@chatTransportDirect": {
+    "description": "Chip label when chat calls Hugging Face from the app (direct)"
+  },
+  "@chatTransportSupabaseSemanticsLabel": {
+    "description": "Screen reader and tooltip for the chat transport chip when using the Edge proxy"
+  },
+  "@chatTransportDirectSemanticsLabel": {
+    "description": "Screen reader and tooltip for the chat transport chip when using direct Hugging Face"
+  },
+  "@chatTransportRenderOrchestration": {
+    "description": "Chip label when chat completions use the FastAPI Cloud orchestration demo"
+  },
+  "@chatTransportRenderOrchestrationSemanticsLabel": {
+    "description": "Screen reader and tooltip for the FastAPI Cloud orchestration transport chip"
+  },
+  "@chatFastApiCloudBadgeLabel": {
+    "description": "Chip label shown when orchestration is hosted on FastAPI Cloud"
+  },
+  "@chatFastApiCloudBadgeSemanticsLabel": {
+    "description": "Screen reader and tooltip for the FastAPI Cloud hosting badge"
+  },
+  "@chatModelAuto": {
+    "description": "Chat model picker entry that lets the server choose mini vs full model"
+  },
+  "@chatRenderStrictMode": {
+    "description": "Shown when CHAT_RENDER_DEMO_STRICT prevents falling back to Supabase/direct"
+  },
+  "@chatAuthRefreshRequired": {
+    "description": "User-visible copy when caller auth must be refreshed for the orchestration path"
+  },
+  "@chatSessionEnded": {
+    "description": "Shown when the signed-in session no longer supports the orchestration demo path"
+  },
+  "@chatSwitchAccount": {
+    "description": "Hint when a different Firebase user is required before sending"
+  },
+  "@chatTokenMissing": {
+    "description": "Shown when the HF read token is unavailable for the Render path"
+  },
+  "@chatOrchestrationTooltip": {
+    "description": "Optional tooltip explaining orchestration when Auto is selected"
+  },
+  "@chatOfflineBadgeLabel": {
+    "description": "Chip label when the device has no network route (chat transport chip hidden)"
+  },
+  "@chatOfflineBadgeSemanticsLabel": {
+    "description": "Screen reader and tooltip text for the chat offline connectivity chip"
+  },
+  "@chatInputHint": {
+    "description": "Placeholder text shown in the chat input field"
+  },
+  "@searchHint": {
+    "description": "Placeholder text shown in search input fields"
+  },
+  "@retryButtonLabel": {
+    "description": "Label for retry button in error views"
+  },
+  "@featureLoadError": {
+    "description": "Shown when a deferred feature fails to load"
+  },
+  "@chatSendButton": {
+    "description": "Tooltip and accessibility label for the button that sends a chat message"
+  },
+  "@chatEmptyState": {
+    "description": "Empty-state message displayed before any chat messages exist"
+  },
+  "@chatModelLabel": {
+    "description": "Label shown before the chat model dropdown"
+  },
+  "@chatModelGptOss20b": {
+    "description": "Display name for the GPT-OSS-20B chat model"
+  },
+  "@chatModelGptOss120b": {
+    "description": "Display name for the GPT-OSS-120B chat model"
+  },
+  "@chatHistoryShowTooltip": {
+    "description": "Tooltip for the action that opens the chat history"
+  },
+  "@chatHistoryHideTooltip": {
+    "description": "Tooltip for the action that closes the chat history"
+  },
+  "@chatHistoryPanelTitle": {
+    "description": "Heading for the chat history panel"
+  },
+  "@chatHistoryStartNew": {
+    "description": "Button label for creating a new chat conversation"
+  },
+  "@chatHistoryClearAll": {
+    "description": "Button label for clearing all stored chat conversations"
+  },
+  "@chatHistoryDeleteConversation": {
+    "description": "Tooltip for removing a single conversation from history"
+  },
+  "@chatHistoryClearAllWarning": {
+    "description": "Warning message shown before clearing all chat history"
+  },
+  "@chatMessageStatusPending": {
+    "description": "Status label shown under a user message that has not been synchronized yet"
+  },
+  "@chatMessageStatusSyncing": {
+    "description": "Status label shown while a pending message is being synchronized"
+  },
+  "@chatMessageStatusOffline": {
+    "description": "Status label shown when offline to indicate the message will sync later"
+  },
+  "@registerTitle": {
+    "description": "Title for the registration form page"
+  },
+  "@registerFullNameLabel": {
+    "description": "Label for the full name text field on the registration form"
+  },
+  "@registerFullNameHint": {
+    "description": "Placeholder example shown in the full name field"
+  },
+  "@registerEmailLabel": {
+    "description": "Label for the email text field on the registration form"
+  },
+  "@registerEmailHint": {
+    "description": "Placeholder example shown in the email field"
+  },
+  "@registerPhoneLabel": {
+    "description": "Label for the phone number text field on the registration form"
+  },
+  "@registerPhoneHint": {
+    "description": "Placeholder example shown in the phone number field"
+  },
+  "@registerCountryPickerTitle": {
+    "description": "Title for the country selection sheet on the register page"
+  },
+  "@registerPasswordLabel": {
+    "description": "Label for the password text field on the registration form"
+  },
+  "@registerPasswordHint": {
+    "description": "Placeholder example shown in the password field"
+  },
+  "@registerConfirmPasswordLabel": {
+    "description": "Label for the confirm password text field on the registration form"
+  },
+  "@registerConfirmPasswordHint": {
+    "description": "Placeholder example shown in the confirm password field"
+  },
+  "@registerSubmitButton": {
+    "description": "Label for the button that submits the registration form"
+  },
+  "@registerDialogTitle": {
+    "description": "Title shown in the success dialog after registration"
+  },
+  "@registerDialogMessage": {
+    "description": "Success message shown after the registration form is submitted",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@registerDialogOk": {
+    "description": "Label for the button that closes the registration success dialog"
+  },
+  "@registerFullNameEmptyError": {
+    "description": "Validation error shown when the full name field is empty"
+  },
+  "@registerFullNameTooShortError": {
+    "description": "Validation error shown when the full name is shorter than two characters"
+  },
+  "@registerEmailEmptyError": {
+    "description": "Validation error shown when the email field is empty"
+  },
+  "@registerEmailInvalidError": {
+    "description": "Validation error shown when the email field is not a valid address"
+  },
+  "@registerPasswordEmptyError": {
+    "description": "Validation error shown when the password field is empty"
+  },
+  "@registerPasswordTooShortError": {
+    "description": "Validation error shown when the password is too short"
+  },
+  "@registerPasswordLettersAndNumbersError": {
+    "description": "Validation error shown when the password does not contain both letters and numbers"
+  },
+  "@registerPasswordWhitespaceError": {
+    "description": "Validation error shown when the password includes whitespace characters"
+  },
+  "@registerTermsCheckboxPrefix": {
+    "description": "Prefix text before the terms and conditions link in the checkbox label"
+  },
+  "@registerTermsCheckboxSuffix": {
+    "description": "Suffix text shown after the terms and conditions link"
+  },
+  "@registerTermsLinkLabel": {
+    "description": "Label for the link that opens the terms and conditions dialog"
+  },
+  "@registerTermsError": {
+    "description": "Validation error shown when the user has not accepted the terms"
+  },
+  "@registerTermsDialogTitle": {
+    "description": "Title for the dialog that displays the terms and conditions"
+  },
+  "@registerTermsDialogBody": {
+    "description": "Body text shown in the terms and conditions dialog"
+  },
+  "@registerTermsAcceptButton": {
+    "description": "Button label to accept the terms in the dialog"
+  },
+  "@registerTermsRejectButton": {
+    "description": "Button label to dismiss the terms dialog without accepting"
+  },
+  "@registerTermsPrompt": {
+    "description": "Instructional text shown above the terms controls"
+  },
+  "@registerTermsButtonLabel": {
+    "description": "Button label that opens the terms and conditions sheet"
+  },
+  "@registerTermsSheetTitle": {
+    "description": "Title for the terms and conditions sheet"
+  },
+  "@registerTermsSheetBody": {
+    "description": "Body copy shown inside the terms sheet"
+  },
+  "@registerTermsDialogAcknowledge": {
+    "description": "Button label inside the terms sheet to confirm the user has read the content"
+  },
+  "@registerTermsCheckboxLabel": {
+    "description": "Checkbox label for accepting the terms"
+  },
+  "@registerTermsCheckboxDisabledHint": {
+    "description": "Helper text shown when the checkbox is disabled because the terms haven’t been viewed"
+  },
+  "@registerTermsNotAcceptedError": {
+    "description": "Error shown when the form is submitted without accepting the terms"
+  },
+  "@registerConfirmPasswordEmptyError": {
+    "description": "Validation error shown when the confirm password field is empty"
+  },
+  "@registerConfirmPasswordMismatchError": {
+    "description": "Validation error shown when the password and confirmation do not match"
+  },
+  "@registerPhoneEmptyError": {
+    "description": "Validation error shown when the phone number field is empty"
+  },
+  "@registerPhoneInvalidError": {
+    "description": "Validation error shown when the phone number is outside the accepted digit range"
+  },
+  "@profilePageTitle": {
+    "description": "Title for the account profile management page"
+  },
+  "@anonymousSignInButton": {
+    "description": "Button label for anonymous sign-in"
+  },
+  "@anonymousSignInDescription": {
+    "description": "Helper text explaining anonymous sign-in"
+  },
+  "@anonymousSignInFailed": {
+    "description": "Snackbar message shown if anonymous sign-in fails"
+  },
+  "@anonymousUpgradeHint": {
+    "description": "Informational text for anonymous users upgrading"
+  },
+  "@authErrorInvalidEmail": {
+    "description": "Error shown when the email is invalid"
+  },
+  "@authErrorUserDisabled": {
+    "description": "Error when the Firebase user is disabled"
+  },
+  "@authErrorUserNotFound": {
+    "description": "Error when the user does not exist"
+  },
+  "@authErrorWrongPassword": {
+    "description": "Error when password is wrong"
+  },
+  "@authErrorEmailInUse": {
+    "description": "Error when email already in use"
+  },
+  "@authErrorOperationNotAllowed": {
+    "description": "Error when provider is not enabled"
+  },
+  "@authErrorWeakPassword": {
+    "description": "Error for weak password"
+  },
+  "@authErrorRequiresRecentLogin": {
+    "description": "Error when recent login is required"
+  },
+  "@authErrorCredentialInUse": {
+    "description": "Error when credential already in use"
+  },
+  "@authErrorInvalidCredential": {
+    "description": "Error when credential invalid"
+  },
+  "@authErrorGeneric": {
+    "description": "Fallback error message for authentication"
+  },
+  "@authErrorNetworkRequestFailed": {
+    "description": "Firebase auth error when network request fails"
+  },
+  "@authErrorTooManyRequests": {
+    "description": "Firebase auth rate limit error"
+  },
+  "@chatHistoryDeleteConversationWarning": {
+    "description": "Warning displayed before deleting a specific conversation",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "@cancelButtonLabel": {
+    "description": "Generic cancel button label"
+  },
+  "@deleteButtonLabel": {
+    "description": "Generic delete button label"
+  },
+  "@chatHistoryEmpty": {
+    "description": "Message shown when no stored chat history is available"
+  },
+  "@chatHistoryConversationTitle": {
+    "description": "Generated title for a conversation in the history list",
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "@chatHistoryUpdatedAt": {
+    "description": "Indicates when a conversation in the history was last updated",
+    "placeholders": {
+      "timestamp": {
+        "type": "String"
+      }
+    }
+  },
+  "@chartPageTitle": {
+    "description": "Title for the cryptocurrency chart page"
+  },
+  "@chartPageDescription": {
+    "description": "Description text explaining what data the chart represents"
+  },
+  "@chartPageError": {
+    "description": "Error message shown when fetching chart data fails"
+  },
+  "@chartPageEmpty": {
+    "description": "Message displayed when there is no chart data to show"
+  },
+  "@chartZoomToggleLabel": {
+    "description": "Toggle label for enabling pinch-to-zoom on the chart"
+  },
+  "@chartDataSourceCache": {
+    "description": "Chart data source badge when data is from local cache"
+  },
+  "@chartDataSourceSupabaseEdge": {
+    "description": "Chart data source badge when data is from Supabase Edge Function"
+  },
+  "@chartDataSourceSupabaseTables": {
+    "description": "Chart data source badge when data is from Supabase table fallback"
+  },
+  "@chartDataSourceFirebaseCloud": {
+    "description": "Chart data source badge when data is from Firebase Cloud Function"
+  },
+  "@chartDataSourceFirebaseFirestore": {
+    "description": "Chart data source badge when data is from Firebase Firestore fallback"
+  },
+  "@chartDataSourceRemote": {
+    "description": "Chart data source badge when data is from direct remote API"
+  },
+  "@graphqlSampleTitle": {
+    "description": "App bar title for the GraphQL demo page"
+  },
+  "@graphqlSampleFilterLabel": {
+    "description": "Label shown above the continent filter control"
+  },
+  "@graphqlSampleAllContinents": {
+    "description": "Dropdown option that clears the continent filter"
+  },
+  "@graphqlSampleErrorTitle": {
+    "description": "Headline shown when the GraphQL request fails"
+  },
+  "@graphqlSampleGenericError": {
+    "description": "Fallback error text used when no specific message is available"
+  },
+  "@graphqlSampleRetryButton": {
+    "description": "Button label for retrying the GraphQL request"
+  },
+  "@graphqlSampleEmpty": {
+    "description": "Message shown when the query returns zero countries"
+  },
+  "@graphqlSampleCapitalLabel": {
+    "description": "Label used before the capital city name"
+  },
+  "@graphqlSampleCurrencyLabel": {
+    "description": "Label used before the currency code"
+  },
+  "@graphqlSampleNetworkError": {
+    "description": "Shown when the GraphQL call fails due to connectivity"
+  },
+  "@graphqlSampleInvalidRequestError": {
+    "description": "Shown when the GraphQL endpoint rejects the query"
+  },
+  "@graphqlSampleServerError": {
+    "description": "Shown when the GraphQL endpoint returns a server error"
+  },
+  "@graphqlSampleDataError": {
+    "description": "Shown when the GraphQL response is malformed or missing data"
+  },
+  "@graphqlSampleDataSourceCache": {
+    "description": "Badge label when GraphQL data is from local cache"
+  },
+  "@graphqlSampleDataSourceSupabaseEdge": {
+    "description": "Badge label when GraphQL data is returned by Supabase Edge Function"
+  },
+  "@graphqlSampleDataSourceSupabaseTables": {
+    "description": "Badge label when GraphQL data is read from Supabase tables"
+  },
+  "@graphqlSampleDataSourceRemote": {
+    "description": "Badge label when GraphQL data is from remote server"
+  },
+  "@exampleWebsocketButton": {
+    "description": "Button label that navigates to the WebSocket demo page"
+  },
+  "@exampleEventBusDemoButton": {
+    "description": "Button label that navigates to the Event Bus pattern demo page"
+  },
+  "@eventBusDemoTitle": {
+    "description": "Title for the Event Bus pattern interactive demo"
+  },
+  "@eventBusDemoIntro": {
+    "description": "Intro text on the Event Bus demo explaining the pattern"
+  },
+  "@eventBusDemoLoginPanelTitle": {
+    "description": "Card title for the login publisher panel in Event Bus demo"
+  },
+  "@eventBusDemoHomePanelTitle": {
+    "description": "Card title for the home listener panel in Event Bus demo"
+  },
+  "@eventBusDemoNotificationPanelTitle": {
+    "description": "Card title for the notification listener panel in Event Bus demo"
+  },
+  "@eventBusDemoUserIdLabel": {
+    "description": "Label for user id text field in Event Bus demo"
+  },
+  "@eventBusDemoLoginButton": {
+    "description": "Button that publishes a login event on the demo bus"
+  },
+  "@eventBusDemoLogoutButton": {
+    "description": "Button that publishes a logout event on the demo bus"
+  },
+  "@eventBusDemoHomeWaiting": {
+    "description": "Home listener idle state in Event Bus demo"
+  },
+  "@eventBusDemoHomeActive": {
+    "description": "Home listener state after login events",
+    "placeholders": {
+      "userId": {
+        "type": "String",
+        "example": "101"
+      },
+      "count": {
+        "type": "int",
+        "example": "1"
+      }
+    }
+  },
+  "@eventBusDemoNotificationIdle": {
+    "description": "Notification listener idle state in Event Bus demo"
+  },
+  "@eventBusDemoNotificationConnected": {
+    "description": "Notification listener state after login event",
+    "placeholders": {
+      "userId": {
+        "type": "String",
+        "example": "101"
+      }
+    }
+  },
+  "@eventBusDemoGuidance": {
+    "description": "Footer guidance on when to use Event Bus vs state management"
+  },
+  "@exampleGoogleMapsButton": {
+    "description": "Button label that navigates to the Google/Apple Maps sample page"
+  },
+  "@exampleNativeBatteryLabel": {
+    "description": "Label showing the battery level returned from the native platform",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "@websocketDemoTitle": {
+    "description": "Title for the WebSocket demonstration page"
+  },
+  "@websocketDemoWebUnsupported": {
+    "description": "Message shown when the WebSocket demo is opened on the web platform"
+  },
+  "@websocketReconnectTooltip": {
+    "description": "Tooltip for the reconnect icon button in the WebSocket demo"
+  },
+  "@websocketEmptyState": {
+    "description": "Empty state text when no WebSocket messages have been exchanged"
+  },
+  "@websocketMessageHint": {
+    "description": "Placeholder text for the WebSocket message input"
+  },
+  "@websocketSendButton": {
+    "description": "Label for the button that sends a WebSocket message"
+  },
+  "@websocketStatusConnected": {
+    "description": "Status label shown when the WebSocket connection is established",
+    "placeholders": {
+      "endpoint": {
+        "type": "String"
+      }
+    }
+  },
+  "@websocketStatusConnecting": {
+    "description": "Status label shown while establishing the WebSocket connection",
+    "placeholders": {
+      "endpoint": {
+        "type": "String"
+      }
+    }
+  },
+  "@websocketErrorLabel": {
+    "description": "Error message shown when the WebSocket connection fails",
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  "@googleMapsPageTitle": {
+    "description": "Title for the Google Maps sample page"
+  },
+  "@googleMapsPageGenericError": {
+    "description": "Fallback error message shown when the Google Maps sample fails to load"
+  },
+  "@googleMapsPageControlsHeading": {
+    "description": "Section title for the map interaction controls"
+  },
+  "@googleMapsPageMapTypeNormal": {
+    "description": "Button label that switches the map back to the normal style"
+  },
+  "@googleMapsPageMapTypeHybrid": {
+    "description": "Button label that switches the map to the hybrid style"
+  },
+  "@googleMapsPageTrafficToggle": {
+    "description": "Toggle label for enabling traffic overlays on the map"
+  },
+  "@googleMapsPageApiKeyHelp": {
+    "description": "Helper text reminding developers to configure API keys for the Google Maps demo"
+  },
+  "@googleMapsPageEmptyLocations": {
+    "description": "Message shown when there are no sample map locations"
+  },
+  "@googleMapsPageLocationsHeading": {
+    "description": "Heading displayed above the list of sample map locations"
+  },
+  "@googleMapsPageFocusButton": {
+    "description": "Button label that re-centres the map on a selected location"
+  },
+  "@googleMapsPageSelectedBadge": {
+    "description": "Badge text shown next to the currently selected location"
+  },
+  "@googleMapsPageMissingKeyTitle": {
+    "description": "Headline shown when no Google Maps API key is configured"
+  },
+  "@googleMapsPageMissingKeyDescription": {
+    "description": "Helper text prompting developers to configure Google Maps keys"
+  },
+  "@googleMapsPageUnsupportedDescription": {
+    "description": "Message shown when the Google Maps demo is opened on an unsupported platform"
+  },
+  "@syncStatusOfflineTitle": {
+    "description": "Title displayed when device is offline"
+  },
+  "@syncStatusOfflineMessage": {
+    "description": "Explains queued sync while offline",
+    "placeholders": {
+      "pendingCount": {
+        "type": "int"
+      }
+    }
+  },
+  "@syncStatusSyncingTitle": {
+    "description": "Title when sync is in progress"
+  },
+  "@syncStatusSyncingMessage": {
+    "description": "Message when sync is running",
+    "placeholders": {
+      "pendingCount": {
+        "type": "int"
+      }
+    }
+  },
+  "@syncStatusPendingTitle": {
+    "description": "Title when changes are still pending"
+  },
+  "@syncStatusPendingMessage": {
+    "description": "Message describing pending operations",
+    "placeholders": {
+      "pendingCount": {
+        "type": "int"
+      }
+    }
+  },
+  "@syncStatusDegradedTitle": {
+    "description": "Title shown when background sync enters a degraded state"
+  },
+  "@syncStatusDegradedMessage": {
+    "description": "Message shown when background sync is degraded and the user can retry"
+  },
+  "@syncStatusSyncNowButton": {
+    "description": "Button label to trigger manual syncing of pending changes."
+  },
+  "@counterLastSynced": {
+    "description": "Label showing the last time the counter synced",
+    "placeholders": {
+      "timestamp": {}
+    }
+  },
+  "@counterChangeId": {
+    "description": "Label showing the last change id used for sync",
+    "placeholders": {
+      "changeId": {}
+    }
+  },
+  "@syncQueueInspectorButton": {
+    "description": "Button label for opening the sync queue inspector"
+  },
+  "@syncQueueInspectorEmpty": {
+    "description": "Shown when inspector has no items"
+  },
+  "@syncQueueInspectorTitle": {
+    "description": "Title for the sync queue inspector sheet"
+  },
+  "@syncQueueInspectorOperation": {
+    "description": "Describes a pending operation",
+    "placeholders": {
+      "entity": {
+        "type": "String"
+      },
+      "attempts": {
+        "type": "int"
+      }
+    }
+  },
+  "@exampleTodoListButton": {
+    "description": "Button label for opening the todo list demo"
+  },
+  "@exampleChatListButton": {
+    "description": "Button label for opening the chat list demo"
+  },
+  "@exampleSearchDemoButton": {
+    "description": "Button label for opening the search demo"
+  },
+  "@exampleProfileButton": {
+    "description": "Button label for opening the profile demo"
+  },
+  "@exampleRegisterButton": {
+    "description": "Button label for opening the register demo"
+  },
+  "@exampleLoggedOutButton": {
+    "description": "Button label for opening the logged out demo"
+  },
+  "@exampleLibraryDemoButton": {
+    "description": "Button label for opening the library demo"
+  },
+  "@libraryDemoPageTitle": {
+    "description": "Title for the library demo page"
+  },
+  "@libraryDemoBrandName": {
+    "description": "Brand wordmark shown on the library demo page"
+  },
+  "@libraryDemoPanelTitle": {
+    "description": "Title for the library panel section"
+  },
+  "@libraryDemoSearchHint": {
+    "description": "Hint text for the library search field"
+  },
+  "@libraryDemoCategoryScapes": {
+    "description": "Label for the Scapes category"
+  },
+  "@libraryDemoCategoryPacks": {
+    "description": "Label for the Packs category"
+  },
+  "@libraryDemoAssetsTitle": {
+    "description": "Heading for the assets list section"
+  },
+  "@libraryDemoAssetName": {
+    "description": "Placeholder asset name shown in the demo list"
+  },
+  "@libraryDemoAssetTypeObject": {
+    "description": "Label for object asset type"
+  },
+  "@libraryDemoAssetTypeImage": {
+    "description": "Label for image asset type"
+  },
+  "@libraryDemoAssetTypeSound": {
+    "description": "Label for sound asset type"
+  },
+  "@libraryDemoAssetTypeFootage": {
+    "description": "Label for footage asset type"
+  },
+  "@libraryDemoAssetDuration": {
+    "description": "Placeholder duration for assets"
+  },
+  "@libraryDemoFormatObj": {
+    "description": "Format label for OBJ assets"
+  },
+  "@libraryDemoFormatJpg": {
+    "description": "Format label for JPG assets"
+  },
+  "@libraryDemoFormatMp4": {
+    "description": "Format label for MP4 assets"
+  },
+  "@libraryDemoFormatMp3": {
+    "description": "Format label for MP3 assets"
+  },
+  "@libraryDemoBackButtonLabel": {
+    "description": "Accessibility label for the back button on the library demo page"
+  },
+  "@libraryDemoFilterButtonLabel": {
+    "description": "Accessibility label for the filter button on the library demo page"
+  },
+  "@todoListTitle": {
+    "description": "Title for the todo list page"
+  },
+  "@todoListLoadError": {
+    "description": "Error message shown when todos fail to load"
+  },
+  "@todoListAddAction": {
+    "description": "Primary action label for adding a todo"
+  },
+  "@todoListSaveAction": {
+    "description": "Label for saving a todo in the dialog"
+  },
+  "@todoListCancelAction": {
+    "description": "Label for cancelling a todo dialog"
+  },
+  "@todoListDeleteAction": {
+    "description": "Label for deleting a todo"
+  },
+  "@todoListEditAction": {
+    "description": "Label for editing a todo"
+  },
+  "@todoListCompleteAction": {
+    "description": "Label for completing a todo"
+  },
+  "@todoListUndoAction": {
+    "description": "Label for undoing completion and marking a todo active"
+  },
+  "@todoListDeleteDialogTitle": {
+    "description": "Title for the delete confirmation dialog"
+  },
+  "@todoListDeleteDialogMessage": {
+    "description": "Confirmation message for deleting a todo",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "@todoListSearchHint": {
+    "description": "Hint text for the todo search field"
+  },
+  "@todoListDeleteUndone": {
+    "description": "Message shown when a todo is deleted"
+  },
+  "@todoListSortAction": {
+    "description": "Label for the sort action button"
+  },
+  "@todoListSortDateDesc": {
+    "description": "Sort option for date descending"
+  },
+  "@todoListSortDateAsc": {
+    "description": "Sort option for date ascending"
+  },
+  "@todoListSortTitleAsc": {
+    "description": "Sort option for title ascending"
+  },
+  "@todoListSortTitleDesc": {
+    "description": "Sort option for title descending"
+  },
+  "@todoListSortManual": {
+    "description": "Sort option for manual ordering"
+  },
+  "@todoListSortPriorityDesc": {
+    "description": "Label for priority descending sort option"
+  },
+  "@todoListSortPriorityAsc": {
+    "description": "Label for priority ascending sort option"
+  },
+  "@todoListSortDueDateAsc": {
+    "description": "Label for due date ascending sort option"
+  },
+  "@todoListSortDueDateDesc": {
+    "description": "Label for due date descending sort option"
+  },
+  "@todoListPriorityNone": {
+    "description": "Label for no priority"
+  },
+  "@todoListPriorityLow": {
+    "description": "Label for low priority"
+  },
+  "@todoListPriorityMedium": {
+    "description": "Label for medium priority"
+  },
+  "@todoListPriorityHigh": {
+    "description": "Label for high priority"
+  },
+  "@todoListDueDateLabel": {
+    "description": "Label for due date field"
+  },
+  "@todoListNoDueDate": {
+    "description": "Placeholder when no due date is selected"
+  },
+  "@todoListClearDueDate": {
+    "description": "Label for clearing the due date"
+  },
+  "@todoListPriorityLabel": {
+    "description": "Label for priority field"
+  },
+  "@todoListSelectAll": {
+    "description": "Label for select all action"
+  },
+  "@todoListClearSelection": {
+    "description": "Label for clear selection action"
+  },
+  "@todoListBatchDelete": {
+    "description": "Label for batch delete action"
+  },
+  "@todoListBatchDeleteDialogTitle": {
+    "description": "Title for the batch delete confirmation dialog"
+  },
+  "@todoListBatchDeleteDialogMessage": {
+    "description": "Confirmation message for batch deleting todos",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@todoListBatchComplete": {
+    "description": "Label for batch complete action"
+  },
+  "@todoListBatchUncomplete": {
+    "description": "Label for batch uncomplete action"
+  },
+  "@todoListItemsSelected": {
+    "description": "Label showing number of selected items",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@todoListAddDialogTitle": {
+    "description": "Title for the add todo dialog"
+  },
+  "@todoListEditDialogTitle": {
+    "description": "Title for the edit todo dialog"
+  },
+  "@todoListTitlePlaceholder": {
+    "description": "Placeholder for the todo title field"
+  },
+  "@todoListDescriptionPlaceholder": {
+    "description": "Placeholder for the todo description field"
+  },
+  "@todoListEmptyTitle": {
+    "description": "Title shown when the todo list is empty"
+  },
+  "@todoListEmptyMessage": {
+    "description": "Message shown when the todo list is empty"
+  },
+  "@todoListFilterAll": {
+    "description": "Filter label for all todos"
+  },
+  "@todoListFilterActive": {
+    "description": "Filter label for active todos"
+  },
+  "@todoListFilterCompleted": {
+    "description": "Filter label for completed todos"
+  },
+  "@todoListClearCompletedAction": {
+    "description": "Label for clear completed action"
+  },
+  "@todoListClearCompletedDialogTitle": {
+    "description": "Title for the clear completed confirmation dialog"
+  },
+  "@todoListClearCompletedDialogMessage": {
+    "description": "Confirmation message for clearing completed todos",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@exampleScapesButton": {
+    "description": "Button label for opening the scapes demo"
+  },
+  "@exampleWalletconnectAuthButton": {
+    "description": "Button label for opening the WalletConnect Auth demo from the example page"
+  },
+  "@exampleCameraGalleryButton": {
+    "description": "Button label for opening the Camera & Gallery demo from the example page"
+  },
+  "@cameraGalleryPageTitle": {
+    "description": "Title of the Camera & Gallery demo page"
+  },
+  "@cameraGalleryTakePhoto": {
+    "description": "Button label to capture a photo with the camera"
+  },
+  "@cameraGalleryPickFromGallery": {
+    "description": "Button label to select an image from the photo library"
+  },
+  "@cameraGalleryNoImage": {
+    "description": "Placeholder text when no image has been picked yet"
+  },
+  "@cameraGalleryPermissionDenied": {
+    "description": "Error message when the user denies camera or gallery permission"
+  },
+  "@cameraGalleryCancelled": {
+    "description": "Message when the user cancels the camera or gallery picker"
+  },
+  "@cameraGalleryGenericError": {
+    "description": "Generic error message for camera or gallery failures"
+  },
+  "@cameraGalleryCameraUnavailable": {
+    "description": "Shown when camera cannot be used (e.g. iOS Simulator has no camera)"
+  },
+  "@scapesPageTitle": {
+    "description": "Title for the scapes page"
+  },
+  "@scapeNameLabel": {
+    "description": "Label for scape name"
+  },
+  "@scapeMetadataFormat": {
+    "description": "Format for scape metadata showing duration and asset count",
+    "placeholders": {
+      "duration": {
+        "type": "String"
+      },
+      "assetCount": {
+        "type": "int"
+      }
+    }
+  },
+  "@scapeFavoriteAddTooltip": {
+    "description": "Tooltip for adding a scape to favorites"
+  },
+  "@scapeFavoriteRemoveTooltip": {
+    "description": "Tooltip for removing a scape from favorites"
+  },
+  "@scapeMoreOptionsTooltip": {
+    "description": "Tooltip for scape item more options button"
+  },
+  "@scapesGridViewTooltip": {
+    "description": "Tooltip for grid view icon"
+  },
+  "@scapesListViewTooltip": {
+    "description": "Tooltip for list view icon"
+  },
+  "@noWalletConnected": {
+    "description": "Error when user tries to link wallet without being connected"
+  },
+  "@noWalletLinked": {
+    "description": "Error when user tries to relink without a linked wallet"
+  },
+  "@couldNotPlayAudio": {
+    "description": "Error when audio playback fails in Playlearn"
+  },
+  "@scapesErrorOccurred": {
+    "description": "Generic error message on Scapes page"
+  },
+  "@noScapesAvailable": {
+    "description": "Empty state when Scapes list is empty"
+  },
+  "@genuiDemoPageTitle": {
+    "description": "Title for the GenUI demo page"
+  },
+  "@genuiDemoHintText": {
+    "description": "Placeholder text shown in the GenUI demo input field"
+  },
+  "@genuiDemoSendButton": {
+    "description": "Label for the button that sends a message to generate UI"
+  },
+  "@genuiDemoErrorTitle": {
+    "description": "Title displayed when an error occurs in the GenUI demo"
+  },
+  "@genuiDemoNoApiKey": {
+    "description": "Error message shown when the Gemini API key is not configured"
+  },
+  "@walletconnectAuthTitle": {
+    "description": "Title for the WalletConnect authentication page"
+  },
+  "@connectWalletButton": {
+    "description": "Label for the button that initiates wallet connection"
+  },
+  "@walletAddress": {
+    "description": "Label for displaying the wallet address"
+  },
+  "@linkToFirebase": {
+    "description": "Label for the button that links wallet to Firebase Auth account"
+  },
+  "@relinkToAccount": {
+    "description": "Label for the button that re-links the already linked wallet (e.g. refresh profile)"
+  },
+  "@disconnectWallet": {
+    "description": "Label for the button that disconnects the wallet"
+  },
+  "@walletConnected": {
+    "description": "Message shown when wallet is successfully connected"
+  },
+  "@walletLinked": {
+    "description": "Message shown when wallet is successfully linked to Firebase Auth account"
+  },
+  "@walletConnectError": {
+    "description": "Error message shown when wallet connection fails"
+  },
+  "@walletLinkError": {
+    "description": "Error message shown when linking wallet to account fails"
+  },
+  "@walletProfileSection": {
+    "description": "Section title for wallet user profile on connect wallet screen"
+  },
+  "@balanceOffChain": {
+    "description": "Label for off-chain balance in wallet profile"
+  },
+  "@balanceOnChain": {
+    "description": "Label for on-chain balance in wallet profile"
+  },
+  "@rewards": {
+    "description": "Label for rewards in wallet profile"
+  },
+  "@lastClaim": {
+    "description": "Label for last claim date in wallet profile"
+  },
+  "@lastClaimNever": {
+    "description": "Shown when user has never claimed rewards"
+  },
+  "@nfts": {
+    "description": "Label for NFTs in wallet profile"
+  },
+  "@nftsCount": {
+    "description": "Number of NFTs in wallet profile",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@playlearnTitle": {
+    "description": "Title for the kids vocabulary playlearn feature"
+  },
+  "@playlearnTopicAnimals": {
+    "description": "Topic name for animals vocabulary"
+  },
+  "@playlearnListen": {
+    "description": "Label for tap-to-hear button"
+  },
+  "@playlearnTapToListen": {
+    "description": "Accessibility hint for listen button"
+  },
+  "@playlearnBack": {
+    "description": "Back button label for playlearn pages"
+  },
+  "@openPlaylearnTooltip": {
+    "description": "Tooltip for Playlearn entry in app bar or menu"
+  },
+  "@openIgamingDemoTooltip": {
+    "description": "Tooltip for iGaming play-for-fun demo in app bar or menu"
+  },
+  "@whiteboardChoosePenColor": {
+    "description": "Tooltip and dialog title for whiteboard pen color picker"
+  },
+  "@whiteboardPickColor": {
+    "description": "Heading in whiteboard color picker dialog"
+  },
+  "@whiteboardUndo": {
+    "description": "Label for undo last stroke button"
+  },
+  "@whiteboardUndoLastStroke": {
+    "description": "Tooltip for whiteboard undo button"
+  },
+  "@whiteboardRedo": {
+    "description": "Label for redo button"
+  },
+  "@whiteboardRedoLastStroke": {
+    "description": "Tooltip for whiteboard redo button"
+  },
+  "@whiteboardClear": {
+    "description": "Label for clear all strokes button"
+  },
+  "@whiteboardClearAllStrokes": {
+    "description": "Tooltip for whiteboard clear button"
+  },
+  "@whiteboardPenColor": {
+    "description": "Label for pen color control"
+  },
+  "@whiteboardStrokeWidth": {
+    "description": "Label for stroke width control"
+  },
+  "@whiteboardStrokeWidthThin": {
+    "description": "Whiteboard stroke width preset label"
+  },
+  "@whiteboardStrokeWidthMedium": {
+    "description": "Whiteboard stroke width preset label"
+  },
+  "@whiteboardStrokeWidthThick": {
+    "description": "Whiteboard stroke width preset label"
+  },
+  "@whiteboardStrokeWidthExtra": {
+    "description": "Whiteboard stroke width preset label"
+  },
+  "@errorUnknown": {
+    "description": "Generic unknown error message"
+  },
+  "@errorNetwork": {
+    "description": "Network/connection error message"
+  },
+  "@errorTimeout": {
+    "description": "Timeout error message"
+  },
+  "@errorUnauthorized": {
+    "description": "401 unauthorized error message"
+  },
+  "@errorForbidden": {
+    "description": "403 forbidden error message"
+  },
+  "@errorNotFound": {
+    "description": "404 not found error message"
+  },
+  "@errorServer": {
+    "description": "5xx server error message"
+  },
+  "@errorGeneric": {
+    "description": "Generic fallback error message"
+  },
+  "@errorClient": {
+    "description": "4xx client error message"
+  },
+  "@errorTooManyRequests": {
+    "description": "429 rate limit error message"
+  },
+  "@errorServiceUnavailable": {
+    "description": "503 service unavailable error message"
+  },
+  "@igamingDemoLobbyTitle": {
+    "description": "Title for the play-for-fun iGaming demo lobby"
+  },
+  "@igamingDemoBalanceLabel": {
+    "description": "Label for the virtual balance display"
+  },
+  "@igamingDemoPlayGame": {
+    "description": "Button to open the demo game"
+  },
+  "@igamingDemoGameTitle": {
+    "description": "Title of the demo game screen"
+  },
+  "@igamingDemoStakeLabel": {
+    "description": "Label for stake amount"
+  },
+  "@igamingDemoPlayButton": {
+    "description": "Button to play one round"
+  },
+  "@igamingDemoResultWin": {
+    "description": "Message when the player wins a round"
+  },
+  "@igamingDemoResultLoss": {
+    "description": "Message when the player loses a round"
+  },
+  "@igamingDemoPlayAgain": {
+    "description": "Button to play another round"
+  },
+  "@igamingDemoBackToLobby": {
+    "description": "Button to return to the demo lobby"
+  },
+  "@igamingDemoErrorInsufficientBalance": {
+    "description": "Error when bet exceeds balance"
+  },
+  "@igamingDemoErrorLoadBalance": {
+    "description": "Error when balance cannot be loaded"
+  },
+  "@igamingDemoSymbolLegendTitle": {
+    "description": "Title for the reel symbols legend"
+  },
+  "@igamingDemoSymbolWinHint": {
+    "description": "Clear rule: why the player won or lost based on the reels"
+  },
+  "@igamingDemoSymbol7": {
+    "description": "Reel symbol name: seven"
+  },
+  "@igamingDemoSymbolStar": {
+    "description": "Reel symbol name: star"
+  },
+  "@igamingDemoSymbolDiamond": {
+    "description": "Reel symbol name: diamond"
+  },
+  "@igamingDemoSymbolCircle": {
+    "description": "Reel symbol name: circle"
+  },
+  "@igamingDemoSymbolTriangle": {
+    "description": "Reel symbol name: triangle"
+  },
+  "@igamingDemoSymbolGem": {
+    "description": "Reel symbol name: gem"
+  },
+  "@exampleIgamingDemoButton": {
+    "description": "Button label for opening the iGaming play-for-fun demo"
+  },
+  "@exampleFcmDemoButton": {
+    "description": "Button label for opening the Firebase Cloud Messaging demo"
+  },
+  "@exampleFirebaseFunctionsButton": {
+    "description": "Button label for opening the Firebase Functions test page"
+  },
+  "@firebaseFunctionsTestTitle": {
+    "description": "Title for the Firebase Functions test page"
+  },
+  "@firebaseFunctionsCallButton": {
+    "description": "Button label that calls the helloWorld callable Cloud Function"
+  },
+  "@firebaseFunctionsResultLabel": {
+    "description": "Label for the result section on the Firebase Functions test page"
+  },
+  "@firebaseUnavailableMessage": {
+    "description": "Shown when Firebase features are unavailable because initialization is incomplete"
+  },
+  "@fcmDemoPageTitle": {
+    "description": "Title for the Firebase Cloud Messaging demo page"
+  },
+  "@fcmDemoPermissionLabel": {
+    "description": "Label for the notification permission status"
+  },
+  "@fcmDemoPermissionNotDetermined": {
+    "description": "Permission status: not yet requested or determined"
+  },
+  "@fcmDemoPermissionAuthorized": {
+    "description": "Permission status: user granted notifications"
+  },
+  "@fcmDemoPermissionDenied": {
+    "description": "Permission status: user denied notifications"
+  },
+  "@fcmDemoPermissionProvisional": {
+    "description": "Permission status: provisional (e.g. iOS quiet delivery)"
+  },
+  "@fcmDemoFcmTokenLabel": {
+    "description": "Label for the FCM device token field"
+  },
+  "@fcmDemoApnsTokenLabel": {
+    "description": "Label for the APNs device token field (iOS)"
+  },
+  "@fcmDemoTokenNotAvailable": {
+    "description": "Shown when FCM or APNs token is not yet available"
+  },
+  "@fcmDemoCopyToken": {
+    "description": "Button to copy token to clipboard"
+  },
+  "@fcmDemoCopySuccess": {
+    "description": "Snackbar when token was copied successfully"
+  },
+  "@fcmDemoCopyFailure": {
+    "description": "Snackbar when copying token failed"
+  },
+  "@fcmDemoLastMessageLabel": {
+    "description": "Label for the last received message section"
+  },
+  "@fcmDemoLastMessageNone": {
+    "description": "Shown when no message has been received yet"
+  },
+  "@fcmDemoLastMessageReceived": {
+    "description": "Header or status when a message was received"
+  },
+  "@fcmDemoScopeNoteIos": {
+    "description": "Note for iOS about APNs configuration for background FCM"
+  },
+  "@fcmDemoScopeNoteSimulator": {
+    "description": "Note for testing FCM on iOS Simulator with .apns file"
+  },
+  "@iotDemoPageTitle": {
+    "description": "Title for the IoT-connected devices demo page"
+  },
+  "@iotDemoDeviceListEmpty": {
+    "description": "Shown when the device list is empty"
+  },
+  "@iotDemoConnect": {
+    "description": "Button to connect to a device"
+  },
+  "@iotDemoDisconnect": {
+    "description": "Button to disconnect from a device"
+  },
+  "@iotDemoToggle": {
+    "description": "Button to send a toggle command"
+  },
+  "@iotDemoSetValue": {
+    "description": "Button to set a numeric value"
+  },
+  "@iotDemoSetValueHint": {
+    "description": "Hint for the set-value input field"
+  },
+  "@iotDemoStatusDisconnected": {
+    "description": "Device connection status"
+  },
+  "@iotDemoStatusConnecting": {
+    "description": "Device connection status"
+  },
+  "@iotDemoStatusConnected": {
+    "description": "Device connection status"
+  },
+  "@iotDemoDeviceTypeLight": {
+    "description": "IoT device type label"
+  },
+  "@iotDemoDeviceTypeThermostat": {
+    "description": "IoT device type label"
+  },
+  "@iotDemoDeviceTypePlug": {
+    "description": "IoT device type label"
+  },
+  "@iotDemoDeviceTypeSensor": {
+    "description": "IoT device type label"
+  },
+  "@iotDemoDeviceTypeSwitch": {
+    "description": "IoT device type label"
+  },
+  "@iotDemoErrorLoad": {
+    "description": "Error when loading the device list fails"
+  },
+  "@iotDemoErrorConnect": {
+    "description": "Error when connecting to a device fails"
+  },
+  "@iotDemoErrorDisconnect": {
+    "description": "Error when disconnecting fails"
+  },
+  "@iotDemoErrorCommand": {
+    "description": "Error when sending a command fails"
+  },
+  "@iotDemoStateOn": {
+    "description": "Toggle state when device is on"
+  },
+  "@iotDemoStateOff": {
+    "description": "Toggle state when device is off"
+  },
+  "@iotDemoCurrentValue": {
+    "description": "Label for device numeric value (thermostat/sensor)",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "@iotDemoSetValueOutOfRange": {
+    "description": "Shown when user enters a value outside the allowed range",
+    "placeholders": {
+      "min": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "@iotDemoSetValueInvalidNumber": {
+    "description": "Shown when the value field is not a valid number"
+  },
+  "@iotDemoAddDevice": {
+    "description": "Title for the add device dialog"
+  },
+  "@iotDemoAddDeviceNameHint": {
+    "description": "Hint for the device name field"
+  },
+  "@iotDemoAddDeviceNameRequired": {
+    "description": "Error when name is empty"
+  },
+  "@iotDemoAddDeviceNameTooLong": {
+    "description": "Error when name exceeds max length",
+    "placeholders": {
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "@iotDemoAddDeviceTypeHint": {
+    "description": "Hint for the device type dropdown"
+  },
+  "@iotDemoAddDeviceInitialValue": {
+    "description": "Label for thermostat/sensor initial value",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "@iotDemoAddDeviceTooltip": {
+    "description": "Tooltip for the add device button"
+  },
+  "@iotDemoErrorAdd": {
+    "description": "Error when adding a device fails"
+  },
+  "@iotDemoFilterAll": {
+    "description": "Filter option to show all devices"
+  },
+  "@iotDemoFilterOnOnly": {
+    "description": "Filter option to show only devices with toggle on"
+  },
+  "@iotDemoFilterOffOnly": {
+    "description": "Filter option to show only devices with toggle off"
+  },
+  "@openIotDemoTooltip": {
+    "description": "Tooltip for navigating to the IoT demo page"
+  },
+  "@searchAllResultsSectionTitle": {
+    "description": "Section title for all search results"
+  },
+  "@searchErrorLoadingResults": {
+    "description": "Error message when search results fail to load"
+  },
+  "@searchNoResultsFound": {
+    "description": "Message when search returns no results"
+  },
+  "@profileSeeMore": {
+    "description": "Button label to see more profile content"
+  },
+  "@moreTooltip": {
+    "description": "Tooltip for more options"
+  },
+  "@whiteboardPageTitle": {
+    "description": "Title of the whiteboard page"
+  },
+  "@playlearnNoWords": {
+    "description": "Empty state when a topic has no vocabulary words"
+  },
+  "@playlearnNoTopics": {
+    "description": "Empty state when there are no playlearn topics"
+  },
+  "@commonEmptyStateTryAgain": {
+    "description": "Default label for retry button in empty state"
+  },
+  "@profileNoCachedProfile": {
+    "description": "Shown when there is no cached profile data"
+  },
+  "@profileCachedProfileDetailsUnavailable": {
+    "description": "Profile is cached but sync time and size cannot be shown (missing or invalid metadata)"
+  },
+  "@loggedOutPhotoLabel": {
+    "description": "Label for photo in logged-out header"
+  },
+  "@sessionExpiredMessage": {
+    "description": "Snackbar shown when Firebase session is invalidated after token refresh failure"
+  },
+  "@supabaseAuthTitle": {
+    "description": "Title for the Supabase authentication page"
+  },
+  "@supabaseAuthSignIn": {
+    "description": "Sign in button on Supabase auth page"
+  },
+  "@supabaseAuthSignUp": {
+    "description": "Sign up button on Supabase auth page"
+  },
+  "@supabaseAuthSignOut": {
+    "description": "Sign out button on Supabase auth page"
+  },
+  "@supabaseAuthEmailLabel": {
+    "description": "Email field label on Supabase auth page"
+  },
+  "@supabaseAuthPasswordLabel": {
+    "description": "Password field label on Supabase auth page"
+  },
+  "@supabaseAuthPasswordMinLength": {
+    "description": "Hint for minimum password length on Supabase auth page"
+  },
+  "@supabaseAuthDisplayNameLabel": {
+    "description": "Display name field label on Supabase sign up form"
+  },
+  "@supabaseAuthNotConfigured": {
+    "description": "Message when Supabase URL or anon key is missing"
+  },
+  "@supabaseAuthErrorInvalidCredentials": {
+    "description": "Error when sign in fails due to invalid credentials"
+  },
+  "@supabaseAuthErrorInvalidEmail": {
+    "description": "Error when email format is invalid (e.g. sign up validation)"
+  },
+  "@supabaseAuthErrorNetwork": {
+    "description": "Error when a network failure occurs during auth"
+  },
+  "@supabaseAuthErrorWeakPassword": {
+    "description": "Error when sign up fails due to password too short"
+  },
+  "@supabaseAuthErrorUserAlreadyExists": {
+    "description": "Error when sign up fails because email is already registered"
+  },
+  "@supabaseAuthSignedInAs": {
+    "description": "Shown when user is signed in with Supabase",
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "@settingsIntegrationsSection": {
+    "description": "Settings section title for integrations (e.g. Supabase)"
+  },
+  "@settingsSupabaseAuth": {
+    "description": "Settings link label to open Supabase auth page"
+  },
+  "@commonYes": {
+    "description": "Common affirmative label"
+  },
+  "@commonNo": {
+    "description": "Common negative label"
+  },
+  "@exampleIapDemoButton": {
+    "description": "Button label on Example page to open the IAP demo"
+  },
+  "@iapDemoPageTitle": {
+    "description": "Title for the IAP demo page"
+  },
+  "@iapDemoDisclaimer": {
+    "description": "Disclaimer text shown on the IAP demo page"
+  },
+  "@iapDemoUseFakeRepoLabel": {
+    "description": "Label for toggling between fake and real store repositories"
+  },
+  "@iapDemoForceOutcomeLabel": {
+    "description": "Label for the forced outcome demo control"
+  },
+  "@iapDemoEntitlementsTitle": {
+    "description": "Section title for entitlements summary"
+  },
+  "@iapDemoCreditsLabel": {
+    "description": "Label for consumable credits balance"
+  },
+  "@iapDemoPremiumLabel": {
+    "description": "Label for non-consumable entitlement"
+  },
+  "@iapDemoSubscriptionLabel": {
+    "description": "Label for subscription entitlement"
+  },
+  "@iapDemoSubscriptionExpiryLabel": {
+    "description": "Label for subscription expiry value"
+  },
+  "@iapDemoRestoreButton": {
+    "description": "Button label to restore purchases"
+  },
+  "@iapDemoProductsTitle": {
+    "description": "Section title for the product list"
+  },
+  "@iapDemoConsumablesTitle": {
+    "description": "Title for consumable products section"
+  },
+  "@iapDemoNonConsumablesTitle": {
+    "description": "Title for non-consumable products section"
+  },
+  "@iapDemoSubscriptionsTitle": {
+    "description": "Title for subscription products section"
+  },
+  "@iapDemoLastResultLabel": {
+    "description": "Label for displaying the last purchase result"
+  },
+  "@iapDemoBuyButton": {
+    "description": "Buy button label prefix"
+  },
+  "@iapDemoNoProductsFound": {
+    "description": "Shown when no products are available"
+  },
+  "@exampleCaseStudyDemoButton": {
+    "description": "Example page entry to the dentist case study demo"
+  },
+  "@caseStudyDemoTitle": {
+    "description": "Title for the dentist case study demo page"
+  },
+  "@caseStudyDemoNewCase": {
+    "description": "Label for starting a new case tab/action"
+  },
+  "@caseStudyDemoHistory": {
+    "description": "Label for case history tab/action"
+  },
+  "@caseStudyDemoSettings": {
+    "description": "Label for case demo settings tab/action"
+  },
+  "@caseStudyDemoMetadataTitle": {
+    "description": "Section title for case metadata details"
+  },
+  "@caseStudyDoctorNameLabel": {
+    "description": "Label for the doctor name field"
+  },
+  "@caseStudyCaseTypeLabel": {
+    "description": "Label for the case type field"
+  },
+  "@caseStudyNotesLabel": {
+    "description": "Label for the optional notes field"
+  },
+  "@caseStudyContinue": {
+    "description": "Continue button label to advance to the next step"
+  },
+  "@caseStudyCaseTypeImplant": {
+    "description": "Case type option: implant"
+  },
+  "@caseStudyCaseTypeOrtho": {
+    "description": "Case type option: orthodontics"
+  },
+  "@caseStudyCaseTypeCosmetic": {
+    "description": "Case type option: cosmetic"
+  },
+  "@caseStudyCaseTypeGeneral": {
+    "description": "Case type option: general"
+  },
+  "@caseStudyRecordTitle": {
+    "description": "Title for the record responses screen"
+  },
+  "@caseStudyPickVideoCamera": {
+    "description": "Label for recording video with the camera"
+  },
+  "@caseStudyPickVideoGallery": {
+    "description": "Label for choosing a video from the gallery"
+  },
+  "@caseStudyNext": {
+    "description": "Next step button label"
+  },
+  "@caseStudyGoToReview": {
+    "description": "Button label to continue to the review step"
+  },
+  "@caseStudyBack": {
+    "description": "Back button label"
+  },
+  "@caseStudyReviewTitle": {
+    "description": "Title for the case review and submit screen"
+  },
+  "@caseStudySubmit": {
+    "description": "Submit case button label"
+  },
+  "@caseStudyAbandon": {
+    "description": "Abandon case creation flow button label"
+  },
+  "@caseStudyAbandonConfirmBody": {
+    "description": "Confirmation body when abandoning a case"
+  },
+  "@caseStudyDeleteDialogTitle": {
+    "description": "Title for delete-case confirmation dialog"
+  },
+  "@caseStudyDeleteDialogBody": {
+    "description": "Body for delete-case confirmation dialog"
+  },
+  "@caseStudyUploading": {
+    "description": "Status text shown while uploading video"
+  },
+  "@caseStudyDataModeLocalOnly": {
+    "description": "Case data mode option: local only"
+  },
+  "@caseStudyDataModeSupabase": {
+    "description": "Case data mode option: Supabase"
+  },
+  "@caseStudyHistoryTitle": {
+    "description": "Title for submitted cases history screen"
+  },
+  "@caseStudyHistoryEmpty": {
+    "description": "Empty-state text when no submitted cases exist"
+  },
+  "@caseStudyHistoryDetailTitle": {
+    "description": "Title for case history detail screen"
+  },
+  "@caseStudySubmittedAt": {
+    "description": "Label for case submitted date/time"
+  },
+  "@caseStudyVideoMissing": {
+    "description": "Error when the video file is missing"
+  },
+  "@caseStudyErrorGeneric": {
+    "description": "Generic error message in the case study flow"
+  },
+  "@caseStudyHistoryDetailNotFound": {
+    "description": "Error when a case detail cannot be found"
+  },
+  "@caseStudyHistoryDetailUnavailable": {
+    "description": "Error when a case detail cannot be loaded"
+  },
+  "@caseStudySubmitLocalHistoryFailed": {
+    "description": "Message when cloud save succeeded but local history update failed"
+  },
+  "@caseStudyRetryLocalSave": {
+    "description": "Button label to retry saving to local history"
+  },
+  "@caseStudyRefreshDetailTooltip": {
+    "description": "Tooltip/text for refreshing case detail"
+  },
+  "@caseStudySignedUrlsRefreshHint": {
+    "description": "Hint about temporary signed URLs for clip playback"
+  },
+  "@caseStudyQuestion1": {
+    "description": "Case study question 1 text"
+  },
+  "@caseStudyQuestion2": {
+    "description": "Case study question 2 text"
+  },
+  "@caseStudyQuestion3": {
+    "description": "Case study question 3 text"
+  },
+  "@caseStudyQuestion4": {
+    "description": "Case study question 4 text"
+  },
+  "@caseStudyQuestion5": {
+    "description": "Case study question 5 text"
+  },
+  "@caseStudyQuestion6": {
+    "description": "Case study question 6 text"
+  },
+  "@caseStudyQuestion7": {
+    "description": "Case study question 7 text"
+  },
+  "@caseStudyQuestion8": {
+    "description": "Case study question 8 text"
+  },
+  "@caseStudyQuestion9": {
+    "description": "Case study question 9 text"
+  },
+  "@caseStudyQuestion10": {
+    "description": "Case study question 10 text"
+  },
+  "@caseStudyQuestionProgress": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "@staffDemoAdminFlagged": {
+    "description": "Staff demo admin section title for flagged entries count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@staffDemoAdminNoFlagged": {
+    "description": "Staff demo admin when no flagged time entries exist"
+  },
+  "@staffDemoAdminRecentEntries": {
+    "description": "Staff demo admin heading for recent time entries list",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@staffDemoAdminSeedingReminder": {
+    "description": "Staff demo admin helper text for Firestore seed documents"
+  },
+  "@staffDemoAdminTitle": {
+    "description": "Title for the staff app demo admin page"
+  },
+  "@staffDemoAssignToStaffLabel": {
+    "description": "Label for selecting assignable staff in staff demo messaging"
+  },
+  "@staffDemoComposeDefaultShiftBody": {
+    "description": "Default body text for composing a shift assignment message in staff demo"
+  },
+  "@staffDemoComposeRecipientUserId": {
+    "description": "Label for manual recipient user id field in staff demo compose dialog"
+  },
+  "@staffDemoComposeSendShiftAssignment": {
+    "description": "Primary action to open compose flow for shift assignment in staff demo"
+  },
+  "@staffDemoComposeStaffListFailed": {
+    "description": "Error when staff assignee list fails to load in staff demo compose dialog"
+  },
+  "@staffDemoComposeStaffListFailedWithDetails": {
+    "description": "Error when staff list fails with exception details in staff demo compose dialog",
+    "placeholders": {
+      "details": {
+        "type": "String"
+      }
+    }
+  },
+  "@staffDemoComposeTitle": {
+    "description": "Title of the staff demo shift assignment compose dialog"
+  },
+  "@staffDemoContentCouldNotLoadUrl": {
+    "description": "Snack bar when staff demo content download URL cannot be resolved"
+  },
+  "@staffDemoContentEmpty": {
+    "description": "Empty state for staff demo published content list"
+  },
+  "@staffDemoContentFailedToOpenItem": {
+    "description": "Error text when staff demo content list fails to load"
+  },
+  "@staffDemoContentTitle": {
+    "description": "Title for the staff app demo content page"
+  },
+  "@staffDemoDashboardHello": {
+    "description": "Greeting on staff demo dashboard with display name",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@staffDemoDashboardInactiveProfile": {
+    "description": "Message when staff demo profile exists but is inactive"
+  },
+  "@staffDemoDashboardIntro": {
+    "description": "Intro copy on staff demo home tab"
+  },
+  "@staffDemoDashboardLoading": {
+    "description": "Placeholder while staff demo profile is loading"
+  },
+  "@staffDemoDashboardNoProfile": {
+    "description": "Message when no staff demo profile document exists for the signed-in user"
+  },
+  "@staffDemoDashboardTitle": {
+    "description": "Title for the staff app demo dashboard (home) tab"
+  },
+  "@staffDemoFormsErrorSiteRequired": {
+    "description": "Validation error when site is missing on staff demo manager report form"
+  },
+  "@staffDemoFormsManagerReport": {
+    "description": "Section title for manager report form in staff demo"
+  },
+  "@staffDemoFormsNotesLabel": {
+    "description": "Label for notes field on staff demo manager report form"
+  },
+  "@staffDemoFormsSubmitAvailability": {
+    "description": "Button to submit weekly availability in staff demo forms"
+  },
+  "@staffDemoFormsSubmitReport": {
+    "description": "Button to submit manager report in staff demo forms"
+  },
+  "@staffDemoFormsSubmitted": {
+    "description": "Generic success banner after staff demo form submit when kind is unknown"
+  },
+  "@staffDemoFormsSuccessAvailability": {
+    "description": "Success banner after availability submit in staff demo forms"
+  },
+  "@staffDemoFormsSuccessManagerReport": {
+    "description": "Success banner after manager report submit in staff demo forms"
+  },
+  "@staffDemoFormsTitle": {
+    "description": "Title for the staff app demo forms page"
+  },
+  "@staffDemoFormsWeeklyAvailability": {
+    "description": "Section title for weekly availability in staff demo forms"
+  },
+  "@staffDemoMessagesEmpty": {
+    "description": "Empty inbox state in staff demo messages tab"
+  },
+  "@staffDemoMessagesErrorInboxLoadFailed": {
+    "description": "Error when Firestore inbox subscription fails in staff demo messages"
+  },
+  "@staffDemoMessagesTitle": {
+    "description": "Title for the staff app demo messages page"
+  },
+  "@staffDemoNavAdmin": {
+    "description": "Bottom navigation label for staff demo admin tab"
+  },
+  "@staffDemoNavContent": {
+    "description": "Bottom navigation label for staff demo content tab"
+  },
+  "@staffDemoNavForms": {
+    "description": "Bottom navigation label for staff demo forms tab"
+  },
+  "@staffDemoNavHome": {
+    "description": "Bottom navigation label for staff demo home tab"
+  },
+  "@staffDemoNavMsgs": {
+    "description": "Bottom navigation label for staff demo messages tab"
+  },
+  "@staffDemoNavProof": {
+    "description": "Bottom navigation label for staff demo proof tab"
+  },
+  "@staffDemoNavTime": {
+    "description": "Bottom navigation label for staff demo timeclock tab"
+  },
+  "@staffDemoNotSignedIn": {
+    "description": "Error when staff demo action requires auth but user id is missing"
+  },
+  "@staffDemoProofFailed": {
+    "description": "Generic failure label in staff demo proof status banner"
+  },
+  "@staffDemoProofOfflineQueued": {
+    "description": "Staff demo proof submitted while offline and queued for sync"
+  },
+  "@staffDemoProofPhotos": {
+    "description": "Section title for photo attachments on staff demo proof page"
+  },
+  "@staffDemoProofPickPhoto": {
+    "description": "Button to pick a photo from gallery on staff demo proof page"
+  },
+  "@staffDemoProofShiftIdOptional": {
+    "description": "Label for optional shift id field on staff demo proof submit card"
+  },
+  "@staffDemoProofSignatureClear": {
+    "description": "Button to clear signature pad in staff demo proof flow"
+  },
+  "@staffDemoProofSignatureLabel": {
+    "description": "Heading for signature section in staff demo proof flow"
+  },
+  "@staffDemoProofSignatureNotSaved": {
+    "description": "Label when signature file has not been saved yet"
+  },
+  "@staffDemoProofSignatureSave": {
+    "description": "Button to persist signature PNG in staff demo proof flow"
+  },
+  "@staffDemoProofSignatureSaved": {
+    "description": "Label when signature file path is saved in staff demo proof flow"
+  },
+  "@staffDemoProofSignatureSaveBefore": {
+    "description": "Snack bar when user saves signature without drawing"
+  },
+  "@staffDemoProofSignatureSaveSuccess": {
+    "description": "Snack bar when signature bytes are saved successfully"
+  },
+  "@staffDemoProofSubmit": {
+    "description": "Button to submit proof bundle in staff demo"
+  },
+  "@staffDemoProofSubmitProof": {
+    "description": "Section title for proof submission card in staff demo"
+  },
+  "@staffDemoProofSubmittedEmpty": {
+    "description": "Success banner when proof id is not shown in staff demo"
+  },
+  "@staffDemoProofSubmittedWithId": {
+    "description": "Success banner including proof document id in staff demo",
+    "placeholders": {
+      "proofId": {
+        "type": "String"
+      }
+    }
+  },
+  "@staffDemoProofTakePhoto": {
+    "description": "Button to capture a photo with camera on staff demo proof page"
+  },
+  "@staffDemoProofTitle": {
+    "description": "Title for the staff app demo proof page"
+  },
+  "@staffDemoSitePickerEmpty": {
+    "description": "Helper when staff demo site picker has no Firestore sites"
+  },
+  "@staffDemoSitePickerFailed": {
+    "description": "Helper when staff demo site list fails to load"
+  },
+  "@staffDemoSitePickerLoading": {
+    "description": "Helper while staff demo site list is loading"
+  },
+  "@staffDemoSitePickerLabel": {
+    "description": "Label for site dropdown in staff demo forms and proof"
+  },
+  "@staffDemoSubmitting": {
+    "description": "Generic submitting status used in staff demo proof and forms banners"
+  },
+  "@staffDemoTimeclockClockIn": {
+    "description": "Button to clock in on staff demo timeclock page"
+  },
+  "@staffDemoTimeclockClockOut": {
+    "description": "Button to clock out on staff demo timeclock page"
+  },
+  "@staffDemoTimeclockClockedInStatus": {
+    "description": "Status line when user is clocked in with open entry id",
+    "placeholders": {
+      "entryId": {
+        "type": "String"
+      }
+    }
+  },
+  "@staffDemoTimeclockClockedOutStatus": {
+    "description": "Status line when user is not clocked in"
+  },
+  "@staffDemoTimeclockDistanceMeters": {
+    "description": "Geofence distance readout on staff demo timeclock page",
+    "placeholders": {
+      "distanceM": {
+        "type": "String"
+      },
+      "radiusM": {
+        "type": "String"
+      }
+    }
+  },
+  "@staffDemoTimeclockLastResultFlags": {
+    "description": "Label before JSON flags from last clock action in staff demo timeclock"
+  },
+  "@staffDemoTimeclockTitle": {
+    "description": "Title for the staff app demo timeclock page"
+  },
+  "@staffDemoVideoPlayerError": {
+    "description": "Error body when staff demo content video fails to initialize"
+  },
+  "@staffDemoActionSend": {
+    "description": "Primary send action in staff demo dialogs (e.g. shift assignment)"
+  },
+  "@staffDemoComposeMessageBodyLabel": {
+    "description": "Label for shift assignment message body field in staff demo"
+  },
+  "@staffDemoComposeRecipientUserIdHelper": {
+    "description": "Helper text for manual recipient user id in staff demo compose dialog"
+  },
+  "@staffDemoInboxMessageFallback": {
+    "description": "Inbox list title when message type is empty in staff demo"
+  },
+  "@staffDemoShiftConfirmAction": {
+    "description": "Button to confirm a shift assignment from inbox in staff demo"
+  },
+  "@staffDemoShiftConfirmed": {
+    "description": "Label when shift assignment is already confirmed in staff demo inbox"
+  },
+  "iotDemoHubTabCloud": "Cloud",
+  "iotDemoHubTabBle": "BLE",
+  "iotBleStatusTitle": "Bluetooth status",
+  "iotBleMockModeLabel": "Mock",
+  "iotBleRealModeLabel": "Real",
+  "iotBlePlatformMockOnly": "Real BLE is only available on Android and iOS. Mock mode is used on this platform.",
+  "iotBleAdapterUnknown": "Unknown",
+  "iotBleScanTitle": "Scan",
+  "iotBleScanTimeout10": "10 seconds",
+  "iotBleScanTimeout30": "30 seconds",
+  "iotBleScanTimeout60": "60 seconds",
+  "iotBleStartScan": "Start scan",
+  "iotBleStopScan": "Stop scan",
+  "iotBleNoDevices": "No devices found. Start a scan to discover mock peripherals.",
+  "iotBleDeviceListTitle": "Discovered devices",
+  "iotBleConnectedTitle": "Connection",
+  "iotBleNoDeviceSelected": "No device selected",
+  "iotBleConnect": "Connect",
+  "iotBleDisconnect": "Disconnect",
+  "iotBleReconnect": "Reconnect",
+  "iotBleServicesTitle": "GATT services",
+  "iotBleNoServices": "No services discovered yet",
+  "iotBleCharacteristicCount": "{count, plural, =0{No characteristics} =1{1 characteristic} other{{count} characteristics}}",
+  "iotBleCharacteristicsTitle": "Characteristics",
+  "iotBleReadWriteTitle": "Read / write",
+  "iotBleHexMode": "Hex mode",
+  "iotBleLastValue": "Last value",
+  "iotBleWriteHint": "Value to write",
+  "iotBleRead": "Read",
+  "iotBleWrite": "Write",
+  "iotBleWriteNoResponse": "Write (no response)",
+  "iotBleSubscribe": "Subscribe",
+  "iotBleEventLogTitle": "Event log",
+  "iotBleClearLog": "Clear",
+  "iotBleLogEmpty": "No events yet",
+  "iotBleClassicTitle": "Bluetooth Classic (mock)",
+  "iotBleClassicLimitation": "Real RFCOMM is deferred. This section demonstrates a mock paired-device chat on all platforms.",
+  "iotBleClassicMessageHint": "Message",
+  "iotBleClassicSend": "Send",
+  "iotBleErrorInitialize": "Failed to initialize BLE",
+  "iotBleErrorPermissionDenied": "Bluetooth permission denied",
+  "iotBleErrorBluetoothDisabled": "Bluetooth is disabled",
+  "iotBleErrorScan": "Scan failed",
+  "iotBleErrorConnect": "Connection failed",
+  "iotBleErrorDisconnect": "Disconnect failed",
+  "iotBleErrorDiscover": "Service discovery failed",
+  "iotBleErrorRead": "Read failed",
+  "iotBleErrorWrite": "Write failed",
+  "iotBleErrorSubscribe": "Subscribe failed",
+  "iotBleErrorUnsupportedPlatform": "BLE not supported on this platform",
+  "iotBleErrorCharacteristicNotFound": "Characteristic not found",
+  "certificatePinningDemoTitle": "Certificate pinning demo",
+  "certificatePinningDemoModeLabel": "Active mode: {mode}",
+  "certificatePinningDemoDisabledHint": "Pinning is disabled by default. Demo probes use a local mock validator and do not change Dio TLS. Enable globally with --dart-define=CERT_PINNING_MODE=mockSuccess|mockFailure|real.",
+  "certificatePinningDemoScenarioLabel": "Mock scenario",
+  "certificatePinningDemoProbeButton": "Trigger secure probe",
+  "certificatePinningDemoResetButton": "Reset scenario",
+  "certificatePinningDemoClearLogsButton": "Clear logs",
+  "certificatePinningDemoStatusInitial": "Ready. Select a scenario and run a probe.",
+  "certificatePinningDemoStatusValidating": "Validating pin…",
+  "certificatePinningDemoStatusSuccess": "Validation succeeded ({matchKind}).",
+  "certificatePinningDemoLogsTitle": "Developer logs",
+  "certificatePinningDemoLogsEmpty": "No log entries yet.",
+  "certificatePinningDemoFailurePinMismatch": "Certificate pin did not match. Connection blocked.",
+  "certificatePinningDemoFailureMissingPin": "No pin configured for this host.",
+  "certificatePinningDemoFailureUnsupportedHost": "Host is not allowed for pinning.",
+  "certificatePinningDemoFailureExpired": "Certificate appears expired.",
+  "certificatePinningDemoFailureTimeout": "Certificate validation timed out.",
+  "certificatePinningDemoFailureMalformed": "Certificate data was malformed.",
+  "certificatePinningDemoFailureNetworkUnavailable": "Network unavailable during validation.",
+  "certificatePinningDemoFailureValidation": "Certificate validation failed.",
+  "certificatePinningDemoFailureUnknown": "Something went wrong during validation.",
+  "exampleCertificatePinningDemoButton": "Certificate pinning demo",
+  "openCertificatePinningDemoTooltip": "Open certificate pinning demo",
+  "nativeSecurityShowcaseSectionTitle": "Native security",
+  "@nativeSecurityShowcaseSectionTitle": {
+    "description": "Title of the native security showcase section"
+  },
+  "nativeSecurityShowcaseSectionSubtitle": "Live crypto, secure storage, and attestation calls into Android Keystore / biometrics and iOS CryptoKit / Keychain / Secure Enclave. Only status, reason codes, and counts ever reach Dart.",
+  "@nativeSecurityShowcaseSectionSubtitle": {
+    "description": "Subtitle explaining the native security showcase section"
+  },
+  "nativeSecurityCardCryptoTitle": "Native crypto",
+  "@nativeSecurityCardCryptoTitle": {
+    "description": "Title of the native crypto card"
+  },
+  "nativeSecurityCardCryptoDescription": "P-256 keys use Secure Enclave or Android Keystore when available; AES-GCM key residency is shown per device.",
+  "@nativeSecurityCardCryptoDescription": {
+    "description": "Description of the native crypto card"
+  },
+  "nativeSecurityRunP256Label": "Run P-256 sign/verify",
+  "@nativeSecurityRunP256Label": {
+    "description": "Button label to run the P-256 sign/verify operation"
+  },
+  "nativeSecurityRunAesLabel": "Run AES-GCM round trip",
+  "@nativeSecurityRunAesLabel": {
+    "description": "Button label to run the AES-GCM round trip operation"
+  },
+  "nativeSecurityCardCertificateTitle": "Certificate pinning policy",
+  "@nativeSecurityCardCertificateTitle": {
+    "description": "Title of the certificate pinning policy card"
+  },
+  "nativeSecurityCardCertificateDescription": "Summary of the app's configured TLS/SPKI pin policy. Pins themselves are never shown.",
+  "@nativeSecurityCardCertificateDescription": {
+    "description": "Description of the certificate pinning policy card"
+  },
+  "nativeSecurityCertificateModeLabel": "Mode",
+  "@nativeSecurityCertificateModeLabel": {
+    "description": "Label for the certificate pinning mode row"
+  },
+  "nativeSecurityCertificatePinHashLabel": "Pin hash kind",
+  "@nativeSecurityCertificatePinHashLabel": {
+    "description": "Label for the certificate pin hash kind row"
+  },
+  "nativeSecurityCertificateHostCountLabel": "Configured hosts",
+  "@nativeSecurityCertificateHostCountLabel": {
+    "description": "Label for the configured host count row"
+  },
+  "nativeSecurityCertificatePrimaryPinCountLabel": "Configured pins",
+  "@nativeSecurityCertificatePrimaryPinCountLabel": {
+    "description": "Label for the configured pin count row"
+  },
+  "nativeSecurityCertificateBackupPinCountLabel": "Backup pins",
+  "@nativeSecurityCertificateBackupPinCountLabel": {
+    "description": "Label for the backup pin count row"
+  },
+  "nativeSecurityOpenCertificateDemoLabel": "Open mutable pin demo",
+  "@nativeSecurityOpenCertificateDemoLabel": {
+    "description": "Button label to open the certificate pinning demo route"
+  },
+  "nativeSecurityCertificateMutableDemoUnavailable": "Mutable demo unavailable in this build.",
+  "@nativeSecurityCertificateMutableDemoUnavailable": {
+    "description": "Shown instead of the open-demo button in release/prod builds"
+  },
+  "nativeSecurityCardStorageTitle": "Secure storage lifecycle",
+  "@nativeSecurityCardStorageTitle": {
+    "description": "Title of the secure storage lifecycle card"
+  },
+  "nativeSecurityCardStorageDescription": "Writes, reads back, and deletes a sentinel value from Keystore/Keychain-backed storage. The value itself is never logged or shown.",
+  "@nativeSecurityCardStorageDescription": {
+    "description": "Description of the secure storage lifecycle card"
+  },
+  "nativeSecurityRunStorageLabel": "Run storage lifecycle",
+  "@nativeSecurityRunStorageLabel": {
+    "description": "Button label to run the secure storage lifecycle operation"
+  },
+  "nativeSecurityCardAppCheckTitle": "App Check attestation",
+  "@nativeSecurityCardAppCheckTitle": {
+    "description": "Title of the App Check attestation card"
+  },
+  "nativeSecurityCardAppCheckDescription": "Checks whether a cached Firebase App Check token is obtainable. Until providers are registered in Firebase Console, this probe reports setup needed — that is expected.",
+  "@nativeSecurityCardAppCheckDescription": {
+    "description": "Description of the App Check attestation card"
+  },
+  "nativeSecurityAppCheckDisclaimer": "The token itself is never shown or stored. Console registration is a separate Follow-up step and is not required for the other security cards.",
+  "@nativeSecurityAppCheckDisclaimer": {
+    "description": "Disclaimer clarifying App Check token is never displayed"
+  },
+  "nativeSecurityRunAppCheckLabel": "Probe App Check token",
+  "@nativeSecurityRunAppCheckLabel": {
+    "description": "Button label to probe the cached App Check token"
+  },
+  "nativeSecurityAppCheckIdleHint": "If Firebase Console App Check registration is still pending, the result will say setup needed. That is normal for this demo.",
+  "@nativeSecurityAppCheckIdleHint": {
+    "description": "Pre-run hint that missing Console registration is expected"
+  },
+  "nativeSecurityAppCheckStatusSetupNeeded": "Setup needed",
+  "@nativeSecurityAppCheckStatusSetupNeeded": {
+    "description": "Friendly status label when App Check has no cached token yet"
+  },
+  "nativeSecurityAppCheckSetupGuidance": "Register App Check providers in Firebase Console (Debug for local builds; Play Integrity on Android and App Attest on iOS for release), rebuild the app, then probe again. Other native security cards do not depend on this step.",
+  "@nativeSecurityAppCheckSetupGuidance": {
+    "description": "Guidance shown when App Check is not configured or token is null"
+  },
+  "nativeSecurityAppCheckErrorGuidance": "Attestation failed on this device. If Console registration is still unfinished, complete provider setup and retry. Token material is never shown.",
+  "@nativeSecurityAppCheckErrorGuidance": {
+    "description": "Guidance shown when App Check probe throws or fails"
+  },
+  "nativeSecurityAppCheckIssuedDetail": "Cached token obtainable (configured provider: {provider}). Token material is never shown.",
+  "@nativeSecurityAppCheckIssuedDetail": {
+    "description": "Success detail for App Check probe including allowlisted provider label",
+    "placeholders": {
+      "provider": {
+        "type": "String",
+        "example": "debug"
+      }
+    }
+  },
+  "nativeSecurityCardBiometricTitle": "Biometric protected operation",
+  "@nativeSecurityCardBiometricTitle": {
+    "description": "Title of the biometric protected operation card"
+  },
+  "nativeSecurityCardBiometricDescription": "Runs a small crypto operation gated behind a biometric-strong prompt tied to a hardware-backed key.",
+  "@nativeSecurityCardBiometricDescription": {
+    "description": "Description of the biometric protected operation card"
+  },
+  "nativeSecurityRunBiometricLabel": "Run biometric operation",
+  "@nativeSecurityRunBiometricLabel": {
+    "description": "Button label to run the biometric protected operation"
+  },
+  "nativeSecurityOutcomeIdle": "Not run yet",
+  "@nativeSecurityOutcomeIdle": {
+    "description": "Shown before a native security card has been run"
+  },
+  "nativeSecurityStatusSuccess": "Success",
+  "nativeSecurityStatusUnavailable": "Unavailable",
+  "nativeSecurityStatusDenied": "Denied",
+  "nativeSecurityStatusFailed": "Failed",
+  "nativeSecurityReasonOk": "Completed on-device.",
+  "nativeSecurityReasonMobileOnly": "Available on iOS and Android only.",
+  "nativeSecurityReasonMissingPlugin": "Native handler is not registered on this build.",
+  "nativeSecurityReasonTimeout": "Native call timed out.",
+  "nativeSecurityReasonMalformedReply": "Native reply was malformed.",
+  "nativeSecurityReasonPlatformError": "Native platform call failed.",
+  "nativeSecurityReasonSecureEnclaveUnavailable": "Secure Enclave unavailable on this device.",
+  "nativeSecurityReasonKeystoreUnavailable": "Android Keystore could not create a key.",
+  "nativeSecurityReasonBiometricNotEnrolled": "No biometrics enrolled on this device.",
+  "nativeSecurityReasonBiometricLockout": "Biometric sensor is temporarily locked out.",
+  "nativeSecurityReasonBiometricCanceled": "Biometric prompt was canceled.",
+  "nativeSecurityReasonBiometricUnsupported": "Biometric hardware unsupported on this device.",
+  "nativeSecurityReasonConcurrentPrompt": "Another biometric prompt is already active.",
+  "nativeSecurityReasonNotConfiguredOrTokenNull": "No App Check token yet — Firebase Console registration is still pending.",
+  "nativeSecurityReasonAppCheckError": "App Check attestation failed.",
+  "settingsAnalyticsConsentSectionTitle": "الخصوصية",
+  "settingsAnalyticsConsentTitle": "تحليلات المنتج",
+  "settingsAnalyticsConsentExplanation": "عند التفعيل، قد ترسل التطبيق أحداث منتج منخفضة التعدد (mode وsource وresult وvariant) بعد الموافقة. لا تُضمَّن الرموز أو محتوى الرسائل أو المعرفات أبدًا. الافتراضي متوقف.",
+  "settingsAnalyticsUnavailable": "موافقة التحليلات غير متاحة مؤقتًا. تبقى تحليلات المنتج متوقفة.",
+  "productionReadinessPageTitle": "جاهزية الإنتاج",
+  "exampleProductionReadinessButton": "جاهزية الإنتاج",
+  "productionReadinessModeLabel": "وضع التشغيل",
+  "productionReadinessModeLive": "Firebase مباشر",
+  "productionReadinessModeSimulated": "محاكى",
+  "productionReadinessConsentLabel": "موافقة التحليلات",
+  "productionReadinessConsentOn": "الجمع مفعّل",
+  "productionReadinessConsentOff": "الجمع متوقف (افتراضي)",
+  "productionReadinessEventCountLabel": "عدد الأحداث المحلي",
+  "productionReadinessReleaseFlagLabel": "علم الإصدار",
+  "productionReadinessReleaseFlagEnabled": "مفعّل",
+  "productionReadinessReleaseFlagDisabled": "متوقف (إيقاف طارئ)",
+  "productionReadinessVariantLabel": "المتغير",
+  "productionReadinessSourceLabel": "مصدر الإعداد",
+  "productionReadinessCrashlyticsLabel": "Crashlytics",
+  "productionReadinessCrashlyticsActive": "متاح (تم تهيئة Firebase)",
+  "productionReadinessCrashlyticsUnavailable": "غير متاح (محاكاة / لا Firebase)",
+  "productionReadinessCrashlyticsEmitNonFatalButton": "إرسال غير قاتل اختباري",
+  "productionReadinessCrashlyticsNonFatalStatusLabel": "حالة غير قاتل اختباري",
+  "productionReadinessCrashlyticsNonFatalIdle": "خامل",
+  "productionReadinessCrashlyticsNonFatalRecording": "جارٍ التسجيل…",
+  "productionReadinessCrashlyticsNonFatalRecordedLocal": "سُجّل محليًا (محاكاة)",
+  "productionReadinessCrashlyticsNonFatalRecordedFirebase": "سُجّل في Crashlytics",
+  "productionReadinessCrashlyticsNonFatalFailed": "فشل التسجيل",
+  "productionReadinessFcmLabel": "إشعارات الدفع (FCM)",
+  "productionReadinessFcmModeLabel": "وضع FCM",
+  "productionReadinessFcmModeLive": "مباشر",
+  "productionReadinessFcmModeSimulated": "محاكاة",
+  "productionReadinessFcmPermissionLabel": "الإذن",
+  "productionReadinessFcmLastSource": "آخر مصدر",
+  "productionReadinessFcmHasTitle": "يحتوي عنوانًا",
+  "productionReadinessFcmHasBody": "يحتوي نصًا",
+  "productionReadinessFcmDataKeys": "مفاتيح البيانات",
+  "productionReadinessFcmNoMessage": "لم تُستلم رسالة بعد",
+  "productionReadinessEmitSimulatedButton": "إرسال إشعار محاكى",
+  "productionReadinessFrameTimingLabel": "توقيت الإطارات",
+  "productionReadinessFrameSampleCount": "عينات",
+  "productionReadinessFrameP90": "P90",
+  "productionReadinessFrameP99": "P99",
+  "productionReadinessFrameMissed": "فائت >16.7 مللي ث",
+  "productionReadinessKillSwitchBanner": "مفتاح إيقاف الإصدار معطّل. قد تكون ميزات العرض غير مفعّلة في الإنتاج.",
+  "productionReadinessSettingsLink": "فتح الإعدادات",
+  "productionReadinessNativeShowcaseLink": "عرض المنصة الأصلية",
+  "exampleSocialFeedDemoButton": "Social feed demo",
+  "@exampleSocialFeedDemoButton": {
+    "description": "Example hub button for social feed Flutter judgment guidance demo"
+  },
+  "socialFeedDemoTitle": "Social feed demo",
+  "@socialFeedDemoTitle": {
+    "description": "Social feed demo page title"
+  },
+  "socialFeedDemoEmpty": "No posts yet",
+  "socialFeedDemoOffline": "Simulated offline — no cache",
+  "socialFeedDemoMalformed": "Malformed feed payload",
+  "socialFeedDemoPageError": "Could not load more posts",
+  "socialFeedDemoRetry": "Retry",
+  "socialFeedDemoUnknownError": "Something went wrong",
+  "socialFeedDemoLiked": "Liked",
+  "socialFeedDemoNotLiked": "Not liked",
+  "socialFeedDemoComment": "Comment",
+  "socialFeedDemoSubmitComment": "Submit comment",
+  "socialFeedDemoCommentsHeading": "التعليقات",
+  "socialFeedDemoNoComments": "لا تعليقات بعد",
+  "socialFeedDemoPending": "Pending",
+  "socialFeedDemoMutationRejected": "Action rejected",
+  "socialFeedDemoSimulatedOffline": "Simulated offline",
+  "socialFeedDemoSimulatedOnline": "Simulated online",
+  "socialFeedDemoStaleCache": "Cached data ({minutes} min old)",
+  "@socialFeedDemoStaleCache": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "socialFeedDemoPendingCount": "{count, plural, =1{1 pending action} other{{count} pending actions}}",
+  "@socialFeedDemoPendingCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "socialFeedDemoNeedsAttentionCount": "{count, plural, =1{1 needs attention} other{{count} need attention}}",
+  "@socialFeedDemoNeedsAttentionCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "socialFeedDemoReconnecting": "Reconnecting realtime…",
+  "socialFeedDemoNewPosts": "{count, plural, =1{1 new post} other{{count} new posts}}",
+  "@socialFeedDemoNewPosts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "socialFeedDemoScenarioTitle": "Scenario controls (simulated)",
+  "socialFeedDemoEmitNewPosts": "Emit 3 new posts",
+  "socialFeedDemoReset": "Reset current viewer demo",
+  "socialFeedDemoResetTitle": "Reset viewer demo?",
+  "socialFeedDemoResetBody": "Clears cache and queue for {viewer} only.",
+  "@socialFeedDemoResetBody": {
+    "placeholders": {
+      "viewer": {
+        "type": "String"
+      }
+    }
+  },
+  "socialFeedDemoCancel": "Cancel",
+  "socialFeedDemoConfirm": "Reset",
+  "exampleSecureMessagingDemoButton": "Secure messaging demo",
+  "@exampleSecureMessagingDemoButton": {
+    "description": "Example hub button for secure messaging Rust FFI demo"
+  },
+  "secureMessagingDemoTitle": "Secure messaging demo",
+  "@secureMessagingDemoTitle": {
+    "description": "Secure messaging demo page title"
+  },
+  "secureMessagingDemoSecurityWarning": "Demo only: AES key is process-ephemeral. Ciphertext cannot be decrypted after restart. Not production messaging security.",
+  "@secureMessagingDemoSecurityWarning": {
+    "description": "Security limitation banner for secure messaging demo"
+  },
+  "secureMessagingDemoUnavailable": "Native core unavailable on this platform",
+  "@secureMessagingDemoUnavailable": {
+    "description": "Shown when Rust secure core cannot load (e.g. web)"
+  },
+  "secureMessagingDemoVersionLabel": "Core version: {version}",
+  "@secureMessagingDemoVersionLabel": {
+    "description": "Shows native core version string",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "secureMessagingDemoPlaintextLabel": "Message",
+  "@secureMessagingDemoPlaintextLabel": {
+    "description": "Plaintext input label"
+  },
+  "secureMessagingDemoEncryptButton": "Encrypt",
+  "@secureMessagingDemoEncryptButton": {
+    "description": "Encrypt action"
+  },
+  "secureMessagingDemoDecryptButton": "Decrypt",
+  "@secureMessagingDemoDecryptButton": {
+    "description": "Decrypt action"
+  },
+  "secureMessagingDemoResetButton": "Reset",
+  "@secureMessagingDemoResetButton": {
+    "description": "Reset demo form"
+  },
+  "secureMessagingDemoSuccessLabel": "Round trip matched",
+  "@secureMessagingDemoSuccessLabel": {
+    "description": "Shown when decrypt recovers exact plaintext"
+  },
+  "secureMessagingDemoErrorInvalidInput": "Enter a non-empty message",
+  "@secureMessagingDemoErrorInvalidInput": {
+    "description": "Invalid plaintext error"
+  },
+  "secureMessagingDemoErrorMalformed": "Ciphertext is malformed",
+  "@secureMessagingDemoErrorMalformed": {
+    "description": "Malformed envelope error"
+  },
+  "secureMessagingDemoErrorAuthFailed": "Authentication failed",
+  "@secureMessagingDemoErrorAuthFailed": {
+    "description": "GCM auth failure"
+  },
+  "secureMessagingDemoErrorUnsupportedVersion": "Unsupported envelope version",
+  "@secureMessagingDemoErrorUnsupportedVersion": {
+    "description": "Unsupported format version"
+  },
+  "secureMessagingDemoErrorInternal": "Native core error",
+  "@secureMessagingDemoErrorInternal": {
+    "description": "Internal native failure"
+  },
+  "secureMessagingDemoErrorMismatch": "Recovered plaintext did not match",
+  "@secureMessagingDemoErrorMismatch": {
+    "description": "Round-trip mismatch"
+  },
+  "exampleWeatherDemoButton": "عرض الطقس",
+  "exampleNotesDemoButton": "عرض الملاحظات",
+  "weatherDemoTitle": "الطقس",
+  "weatherDemoCityLabel": "المدينة",
+  "weatherDemoCityHint": "مثل برلين",
+  "weatherDemoSearchButton": "بحث",
+  "weatherDemoIdleHint": "ابحث عن مدينة لعرض الطقس.",
+  "weatherDemoRetryButton": "إعادة المحاولة",
+  "weatherDemoWindLabel": "الرياح: {speed} كم/س",
+  "@weatherDemoWindLabel": {
+    "placeholders": {
+      "speed": {
+        "type": "String"
+      }
+    }
+  },
+  "weatherDemoHourlyTitle": "الساعات القادمة",
+  "weatherDemoAttribution": "بيانات الطقس من Open-Meteo.com",
+  "notesDemoTitle": "ملاحظات",
+  "notesDemoEmpty": "لا توجد ملاحظات بعد.",
+  "notesDemoCreateButton": "إنشاء ملاحظة",
+  "notesDemoCreateTitle": "ملاحظة جديدة",
+  "notesDemoEditTitle": "تعديل الملاحظة",
+  "notesDemoTitleLabel": "العنوان",
+  "notesDemoBodyLabel": "النص",
+  "notesDemoCancelButton": "إلغاء",
+  "notesDemoSaveButton": "حفظ",
+  "notesDemoNoBody": "(بدون نص)"
+}

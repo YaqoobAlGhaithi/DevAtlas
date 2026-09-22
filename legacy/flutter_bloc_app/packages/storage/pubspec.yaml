@@ -1,0 +1,30 @@
+name: storage
+publish_to: none
+description: Hive schema, migrations, encryption keys, and storage primitives.
+resolution: workspace
+
+environment:
+  sdk: ">=3.13.0 <4.0.0"
+  flutter: ">=3.38.0"
+
+dependencies:
+  app_shared_flutter:
+    path: ../app_shared_flutter
+  core:
+    path: ../core
+  flutter:
+    sdk: flutter
+  freezed_annotation: ^3.1.0
+  hive_flutter: ^1.1.0
+  ilkersevim_async_lifecycle: ^0.1.5
+  ilkersevim_safe_parse: ^0.1.6
+  json_annotation: ^4.12.0
+  path_provider: ^2.1.6
+  shared_preferences: ^2.5.5
+  utilities:
+    path: ../utilities
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter

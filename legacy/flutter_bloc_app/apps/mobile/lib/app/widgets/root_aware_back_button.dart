@@ -1,0 +1,53 @@
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:design_system/design_system.dart' show PlatformAdaptive;
+import 'package:flutter_bloc_app/app/utils/navigation.dart';
+import 'package:material_ui/material_ui.dart';
+
+/// Displays a back button when the navigator can pop, otherwise a home button.
+class RootAwareBackButton extends StatelessWidget {
+  const new({required this.homeTooltip, super.key});
+
+  final String homeTooltip;
+
+  @override
+  Widget build(BuildContext context) {
+    final navigator = Navigator.of(context);
+    final bool useCupertino = PlatformAdaptive.isCupertino(context);
+    void handleNavigation() => NavigationUtils.popOrGoHome(context);
+
+    return navigator.canPop()
+        ? _buildBackButton(useCupertino, handleNavigation, context)
+        : _buildHomeButton(useCupertino, handleNavigation);
+  }
+
+  Widget _buildBackButton(
+    bool useCupertino,
+    VoidCallback onPressed,
+    BuildContext context,
+  ) => useCupertino
+      ? CupertinoNavigationBarBackButton(
+          color: CupertinoTheme.of(context).primaryColor,
+          onPressed: onPressed,
+        )
+      : IconButton(
+          icon: const Icon(Icons.arrow_back),
+          tooltip: homeTooltip,
+          onPressed: onPressed,
+        );
+
+  Widget _buildHomeButton(bool useCupertino, VoidCallback onPressed) =>
+      useCupertino
+      ? Tooltip(
+          message: homeTooltip,
+          child: CupertinoButton(
+            padding: EdgeInsets.zero,
+            onPressed: onPressed,
+            child: const Icon(CupertinoIcons.home, size: 28),
+          ),
+        )
+      : IconButton(
+          icon: const Icon(Icons.home_outlined),
+          tooltip: homeTooltip,
+          onPressed: onPressed,
+        );
+}
