@@ -1,25 +1,102 @@
 <!doctype html>
 <html lang="ar" dir="rtl" data-theme="light">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="عرض Flutter BLoC App داخل DevAtlas">
-<title>Flutter BLoC App — DevAtlas</title>
-<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="دراسة حالة Flutter BLoC App داخل DevAtlas — من المصدر إلى الخريطة الهندسية.">
+  <meta name="theme-color" content="#53d6c8">
+  <title>Flutter BLoC App — DevAtlas</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="../assets/styles.css">
 </head>
-<body>
-<header class="topbar"><div class="topbar-inner"><a class="brand" href="../index.html"><span class="brand-mark">DA</span><span>DevAtlas</span></a><nav class="nav"><a href="../index.html">الرئيسية</a><a href="../about.html">حول المشروع</a><a href="../docs/README.html">التوثيق</a><a href="https://github.com/YaqoobAlGhaithi/DevAtlas" target="_blank" rel="noopener">GitHub</a></nav><button class="btn btn-ghost" data-theme-toggle>تبديل الثيم</button></div></header>
-<main>
-<section class="showcase-hero"><div class="container"><div class="eyebrow">دراسة حالة · Flutter</div><h1>Flutter BLoC App<br><span style="color:var(--brand)">من المصدر إلى الخريطة</span></h1><p class="page-lead">تم إدراج نسخة المصدر القديم داخل DevAtlas كمرجع عملي يربط قرارات المعمارية والتوثيق بالكود القابل للتشغيل.</p><div class="hero-cta"><a class="btn btn-primary" href="../legacy/flutter_bloc_app/README.md">اقرأ README الأصلي</a><a class="btn btn-ghost" href="https://github.com/redjadet/flutter_bloc_app" target="_blank" rel="noopener">المستودع الأصلي ↗</a></div></div></section>
-<section class="section"><div class="container"><div class="showcase-grid"><article class="showcase-panel"><span class="eyebrow">لماذا هذا المشروع؟</span><h2>مرجع هندسي عملي</h2><p>المستودع القديم ليس مجرد مثال عدّاد؛ إنه تطبيق مرجعي واسع يوضح تنظيم الميزات، طبقات Clean Architecture، إدارة الحالة، التخزين المحلي، الاختبارات، والتكاملات السحابية.</p><div style="margin-top:18px"><span class="tag">Flutter 3.47.5</span><span class="tag">Dart 3.13.4</span><span class="tag">BLoC / Cubit</span><span class="tag">Clean Architecture</span><span class="tag">Offline-first</span><span class="tag">Firebase</span><span class="tag">Supabase</span></div></article><aside class="showcase-panel"><span class="eyebrow">لقطة سريعة</span><div class="metric"><strong>المنصات</strong><span>Android · iOS · Web · Desktop</span></div><div class="metric"><strong>الميزات</strong><span>ميزات وتجارب متعددة</span></div><div class="metric"><strong>الاختبارات</strong><span>Unit · Widget · Golden · E2E</span></div><div class="metric"><strong>المسار</strong><span>legacy/flutter_bloc_app</span></div></aside></div></div></section>
-<section class="section"><div class="container"><div class="showcase-grid"><article class="showcase-panel"><span class="eyebrow">خريطة الطبقات</span><h2>كيف يلتقي الكود بالتوثيق؟</h2><div class="code-preview">apps/mobile/lib/
-├── core/                 # البنية المشتركة
-├── features/             # ميزات مستقلة
+<body data-page="showcase">
+  <header class="topbar">
+    <button class="icon-btn menu-toggle" aria-label="القائمة">☰</button>
+    <a class="brand" href="../index.html" aria-label="العودة إلى DevAtlas">
+      <span class="brand-mark" aria-hidden="true">DA</span>
+      <span class="brand-text"><strong>DevAtlas</strong><small>خريطة الهندسة الحديثة</small></span>
+    </a>
+    <nav class="topnav" aria-label="التنقل الرئيسي">
+      <a href="../index.html">الرئيسية</a>
+      <a href="../foundation/">التأسيس</a>
+      <a href="../design/">التصميم</a>
+      <a href="../docs/README.html">التوثيق</a>
+      <a href="../about.html">حول المشروع</a>
+    </nav>
+    <div class="topbar-spacer"></div>
+    <button class="icon-btn" data-theme-toggle aria-label="تبديل الثيم">◐</button>
+    <a class="icon-btn github" href="https://github.com/YaqoobAlGhaithi/DevAtlas" target="_blank" rel="noopener" aria-label="مستودع DevAtlas">↗</a>
+  </header>
+
+  <main>
+    <section class="showcase-hero showcase-hero-v2">
+      <div class="container showcase-hero-grid">
+        <div class="showcase-intro">
+          <div class="showcase-kicker"><span class="showcase-kicker-dot"></span> دراسة حالة · Flutter</div>
+          <h1>من المصدر<br><span>إلى الخريطة</span></h1>
+          <p class="page-lead">استكشف كيف يتحول مشروع Flutter حقيقي إلى مرجع هندسي قابل للقراءة، حيث تلتقي المعمارية بالكود والتوثيق في مسار واحد.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="../legacy/flutter_bloc_app/README.md"><span>↗</span> اقرأ README الأصلي</a>
+            <a class="btn btn-ghost" href="https://github.com/redjadet/flutter_bloc_app" target="_blank" rel="noopener"><span>⌘</span> المستودع الأصلي</a>
+          </div>
+          <div class="showcase-source-line"><span class="source-pulse"></span><span>مصدر الحالة</span><code>redjadet/flutter_bloc_app</code></div>
+        </div>
+        <div class="showcase-orbit" aria-label="ملخص المشروع">
+          <div class="orbit-glow"></div>
+          <div class="orbit-card orbit-card-main"><span class="orbit-mark">B</span><strong>BLoC</strong><small>State management</small></div>
+          <div class="orbit-card orbit-card-top"><b>01</b><span>Source</span></div>
+          <div class="orbit-card orbit-card-bottom"><b>∞</b><span>Scalable</span></div>
+          <div class="orbit-line orbit-line-one"></div><div class="orbit-line orbit-line-two"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="showcase-stats" aria-label="إحصاءات المشروع">
+      <div class="container showcase-stats-grid">
+        <div class="showcase-stat"><strong>4</strong><span>منصات مدعومة</span><small>Android · iOS · Web · Desktop</small></div>
+        <div class="showcase-stat"><strong>60+</strong><span>تجربة وميزة</span><small>من العداد إلى التكاملات</small></div>
+        <div class="showcase-stat"><strong>4</strong><span>طبقات اختبار</span><small>Unit · Widget · Golden · E2E</small></div>
+        <div class="showcase-stat"><strong>∞</strong><span>قابلية التوسع</span><small>Feature-first architecture</small></div>
+      </div>
+    </section>
+
+    <section class="section showcase-section">
+      <div class="container">
+        <div class="section-heading"><span class="eyebrow">لماذا هذا المشروع؟</span><h2>مرجع هندسي، لا مجرد مثال</h2><p>المستودع القديم يقدّم صورة عملية عن بناء تطبيق واسع؛ من حدود الميزات إلى التخزين المحلي والاختبارات والتكاملات السحابية.</p></div>
+        <div class="showcase-feature-grid">
+          <article class="card showcase-feature-card"><span class="feature-icon">⌘</span><h3>Clean Architecture</h3><p>حدود واضحة بين البيانات والمجال وطبقة العرض، مع تنظيم قائم على الميزات.</p><a href="../docs/clean_architecture.html">اقرأ عن المعمارية <span>←</span></a></article>
+          <article class="card showcase-feature-card"><span class="feature-icon">◈</span><h3>BLoC وCubit</h3><p>إدارة حالة قابلة للاختبار، مع عقود واضحة وتدفقات يمكن تتبعها.</p><a href="../docs/bloc_standards.html">راجع معايير BLoC <span>←</span></a></article>
+          <article class="card showcase-feature-card"><span class="feature-icon">↺</span><h3>Offline-first</h3><p>تخزين محلي ومزامنة وتحمّل أفضل لانقطاعات الشبكة في سيناريوهات حقيقية.</p><a href="../docs/offline_first/adoption_guide.html">استكشف الدليل <span>←</span></a></article>
+          <article class="card showcase-feature-card"><span class="feature-icon">✓</span><h3>Proof-oriented</h3><p>توثيق يربط الادعاءات بمصدر أو اختبار أو أمر تحقق بدل الاكتفاء بالوصف.</p><a href="../docs/testing_overview.html">انتقل إلى الاختبارات <span>←</span></a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section showcase-section showcase-dark-section">
+      <div class="container">
+        <div class="showcase-grid showcase-grid-v2">
+          <article class="showcase-panel showcase-code-panel"><div class="panel-topline"><span class="eyebrow">خريطة الطبقات</span><span class="panel-status">● source map</span></div><h2>كيف يلتقي الكود بالتوثيق؟</h2><p>كل طبقة لها مكان واضح ومسار قراءة يبدأ من التطبيق وينتهي بقرار هندسي موثّق.</p><div class="code-window"><div class="code-window-bar"><i></i><i></i><i></i><span>apps/mobile/lib</span></div><pre><code><span class="code-muted">apps/mobile/lib/</span>
+├── <span class="code-cyan">core/</span>                 <span class="code-comment"># البنية المشتركة</span>
+├── <span class="code-cyan">features/</span>             <span class="code-comment"># ميزات مستقلة</span>
 │   ├── authentication/
 │   ├── counter/
 │   ├── settings/
 │   ├── search/
 │   └── ...
-├── l10n/                 # الترجمة
-└── main_dev.dart         # نقطة التشغيل</div></article><article class="showcase-panel"><span class="eyebrow">مسار القراءة</span><h2>ابدأ من هنا</h2><ol><li>اقرأ <a href="../legacy/flutter_bloc_app/README.md" style="color:var(--brand)">README</a> لتكوين الصورة.</li><li>راجع <a href="../docs/architecture.html" style="color:var(--brand)">المعمارية</a> في DevAtlas.</li><li>تصفح <a href="../docs/bloc_standards.html" style="color:var(--brand)">معايير BLoC</a>.</li><li>انتقل إلى <a href="../docs/testing_overview.html" style="color:var(--brand)">الاختبارات</a> للتحقق.</li></ol><a class="btn btn-primary" href="../index.html">العودة إلى الخريطة</a></article></div></div></section>
-</main><footer class="site-footer"><div class="site-footer-inner"><span>DevAtlas — خريطة الهندسة الحديثة</span><span>مصدر الحالة: redjadet/flutter_bloc_app</span></div></footer>
-<script src="../assets/app.js"></script></body></html>
+├── <span class="code-cyan">l10n/</span>                 <span class="code-comment"># الترجمة</span>
+└── <span class="code-cyan">main_dev.dart</span>         <span class="code-comment"># نقطة التشغيل</span></code></pre></div></article>
+          <aside class="showcase-panel reading-panel"><div class="panel-topline"><span class="eyebrow">مسار القراءة</span><span class="step-count">01—04</span></div><h2>ابدأ من هنا</h2><ol class="reading-path"><li><span>01</span><div><strong>كوّن الصورة</strong><p>اقرأ README الأصلي لفهم النطاق والهدف.</p></div></li><li><span>02</span><div><strong>افهم القرار</strong><p>راجع المعمارية وحدود الطبقات.</p></div></li><li><span>03</span><div><strong>تصفح النمط</strong><p>قارن التنفيذ مع معايير BLoC.</p></div></li><li><span>04</span><div><strong>تحقق بالدليل</strong><p>انتقل إلى استراتيجية الاختبار.</p></div></li></ol><a class="btn btn-primary" href="../index.html">العودة إلى الخريطة <span>←</span></a></aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section showcase-section"><div class="container"><div class="showcase-cta"><div><span class="eyebrow">خطوتك التالية</span><h2>حوّل التوثيق إلى ممارسة</h2><p>استخدم هذه الدراسة كنقطة بداية، ثم تابع الرحلة الكاملة في DevAtlas.</p></div><div class="hero-cta"><a class="btn btn-primary" href="../foundation/">ابدأ رحلة DevAtlas</a><a class="btn btn-ghost" href="../docs/architecture.html">افتح المعمارية</a></div></div></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="site-footer-inner"><span>DevAtlas — خريطة الهندسة الحديثة</span><span>دراسة حالة · Flutter BLoC App</span></div></footer>
+  <script src="../assets/app.js"></script>
+</body>
+</html>
